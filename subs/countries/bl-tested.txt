@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JsLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-28T14:38:44.713495+00:00
+# snapshot-time: 2026-11-28T22:17:22.797851+00:00
 
-vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@104.26.13.31:443?path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http%2F1.1&encryption=none&host=freeceshi6.frii.site&type=ws&sni=freeceshi6.frii.site#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-ws%20%7C%20src%3Aigareck-vless-full
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@kuruish.org:443?type=tcp&security=tls&fp=chrome#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-tcp%20%7C%20src%3Aigareck-vless-full
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@188.114.98.0:443?alpn=http%2F1.1&encryption=none&host=sinavm2.soft10.ir&path=%2FSiNAVM-SiNAVM-SiNAVM-SiNAVM&security=tls&sni=sinavm2.soft10.ir&type=ws&fp=ios#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-ws%20%7C%20src%3Aigareck-vless-full
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@172.64.155.209:8443?alpn=http%2F1.1%2Ch2%2Ch3&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&mode=auto&path=%2F&security=tls&sni=sinavm2.soft10.ir&type=xhttp&fp=ios#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-xhttp%20%7C%20src%3Aigareck-vless-full
