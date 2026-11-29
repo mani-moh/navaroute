@@ -3,49 +3,49 @@
 > Real-time ranking of auto-discovered proxy feeds, Telegram channels, and aggregators
 > *Updated automatically by NavaRoute Autonomous Agent (powered by NVIDIA NIM Frontier AI: Kimi K2.6 / Mistral Large 4 / Nemotron)*
 
-**Last Sync:** `2026-11-26 20:21:29 UTC`  
-**Total Channels Scanned:** `1108` | **Pending Queue:** `7` | **Active Discovered Feeds:** `158` | **Current Node Yield:** `161045`
+**Last Sync:** `2026-11-29 10:14:05 UTC`  
+**Total Channels Scanned:** `1143` | **Pending Queue:** `7` | **Active Discovered Feeds:** `331` | **Current Node Yield:** `655907`
 
 ## 🏆 Top Discovered Channels & Subscription Feeds
 
 | Rank | Source / Channel | Node Yield | Checks | Web Link | Status |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 1 | `gfpcom-trojan` | **23895** | 1 | [Open Feed](https://raw.githubusercontent.com/wiki/gfpcom/free-proxy-list/lists/trojan.txt) | 🟢 Active |
-| 2 | `coldwater-all` | **16998** | 1 | [Open Feed](https://raw.githubusercontent.com/coldwater-10/V2ray-Config/main/All_Configs_Sub.txt) | 🟢 Active |
-| 3 | `shabane-merged` | **13835** | 1 | [Open Feed](https://raw.githubusercontent.com/shabane/kamaji/master/hub/merged.txt) | 🟢 Active |
-| 4 | `gfpcom-ss` | **13241** | 1 | [Open Feed](https://raw.githubusercontent.com/wiki/gfpcom/free-proxy-list/lists/ss.txt) | 🟢 Active |
-| 5 | `sub-f66beda748` | **10185** | 1 | [Open Feed](https://github.com/ssavnayt/AWCFG-CONFIG-LIST/raw/refs/heads/main/MahsaLeaks/01.07.2026/configs_mng_part1.txt) | 🟢 Active |
-| 6 | `sub-a49b1bb26c` | **9728** | 1 | [Open Feed](https://raw.githubusercontent.com/liMilCo/v2r/main/configs.txt) | 🟢 Active |
-| 7 | `barry-far-all-b64` | **5333** | 1 | [Open Feed](https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_base64_Sub.txt) | 🟢 Active |
-| 8 | `collector-ui-configs` | **5234** | 1 | [Open Feed](https://raw.githubusercontent.com/alirezauser67-coder/collector-UI/refs/heads/main/configs.txt) | 🟢 Active |
-| 9 | `vestranet-mix-b64` | **4817** | 1 | [Open Feed](https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/subscriptions/mix-base64.txt) | 🟢 Active |
-| 10 | `morpheus-iran` | **2812** | 1 | [Open Feed](https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/iran.txt) | 🟢 Active |
-| 11 | `nodefree-37` | **2752** | 1 | [Open Feed](https://raw.githubusercontent.com/peacefish/nodefree/main/sub/list/37.txt) | 🟢 Active |
-| 12 | `v2raycollector-tcp-cloudzy` | **2702** | 1 | [Open Feed](https://raw.githubusercontent.com/sorenadev-dev/v2rayCollector/refs/heads/main/sub/tcp-cloudzy.txt) | 🟢 Active |
-| 13 | `sub-61159f253e` | **2530** | 1 | [Open Feed](https://raw.githubusercontent.com/looomix/Node-Configs/refs/heads/main/configs/protocols/AllProtocols.txt) | 🟢 Active |
-| 14 | `sub-1ab4d0e74a` | **2530** | 1 | [Open Feed](https://gh-proxy.com/https://raw.githubusercontent.com/looomix/Node-Configs/refs/heads/main/configs/protocols/AllProtocols.txt) | 🟢 Active |
-| 15 | `fastnodes-verified` | **2126** | 1 | [Open Feed](https://raw.githubusercontent.com/rtwo2/FastNodes/main/sub/verified.txt) | 🟢 Active |
-| 16 | `sub-905c42f672` | **2059** | 1 | [Open Feed](https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vmess.txt) | 🟢 Active |
-| 17 | `morpheus-hysteria2` | **1802** | 1 | [Open Feed](https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/hysteria2.txt) | 🟢 Active |
-| 18 | `barabama-merged` | **1787** | 1 | [Open Feed](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.txt) | 🟢 Active |
-| 19 | `au1rxx-v2ray-b64` | **1582** | 1 | [Open Feed](https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/v2ray-base64.txt) | 🟢 Active |
-| 20 | `morpheus-best` | **1534** | 1 | [Open Feed](https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/best.txt) | 🟢 Active |
-| 21 | `sub-07d2577deb` | **1529** | 1 | [Open Feed](https://raw.githubusercontent.com/Mr-Meshky/vify/main/configs/all.txt) | 🟢 Active |
-| 22 | `sub-3d14def1fc` | **1492** | 1 | [Open Feed](https://raw.githubusercontent.com/MustafaBaqer/VestraNet-Nodes/main/protocols/vless.txt) | 🟢 Active |
-| 23 | `alirewa-config` | **1389** | 1 | [Open Feed](https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt) | 🟢 Active |
-| 24 | `zikko-all` | **1082** | 1 | [Open Feed](https://raw.githubusercontent.com/Z-ikko/ZikkO-Vpn-configs/main/sub/all.txt) | 🟢 Active |
-| 25 | `0xradikal-verified-b64` | **1071** | 1 | [Open Feed](https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs_base64.txt) | 🟢 Active |
-| 26 | `sub-f4dfaba9eb` | **992** | 1 | [Open Feed](https://raw.githubusercontent.com/sakazxc1400-creator/free-vpn-sub/data/output/sub-full.txt) | 🟢 Active |
-| 27 | `fastnodes-hysteria2` | **990** | 1 | [Open Feed](https://raw.githubusercontent.com/rtwo2/FastNodes/main/sub/protocols/hysteria2.txt) | 🟢 Active |
-| 28 | `fastnodes-top-ipv6` | **980** | 1 | [Open Feed](https://raw.githubusercontent.com/rtwo2/FastNodes/main/sub/top_ipv6.txt) | 🟢 Active |
-| 29 | `fastnodes-top` | **976** | 1 | [Open Feed](https://raw.githubusercontent.com/rtwo2/FastNodes/main/sub/top.txt) | 🟢 Active |
-| 30 | `sub-974e350c73` | **874** | 1 | [Open Feed](https://gitverse.ru/api/repos/ru-wbl/wl/raw/branch/master/KvRuVPN%2FKvRuVPN.txt) | 🟢 Active |
+| 1 | `sub-ab0cef52c8` | **64065** | 1 | [Open Feed](https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/all.txt) | 🟢 Active |
+| 2 | `sub-f8cf64fbe7` | **34845** | 1 | [Open Feed](https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/vless.txt) | 🟢 Active |
+| 3 | `sub-fb9fcd487c` | **26010** | 1 | [Open Feed](https://raw.githubusercontent.com/q31r/Qode-free-v2ray-proxy/main/nodes_full.txt) | 🟢 Active |
+| 4 | `sub-1df06b94c6` | **26010** | 1 | [Open Feed](https://raw.githubusercontent.com/q31r/Qode-free-v2ray-proxy/main/nodes_full_Base64.txt) | 🟢 Active |
+| 5 | `sub-ea35dcb436` | **25980** | 1 | [Open Feed](https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/tls.txt) | 🟢 Active |
+| 6 | `gfpcom-trojan` | **23895** | 1 | [Open Feed](https://raw.githubusercontent.com/wiki/gfpcom/free-proxy-list/lists/trojan.txt) | 🟢 Active |
+| 7 | `coldwater-all` | **16998** | 1 | [Open Feed](https://raw.githubusercontent.com/coldwater-10/V2ray-Config/main/All_Configs_Sub.txt) | 🟢 Active |
+| 8 | `sub-74e43e8906` | **14342** | 1 | [Open Feed](https://raw.githubusercontent.com/myominn062-svg/mk-studio-vpn-service/main/subscription.txt) | 🟢 Active |
+| 9 | `sub-034e94e168` | **14342** | 1 | [Open Feed](https://raw.githubusercontent.com/myominn062-svg/mk-studio-vpn-service/main/MK-Studio-VPN-All-Type.txt) | 🟢 Active |
+| 10 | `sub-228061fa8b` | **14342** | 1 | [Open Feed](https://raw.githubusercontent.com/myominn062-svg/mk-studio-vpn-service/main/all_configs.txt) | 🟢 Active |
+| 11 | `sub-ab3eac2a5a` | **14342** | 1 | [Open Feed](https://raw.githubusercontent.com/myominn062-svg/mk-studio-vpn-service/main/all_extracted_configs.txt) | 🟢 Active |
+| 12 | `shabane-merged` | **13835** | 1 | [Open Feed](https://raw.githubusercontent.com/shabane/kamaji/master/hub/merged.txt) | 🟢 Active |
+| 13 | `gfpcom-ss` | **13241** | 1 | [Open Feed](https://raw.githubusercontent.com/wiki/gfpcom/free-proxy-list/lists/ss.txt) | 🟢 Active |
+| 14 | `sub-82e23da177` | **11316** | 1 | [Open Feed](https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/reality.txt) | 🟢 Active |
+| 15 | `sub-f66beda748` | **10185** | 1 | [Open Feed](https://github.com/ssavnayt/AWCFG-CONFIG-LIST/raw/refs/heads/main/MahsaLeaks/01.07.2026/configs_mng_part1.txt) | 🟢 Active |
+| 16 | `sub-a49b1bb26c` | **9728** | 1 | [Open Feed](https://raw.githubusercontent.com/liMilCo/v2r/main/configs.txt) | 🟢 Active |
+| 17 | `sub-e3db3bf16c` | **9590** | 1 | [Open Feed](https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/shadowsocks.txt) | 🟢 Active |
+| 18 | `sub-315c6ed664` | **9518** | 1 | [Open Feed](https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/configs_base64.txt) | 🟢 Active |
+| 19 | `sub-654534efa6` | **9488** | 1 | [Open Feed](https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/trojan.txt) | 🟢 Active |
+| 20 | `sub-e5ac7ca80c` | **7612** | 1 | [Open Feed](https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/vmess.txt) | 🟢 Active |
+| 21 | `sub-6499c34d01` | **6103** | 1 | [Open Feed](https://raw.githubusercontent.com/AmazingCoderA/PypsCFG/main/output/WhiteFiltredHy2VlessTrojan.txt) | 🟢 Active |
+| 22 | `sub-1236bdffcd` | **6103** | 1 | [Open Feed](https://raw.githubusercontent.com/AmazingCoderA/PypsCFG/main/output/WhiteFiltredHy2VlessTrojan.b64) | 🟢 Active |
+| 23 | `sub-9f2d1ce793` | **6103** | 1 | [Open Feed](https://cdn.jsdelivr.net/gh/AmazingCoderA/PypsCFG@main/output/WhiteFiltredHy2VlessTrojan.txt) | 🟢 Active |
+| 24 | `sub-2bb498cd95` | **5913** | 1 | [Open Feed](https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/light/configs.txt) | 🟢 Active |
+| 25 | `sub-005a0e2b44` | **5913** | 1 | [Open Feed](https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/light/configs_base64.txt) | 🟢 Active |
+| 26 | `sub-ca154c863d` | **5659** | 1 | [Open Feed](https://raw.githubusercontent.com/myominn062-svg/mk-studio-vpn-service/main/subscription-vless.txt) | 🟢 Active |
+| 27 | `sub-bf35641e27` | **5659** | 1 | [Open Feed](https://raw.githubusercontent.com/myominn062-svg/mk-studio-vpn-service/main/vless_configs.txt) | 🟢 Active |
+| 28 | `barry-far-all-b64` | **5333** | 1 | [Open Feed](https://raw.githubusercontent.com/barry-far/V2ray-config/main/All_Configs_base64_Sub.txt) | 🟢 Active |
+| 29 | `collector-ui-configs` | **5234** | 1 | [Open Feed](https://raw.githubusercontent.com/alirezauser67-coder/collector-UI/refs/heads/main/configs.txt) | 🟢 Active |
+| 30 | `sub-8acc87dfcf` | **4980** | 1 | [Open Feed](https://raw.githubusercontent.com/AmazingCoderA/PypsCFG/main/output/BlackFiltredHy2VlessTrojan.txt) | 🟢 Active |
 
 ## 🧭 Discovery Queue & Exploration Horizon
 
 - Channels waiting for deep-inspection in next cycle: **7**
-- Unique query patterns synthesized: **41**
-- NVIDIA Nemotron API calls (last run / cumulative): **0** / **1858**
+- Unique query patterns synthesized: **112**
+- NVIDIA Nemotron API calls (last run / cumulative): **143** / **2001**
 
 ---
 *Automated intelligence powered by NavaRoute Pipeline*
