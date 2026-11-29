@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1NjLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-29T14:40:39.199930+00:00
+# snapshot-time: 2026-11-29T22:19:58.794642+00:00
 
 vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.240.125.12:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v2-6b09ce88.vmagnum.win&fp=ios&type=tcp&headerType=none#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-tcp%20%7C%20src%3Afree18-v

@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL01hLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-29T14:40:39.199930+00:00
+# snapshot-time: 2026-11-29T22:19:58.794642+00:00
 
-vless://8251213a-d8d8-4386-990e-eb278943292d@18.144.176.31:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o&security=reality&sid=99d2b87fbd&sni=www.amd.com&type=tcp#%5B%F0%9F%87%B2%F0%9F%87%A6%20MA%5D%20VLESS-Reality%20%7C%20src%3Asub-0412351d9b
+vless://8251213a-d8d8-4386-990e-eb278943292d@18.144.176.31:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o&security=reality&sid=99d2b87fbd&sni=www.amd.com&type=tcp#%5B%F0%9F%87%B2%F0%9F%87%A6%20MA%5D%20VLESS-Reality%20%7C%20src%3Asub-175d8dd145

@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0NuLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-29T14:40:39.199930+00:00
+# snapshot-time: 2026-11-29T22:19:58.794642+00:00
 
-vless://b69cf773-da16-486e-afce-a45b94f998b3@185.206.171.66:8443?type=ws&security=tls&fp=firefox&host=senflarelink-node-7uv.pages.dev#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20VLESS-ws%20%7C%20src%3Asub-ea35dcb436
+vless://b69cf773-da16-486e-afce-a45b94f998b3@185.206.171.66:8443?type=ws&security=tls&fp=firefox&host=senflarelink-node-7uv.pages.dev#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs

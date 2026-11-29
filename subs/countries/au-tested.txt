@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0F1LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-29T14:40:39.199930+00:00
+# snapshot-time: 2026-11-29T22:19:58.794642+00:00
 
 vless://03fcc618-b93d-6796-6aed-8a38c975d581@82.117.225.12:443?allowInsecure=0&encryption=none&headerType=none&host=kuruish.org&insecure=0&security=tls&sni=kuruish.org&type=tcp#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-tcp%20%7C%20src%3Asub-42245810b7
