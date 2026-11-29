@@ -50,7 +50,9 @@ class TestPublicMigration(unittest.TestCase):
                     # stats table has no row for them; their row counts
                     # are pinned against tier1_results.json instead
                     # (tests/test_tier1.py TierVariantCountsTests).
-                    if not is_tested_variant(path.stem):
+                    # speed-100 is published by the speedtest workflow,
+                    # not the aggregator, so it has no README stats row.
+                    if not is_tested_variant(path.stem) and path.stem != "speed-100":
                         self.assertEqual(counts[path.relative_to(ROOT / "subs").as_posix()], len(rows))
                 else:
                     # Sample mode: the base64 mirror still covers every
@@ -103,8 +105,10 @@ class TestPublicMigration(unittest.TestCase):
             # snapshot: they legitimately lag the latest aggregation
             # (a feed refresh drops configs the last tier run passed),
             # so their identities may no longer be in all.txt.
+            # speed-100 is a point-in-time measurement snapshot from
+            # the speedtest workflow, so it legitimately lags too.
             for name, group in groups.items():
-                if is_tested_variant(Path(name).stem):
+                if is_tested_variant(Path(name).stem) or Path(name).stem == "speed-100":
                     continue
                 self.assertTrue(group <= all_nodes, "feed contains identity outside accepted public pool")
             self.assertTrue(groups["fastest-100.txt"] <= groups["online.txt"])
