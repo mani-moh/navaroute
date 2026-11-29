@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1NjLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-29T04:08:32.763905+00:00
+# snapshot-time: 2026-11-29T14:40:39.199930+00:00
 
-vless://7967bf59-57e3-4cde-9898-527b0fe60022@154.198.173.7:8443?security=tls&type=ws&path=%2Fdula%3FTelegram-WangCai2fp%3Dchrome&host=speed.dulacloud.store&sni=speed.dulacloud.store&fp=chrome#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-ws%20%7C%20src%3A0xradikal-all%20%7C%2018ms
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.240.125.12:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v2-6b09ce88.vmagnum.win&fp=ios&type=tcp&headerType=none#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-tcp%20%7C%20src%3Afree18-v

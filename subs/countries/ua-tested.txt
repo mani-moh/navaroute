@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1VhLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-29T04:08:32.763905+00:00
+# snapshot-time: 2026-11-29T14:40:39.199930+00:00
 
-vless://adcaa148-7c66-4282-a81a-99ec8afa029d@82.118.19.153:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE&sid=670ed9f350bd8ee0#%5B%F0%9F%87%BA%F0%9F%87%A6%20UA%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
+vless://adcaa148-7c66-4282-a81a-99ec8afa029d@82.118.19.153:443?encryption=none&type=tcp&security=reality&fp=firefox&pbk=Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE&sni=www.cloudflare.com&sid=670ed9f350bd8ee0&flow=xtls-rprx-vision#%5B%F0%9F%87%BA%F0%9F%87%A6%20UA%5D%20VLESS-Reality%20%7C%20src%3Asub-0412351d9b

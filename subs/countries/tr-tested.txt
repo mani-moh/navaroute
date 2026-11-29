@@ -1,6 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1RyLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-29T04:08:32.763905+00:00
+# snapshot-time: 2026-11-29T14:40:39.199930+00:00
 
-vless://d63b4d0c-dbec-403a-8597-8b4ab557337d@188.132.174.62:42238?path=%2Fwebsocket&security=none&encryption=none&type=ws#%5B%F0%9F%87%B9%F0%9F%87%B7%20TR%5D%20VLESS-ws%20%7C%20src%3Aheliataromi-confighub-mixed
-vless://9c69546a-e435-4037-bc63-f9e5829a8be3@185.141.34.93:443?encryption=none&flow=xtls-rprx-vision&pbk=k_DjUz2cP6QGuDVwyvTrk3QTuJVntXCPjxJmO-UZchI&security=reality&sid=9f07e56cfce2b9a3&sni=static.lormit.digital&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%B7%20TR%5D%20VLESS-Reality%20%7C%20src%3Asub-07d2577deb
+vless://d63b4d0c-dbec-403a-8597-8b4ab557337d@188.132.174.62:42238?path=%2Fwebsocket&security=none&encryption=none&type=ws#%5B%F0%9F%87%B9%F0%9F%87%B7%20TR%5D%20VLESS-ws%20%7C%20src%3Abarry-far-all
+vless://5f5b76da-5c1b-4497-bf18-d5525effce9d@edge-de.panelcity1.ir:40324?encryption=mlkem768x25519plus.native.0rtt.gMqC6MuZ6eZYHyYN5hnAmqLk8p4wlo5RMLyrH-6OOWE&security=none&type=tcp&headerType=none#%5B%F0%9F%87%B9%F0%9F%87%B7%20TR%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://86420b69-84f9-4726-ab17-fb0a7bc05d8f@31.58.191.93:443?security=reality&pbk=0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo&sid=3b1a6acf74e481e7&sni=n4.fernstatic.com&type=xhttp#%5B%F0%9F%87%B9%F0%9F%87%B7%20TR%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
