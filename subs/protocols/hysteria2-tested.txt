@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgUHJvdG9jb2xzL0h5c3RlcmlhMi1UZXN0ZWQgKFBhdHRuIFJlYWxwaW5nKQ==
 #profile-update-interval: 2
-# snapshot-time: 2026-11-29T22:19:58.794642+00:00
+# snapshot-time: 2026-11-30T04:42:52.586971+00:00
 
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?insecure=1&sni=promo.betust.net&path=%2F#%5B%F0%9F%87%B8%F0%9F%87%AA%20SE%5D%20Hysteria2%20%7C%20src%3Alalatinahub-mineral
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?security=tls&sni=promo.betust.net#%5B%F0%9F%87%B8%F0%9F%87%AA%20SE%5D%20Hysteria2%20%7C%20src%3Alalatinahub-mineral
@@ -20,6 +20,7 @@ hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sec
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337?insecure=1&sni=mother-earth.fyi%23#%5B%F0%9F%87%A6%F0%9F%87%AA%20AE%5D%20Hysteria2%20%7C%20src%3Asub-1924222fbd
 hysteria2://Cqx5aT9Zux@185.200.199.179:54706?insecure=1#%5B%F0%9F%87%B3%F0%9F%87%B1%20NL%5D%20Hysteria2%20%7C%20src%3Aautomergepublicnodes-list
 hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@94.183.164.119:24403?sni=docs.blog-forme.ru&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Aheliataromi-confighub-mixed
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?sni=mother-earth.fyi&path=%2F#%5B%F0%9F%87%A6%F0%9F%87%AA%20AE%5D%20Hysteria2%20%7C%20src%3Aheliataromi-confighub-mixed
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?insecure=1&security=tls&sni=mother-earth.fyi#%5B%F0%9F%87%A8%F0%9F%87%AD%20CH%5D%20Hysteria2%20%7C%20src%3Asub-4720dc9ee3
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.190:13337?insecure=0&sni=mother-earth.fyi#%5B%F0%9F%87%A6%F0%9F%87%AA%20AE%5D%20Hysteria2%20%7C%20src%3Asub-f4dfaba9eb
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=mother-earth.fyi&auth=900c8c92-1979-4c7c-8f2f-63e87d53d8fe#%5B%F0%9F%87%A6%F0%9F%87%AA%20AE%5D%20Hysteria2%20%7C%20src%3Asub-0412351d9b

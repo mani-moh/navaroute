@@ -1,8 +1,9 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0tyLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-29T22:19:58.794642+00:00
+# snapshot-time: 2026-11-30T04:42:52.586971+00:00
 
 vless://21096a6d-88df-49c7-8882-d09e73b4da95@w.fugui.us:443?security=reality&type=tcp&packetEncoding=xudp&sni=w.fugui.us&fp=chrome&flow=xtls-rprx-vision&sid=9cab9354c40d5f68&pbk=J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4&encryption=none#%5B%F0%9F%87%B0%F0%9F%87%B7%20KR%5D%20VLESS-Reality%20%7C%20src%3Abarabama-merged
+vless://db906786-8c49-4b17-9182-cea680ef954d@krd.80782636.xyz:443?path=%2Fkw7x2mq9%23TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2048&security=tls&encryption=none&insecure=0&host=krd.80782636.xyz&fp=chrome&type=ws&allowInsecure=0&sni=krd.80782636.xyz#%5B%F0%9F%87%B0%F0%9F%87%B7%20KR%5D%20VLESS-ws%20%7C%20src%3Asub-42245810b7
 vmess://eyJhaWQiOiAiMCIsICJuZXQiOiAidGNwIiwgInNjeSI6ICJhdXRvIiwgInRscyI6ICJub25lIiwgInR5cGUiOiAiIiwgInYiOiAiMiIsICJuYW1lIjogInYyZ28gfCDwn4ew8J+HtyBLUiB8IFZNRVNTIHwgMjUiLCAicHMiOiAiW/Cfh7Dwn4e3IEtSXSBWTWVzcy10Y3AgfCBzcmM6c3ViLTkwNWM0MmY2NzIiLCAiYWRkIjogIjE0MC4yMzguMi4yNTAiLCAicG9ydCI6IDQ0MywgImlkIjogIjQxYTcwODlhLTA0MGItNDUzOC04YjhkLTAxMDkwMjQwNWJkZSJ9
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJwYXRoIjogIi9jY3R2MTMubTN1OCIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgIm5hbWUiOiAi8J+UpUpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTvCfn6MiLCAidGxzIjogIm5vbmUiLCAicHMiOiAiW/Cfh7Dwn4e3IEtSXSBWTWVzcy13cyB8IHNyYzpzdWItZTVhYzdjYTgwYyIsICJhZGQiOiAiMTMyLjE0NS44MC4yMzAiLCAicG9ydCI6IDgwLCAiaWQiOiAiNTE1NTg2MGUtZDA3ZC00NmMzLTkxMjgtM2FmYmQ4NDYyNmM3In0=
 hysteria2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?insecure=1&sni=hy2-kr.whuiy.xyz&obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM&path=%2F#%5B%F0%9F%87%B0%F0%9F%87%B7%20KR%5D%20Hysteria2%20%7C%20src%3A0xradikal-all

@@ -1,4 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL056LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-29T22:19:58.794642+00:00
+# snapshot-time: 2026-11-30T04:42:52.586971+00:00
 
+wireguard://cIq%2B3tcHVT7gRMl4kIv0WE68ERiTmDtA7rhyHhLJ%2Fmg%3D@103.108.94.164:80?address=100.80.234.177%2F32&dns=1.1.1.1%2C8.8.8.8%2C208.67.222.222%2C2606%3A4700%3A4700%3A%3A1111&mtu=1300&presharedkey=N%2FgfMZSjvP8mbXfVP2hnD5CX8BkGvOyheJ67mCpD%2BQQ%3D&publickey=el0He87GLmmywBmn7ErEiuKd5Bjc6Q4zWciL86rYcxw%3D&reserved=0%2C0%2C0#%5B%F0%9F%87%B3%F0%9F%87%BF%20NZ%5D%20WireGuard%20%7C%20src%3Asub-6432c37b15
