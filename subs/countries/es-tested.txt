@@ -1,8 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0VzLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-30T04:42:52.586971+00:00
+# snapshot-time: 2026-11-30T17:34:29.743151+00:00
 
-vless://af3631e1-b5ca-430c-8d1c-bf6ea25041f4@185.18.250.2:443?encryption=none&fp=chrome&host=worker3.fotatoc62553.workers.dev&path=%2FZSwEHuFy9lC7zgDp&security=tls&sni=worker3.fotatoc62553.workers.dev&type=ws#%5B%F0%9F%87%AA%F0%9F%87%B8%20ES%5D%20VLESS-ws%20%7C%20src%3A0xradikal-all
-vless://12c53e32-e589-47d6-b857-e4132294f767@46.28.71.247:443?security=reality&pbk=v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE&sid=0dfc23fe80778c00&fp=firefox&sni=www.cloudflare.com&flow=xtls-rprx-vision#%5B%F0%9F%87%AA%F0%9F%87%B8%20ES%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
-vless://4201786b-d99b-4147-a5f0-20d47acddb81@38917fx.es9.h1clayd.click:443?security=reality&type=xhttp&packetEncoding=xudp&sni=38917fx.es9.h1clayd.click&sid=d5501b156391e01d&pbk=4mgkA2kT_Im0rkGi-fVSUU5CyF5xvMVcjA6MXBSEDAA&mode=auto&fp=safari#%5B%F0%9F%87%AA%F0%9F%87%B8%20ES%5D%20VLESS-Reality%20%7C%20src%3Asub-175d8dd145
-vless://4201786b-d99b-4147-a5f0-20d47acddb81@196.196.149.80:443?security=reality&pbk=7efBhLzPwoTtEC1GlukCdiTllobUfa2_XuAKNSLJx30&sid=e7cffac9f8cfb434&fp=chrome&sni=b3cd32g.es1.h1clayd.click&type=grpc&serviceName=&mode=gun#%5B%F0%9F%87%AA%F0%9F%87%B8%20ES%5D%20VLESS-Reality%20%7C%20src%3Asub-51b7406fd4
+vless://00799b08-1090-4ed3-bec0-0fa26816a703@186.246.8.13:443?alpn=h2%2Chttp%2F1.1&encryption=none&host=wnl.bootless.ru&mode=auto&path=%2Fapi%2Fv2%2Fstream&security=tls&sni=wnl.bootless.ru&type=xhttp&fp=random#%5B%F0%9F%87%AA%F0%9F%87%B8%20ES%5D%20VLESS-xhttp%20%7C%20src%3Aewecrow78-whitelist1

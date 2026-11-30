@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0F1LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-30T04:42:52.586971+00:00
+# snapshot-time: 2026-11-30T17:34:29.743151+00:00
 
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@82.117.225.12:443?allowInsecure=0&encryption=none&headerType=none&host=kuruish.org&insecure=0&security=tls&sni=kuruish.org&type=tcp#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-tcp%20%7C%20src%3Asub-42245810b7
+vmess://eyJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIvP1RlbGVncmFtLS0tUExBTkJfTkVULS0tUExBTkJfTkVULS0tUExBTkJfTkVULS0tUExBTkJfTkVUIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAic2N5IjogImF1dG8iLCAic25pIjogIiIsICJ0bHMiOiAiIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAicHMiOiAiW/Cfh6bwn4e6IEFVXSBWTWVzcy10Y3AgfCBzcmM6bGFsYXRpbmFodWItbWluZXJhbCIsICJhZGQiOiAiMzguOTEuMTA3LjQ5IiwgInBvcnQiOiAxODAwMCwgImlkIjogImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSJ9

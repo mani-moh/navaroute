@@ -1,17 +1,18 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgUHJvdG9jb2xzL1Ryb2phbi1UZXN0ZWQgKFBhdHRuIFJlYWxwaW5nKQ==
 #profile-update-interval: 2
-# snapshot-time: 2026-11-30T04:42:52.586971+00:00
+# snapshot-time: 2026-11-30T17:34:29.743151+00:00
 
 trojan://DdshthlezG@95.47.138.133:443?allowInsecure=0&sni=us1.wxgqlfx.vip&ws=1&wspath=%2FTG%40wxgqlfx#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Asub-654534efa6
-trojan://humanity@2.144.21.112:40443?allowInsecure=1&host=www.ignitelimit.com&insecure=1&path=%2Fassignment&security=tls&sni=www.ignitelimit.com&type=ws#%5B%F0%9F%87%A8%F0%9F%87%AD%20CH%5D%20Trojan-ws%20%7C%20src%3Asub-df3e9480d1
+trojan://humanity@2.144.21.112:40443?allowInsecure=1&host=www.ignitelimit.com&insecure=1&path=%2Fassignment&security=tls&sni=www.ignitelimit.com&type=ws#%5B%F0%9F%87%A8%F0%9F%87%AD%20CH%5D%20Trojan-ws%20%7C%20src%3Asub-654534efa6
 trojan://PQ05174892@precious-stag.rooster465.autos:443?allowInsecure=1#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Asub-654534efa6
 trojan://telegram-id-privatevpns@52.47.180.25:22222?allowInsecure=0&sni=trojan.burgerip.co.uk#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Asub-654534efa6
 trojan://d6b8011a-c725-435a-9fec-bf6d3530392c@31.12.75.178:2096?sni=vle.amclubdns.dpdns.org#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Asub-654534efa6
 trojan://humanity@45.130.125.75:443?host=www.calmlunch.com&path=%2Fassignment&sni=www.calmlunch.com&type=ws#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Asub-0de189a2a4
 trojan://humanity@45.130.125.75:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Asub-0de189a2a4
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@bitter-math-4364.vpnetwork3567.workers.dev:443?security=tls&sni=bitter-math-4364.vpnetwork3567.workers.dev&alpn=http%2F1.1&type=ws&host=bitter-math-4364.vpnetwork3567.workers.dev&path=%2F&fp=android#%5B%F0%9F%87%A8%F0%9F%87%A6%20CA%5D%20Trojan-ws%20%7C%20src%3Aigareck-ss-all
+trojan://b95ed9ae-517c-4905-b051-b8873c99a1b6@82.27.116.181:443?sni=jszzlanand.pages.dev&fp=chrome&type=ws&path=%2F%3Fed%3D2048&host=jszzlanand.pages.dev#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@bitter-math-4364.vpnetwork3567.workers.dev:443?security=tls&sni=bitter-math-4364.vpnetwork3567.workers.dev&alpn=http%2F1.1&type=ws&host=bitter-math-4364.vpnetwork3567.workers.dev&path=%2F&fp=android#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Aigareck-ss-all
 trojan://963A4918-A630-29DA-A873-093CDF8AD784@bitter-math-4364.vpnetwork3567.workers.dev:443?sni=bitter-math-4364.vpnetwork3567.workers.dev&type=ws&path=%2F&alpn=http%2F1.1&fp=chrome#%5B%F0%9F%87%BA%F0%9F%87%A6%20UA%5D%20Trojan-ws%20%7C%20src%3Abarabama-merged
 trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=chrome&type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asub-0412351d9b
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@lingering-fire-1fe9.vpnetwork3567.workers.dev:443?type=ws&security=tls&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&alpn=http%2F1.1&fp=ios#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20Trojan-ws%20%7C%20src%3Aigareck-ss-all
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@lingering-fire-1fe9.vpnetwork3567.workers.dev:443?type=ws&security=tls&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&alpn=http%2F1.1&fp=ios#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Asub-0412351d9b
 trojan://1234567890@138.124.24.229:443?allowInsecure=0&sni=kfm-bn0.pages.dev&ws=1&wspath=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%B8%F0%9F%87%AA%20SE%5D%20Trojan%20%7C%20src%3Asub-1236bdffcd
 trojan://PQ05174892@13.212.186.116:443?sni=eminent-panther.rooster465.autos&allowInsecure=1&type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asub-654534efa6

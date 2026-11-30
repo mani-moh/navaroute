@@ -1,5 +1,9 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1NjLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-30T04:42:52.586971+00:00
+# snapshot-time: 2026-11-30T17:34:29.743151+00:00
 
 vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.240.125.12:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=api-v2-6b09ce88.vmagnum.win&fp=ios&type=tcp&headerType=none#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-tcp%20%7C%20src%3Afree18-v
+vless://7967bf59-57e3-4cde-9898-527b0fe60022@154.194.0.7:8443?security=tls&type=ws&path=%2Fdula%3FTelegram-WangCai2&host=speed.dulacloud.store&ed=2560&sni=speed.dulacloud.store&fp=chrome&encryption=none#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
+vless://7967bf59-57e3-4cde-9898-527b0fe60022@156.243.246.7:8443?security=tls&type=ws&path=%2Fdula%3FTelegram-WangCai2&host=speed.dulacloud.store&sni=speed.dulacloud.store&fp=chrome#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
+vless://7967bf59-57e3-4cde-9898-527b0fe60022@154.198.173.7:8443?security=tls&type=ws&path=%2Fdula%3FTelegram-WangCai2fp%3Dchrome&host=speed.dulacloud.store&sni=speed.dulacloud.store&fp=chrome#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.149.34:443?mode=auto&path=%2F1812842934d4&security=reality&encryption=none&pbk=LsaTohbE6CqCH9UbYKwIybVXG3E5Wgz_X9czqas2LAI&fp=chrome&type=xhttp&sni=35295cx.us8.h1clayd.click&sid=9acff4d98e2fbcc6#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6

@@ -1,8 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1JvLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-30T04:42:52.586971+00:00
+# snapshot-time: 2026-11-30T17:34:29.743151+00:00
 
-vless://4201786b-d99b-4147-a5f0-20d47acddb81@13.141.36.63:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&security=reality&sid=6976d670818644cc&sni=4935e4t.de25.h1clayd.click&type=tcp#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-Reality%20%7C%20src%3Asub-f4dfaba9eb
-vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?security=reality&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&sid=d06d78e974491b6e&fp=firefox&sni=www.cloudflare.com&flow=xtls-rprx-vision#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
-vless://640bc89e-24e6-415c-a995-a00d2835fb5f@38.79.154.181:8443?encryption=none&fp=&host=38.79.154.181&mode=auto&path=%2F39865cd33a51&pbk=bmPT_vmVF1Q3jWIl9TaMXxqb6Lt5aF3IgdMR1tjXg3M&security=reality&sid=49d12c44b3fcce8a&sni=www.google.com&type=xhttp#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-Reality%20%7C%20src%3Afarid-karimi-vless-iran
-vless://640bc89e-24e6-415c-a995-a00d2835fb5f@38.79.154.181:8443?encryption=none&type=xhttp&mode=auto&host=38.79.154.181&path=%2F39865cd33a51&security=reality&pbk=bmPT_vmVF1Q3jWIl9TaMXxqb6Lt5aF3IgdMR1tjXg3M&sni=www.google.com&sid=49d12c44b3fcce8a#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-Reality%20%7C%20src%3Asub-0412351d9b
+vless://4201786b-d99b-4147-a5f0-20d47acddb81@13.141.36.63:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&security=reality&sid=6976d670818644cc&sni=4935e4t.de25.h1clayd.click&type=tcp#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-Reality%20%7C%20src%3Asub-1924222fbd
+vless://640bc89e-24e6-415c-a995-a00d2835fb5f@38.79.154.181:8443?encryption=none&fp=&host=38.79.154.181&mode=auto&path=%2F39865cd33a51&pbk=bmPT_vmVF1Q3jWIl9TaMXxqb6Lt5aF3IgdMR1tjXg3M&security=reality&sid=49d12c44b3fcce8a&sni=www.google.com&type=xhttp#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-Reality%20%7C%20src%3Ashabane-merged
+vless://640bc89e-24e6-415c-a995-a00d2835fb5f@38.79.154.181:8443?security=reality&type=xhttp&path=%2F39865cd33a51&host=38.79.154.181&packetEncoding=xudp&sni=www.google.com&fp=firefox&sid=49d12c44b3fcce8a&pbk=bmPT_vmVF1Q3jWIl9TaMXxqb6Lt5aF3IgdMR1tjXg3M&encryption=none#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-Reality%20%7C%20src%3Abarabama-merged
