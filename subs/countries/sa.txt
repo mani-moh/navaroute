@@ -1,9 +1,8 @@
 #profile-title: base64:TmF2YVJvdXRlIFNBIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-11-29T20:08:55.399512+00:00
+# snapshot-time: 2026-11-30T06:49:43.837549+00:00
 
-vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform128.golnamakcert.top:80?type=ws&headerType=none&host=platform128.halalkhor.info&path=%2Fplatform128#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3A0xradikal-all%20%7C%20292ms
-vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform128.golnamakcert.top:80?host=platform128.halalkhor.info&path=%2Fplatform128&security=none&sni=platform128.halalkhor.info&type=ws#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3Asub-757c8dc370
+vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform128.golnamakcert.top:80?host=platform128.halalkhor.info&path=%2Fplatform128&security=none&sni=platform128.halalkhor.info&type=ws#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3Asub-540445d8f2
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyOTE2MTUwZWZlZGQyZDE3@154.205.134.155:24851#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjYjQyNThkYzFiNTM2MTNj@163.171.207.11:29463#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20SS%20%7C%20src%3Asub-07d2577deb
 vless://e332f028-d343-5b44-8016-b3130f39e133@81.208.170.142:1500?sni=www.ebay.com&type=grpc&fp=chrome&security=tls#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-grpc%20%7C%20src%3Aautomergepublicnodes-list
@@ -12,14 +11,16 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2OTFlYWZkZmZkOWE4MWUw@154.205.134.155:11651#
 vless://b09dfed1-90fa-4353-8bdf-de1edb2e2d79@91.209.253.25:443?security=tls&type=ws&path=%2Fproxyip%3Dus.xiabibi.cf&host=nb.lovecf.ggff.net&packetEncoding=xudp&sni=nb.lovecf.ggff.net&fp=chrome#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3Aleon406-subcrawler-vless
 vless://b09dfed1-90fa-4353-8bdf-de1edb2e2d79@91.209.253.229:443?encryption=none&security=tls&sni=nb.lovecf.ggff.net&fp=chrome&type=ws&host=nb.lovecf.ggff.net&path=%2F#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
 vless://b09dfed1-90fa-4353-8bdf-de1edb2e2d79@91.209.253.244:443?encryption=none&security=tls&sni=nb.lovecf.ggff.net&fp=chrome&type=ws&host=nb.lovecf.ggff.net&path=%2F#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
+vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform128.golnamakcert.top:80?type=ws&headerType=none&host=platform128.halalkhor.info&path=%2Fplatform128#%5Bsource-claimed%5D%20%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3A0xradikal-all
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjYjQyNThkYzFiNTM2MTNj@163.171.207.11:29464#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20SS%20%7C%20src%3Asub-07d2577deb
-vless://b09dfed1-90fa-4353-8bdf-de1edb2e2d79@91.209.253.119:443?path=%2Fproxyip%3Dus.xiabibi.cf&security=tls&encryption=none&insecure=0&host=nb.lovecf.ggff.net&fp=chrome&type=ws&allowInsecure=0&sni=nb.lovecf.ggff.net#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3Afarid-karimi-vless-iran
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnOEJXYVk4RlloS2ZWTU9UOU4wSUlC@154.205.134.132:8443#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20SS%20%7C%20src%3Asub-e3db3bf16c
+vless://b09dfed1-90fa-4353-8bdf-de1edb2e2d79@91.209.253.119:443?path=%2Fproxyip%3Dus.xiabibi.cf&security=tls&encryption=none&insecure=0&host=nb.lovecf.ggff.net&fp=chrome&type=ws&allowInsecure=0&sni=nb.lovecf.ggff.net#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3Ashabane-merged
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnOEJXYVk4RlloS2ZWTU9UOU4wSUlC@154.205.134.132:8443#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20SS%20%7C%20src%3Asub-ab0cef52c8
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyOTE2MTUwZWZlZGQyZDE3@154.205.134.155:24854#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20SS%20%7C%20src%3Asub-07d2577deb
 vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform128.golnamakcert.top:80?security=false&fp=chrome&type=ws&headerType=none&host=platform128.halalkhor.info&path=%2Fplatform128#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3Asub-757c8dc370
 trojan://humanity@185.246.217.148:443?sni=www.cordweave.com&type=ws&path=%2Fassignment#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan
+ss://YWVzLTI1Ni1nY206ZzVNZUQ2RnQzQ1dsSklk@156.244.8.155:5004#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20SS%20%7C%20src%3Agfpcom-ss
 vless://b09dfed1-90fa-4353-8bdf-de1edb2e2d79@91.209.253.68:443?encryption=none&security=tls&sni=nb.lovecf.ggff.net&fp=chrome&type=ws&host=nb.lovecf.ggff.net&path=%2F#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
-vless://5dc15e15-f285-4a9d-959b-0e4fbdd77b63@172.64.145.94:443?security=tls&fp=chrome&sni=powered-by-surena.configfarsi695fd01a94fe7.workers.dev&type=ws&headerType=none&host=powered-by-surena.configfarsi695fd01a94fe7.workers.dev&path=%2Ffp%3Dchrome#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3Asub-175d8dd145
+vless://e332f028-d343-5b44-8016-b3130f39e133@81.208.170.142:1500?security=reality&encryption=none&pbk=VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE&fp=random&type=grpc&sni=www.ebay.com&sid=775eb6408888248e#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-Reality%20%7C%20src%3Amiladtahanian-mixed-iran
 vless://b09dfed1-90fa-4353-8bdf-de1edb2e2d79@91.209.253.42:443?encryption=none&security=tls&sni=nb.lovecf.ggff.net&fp=chrome&type=ws&host=nb.lovecf.ggff.net&path=%2F#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
 trojan://sI0wl1bvYlSXu2RsMSAtAIMM@starlink-sa.251313.xyz:443?sni=www.cloudflare.com&type=tcp#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3YmM4ZWVmZmQwMzI1MTQx@154.205.134.251:11201#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20SS%20%7C%20src%3Asub-07d2577deb
@@ -39,3 +40,4 @@ vless://b09dfed1-90fa-4353-8bdf-de1edb2e2d79@91.209.253.229:443?path=%2Fproxyip%
 vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform128.golnamakcert.top:80?security=tls&type=ws&path=%2Fplatform128&host=platform128.halalkhor.info#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3Alorenzazy7kenyon-v2ray-base64
 vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform128.golnamakcert.top:80?fp=unsafe&host=platform128.halalkhor.info&path=%2Fplatform128&security=none&type=ws#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3Asub-757c8dc370
 vless://b09dfed1-90fa-4353-8bdf-de1edb2e2d79@91.209.253.119:443?encryption=none&security=tls&sni=nb.lovecf.ggff.net&fp=chrome&type=ws&host=nb.lovecf.ggff.net&path=%2F#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
+vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform128.golnamakcert.top:80?type=ws&host=platform128.halalkhor.info&path=%2Fplatform128#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3Aautomergepublicnodes-list
