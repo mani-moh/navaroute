@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL05vLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-30T17:34:29.743151+00:00
+# snapshot-time: 2026-12-01T08:00:10.848182+00:00
 
-vless://e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4@138.124.125.193:10444?encryption=none&type=tcp&security=reality&fp=chrome&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sni=ads.x5.ru&sid=8debcf36f1cc69ff&flow=xtls-rprx-vision#%5B%F0%9F%87%B3%F0%9F%87%B4%20NO%5D%20VLESS-Reality%20%7C%20src%3Asub-0412351d9b
+vless://3de54b98-fdfe-4a8d-ae72-f2458dd5e5f4@chicago.gosgenarchive.com:443?type=xhttp&security=reality&sni=chicago.gosgenarchive.com&pbk=4ltYIatUJFFjrW8ZBDGLJaun0BnYIgxn-jmpmTEDGyc&fp=safari&host=chicago.gosgenarchive.com&extra=%7B%22mode%22%3A%22auto%22%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22400-600%22%2C%22hMaxReusableSecs%22%3A%22600-900%22%7D%7D&mode=auto#%5B%F0%9F%87%B3%F0%9F%87%B4%20NO%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a

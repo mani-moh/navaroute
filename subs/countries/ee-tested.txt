@@ -1,8 +1,11 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0VlLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-30T17:34:29.743151+00:00
+# snapshot-time: 2026-12-01T08:00:10.848182+00:00
 
-vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.32:5269?security=reality&type=tcp&packetEncoding=none&sni=max.ru&fp=chrome&sid=4b198dc3bfffb7af&pbk=meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA#%5B%F0%9F%87%AA%F0%9F%87%AA%20EE%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
 vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.32:5269?type=tcp&security=tls&sni=max.ru&fp=chrome#%5B%F0%9F%87%AA%F0%9F%87%AA%20EE%5D%20VLESS-tcp%20%7C%20src%3Alorenzazy7kenyon-v2ray-base64
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@one.alpheratzz.org:8443?type=raw&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&alpn=h2&flow=xtls-rprx-vision&fp=qq#%5B%F0%9F%87%AA%F0%9F%87%AA%20EE%5D%20VLESS-raw%20%7C%20src%3Aewecrow78-whitelist1
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.190:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp&fp=ios#%5B%F0%9F%87%AA%F0%9F%87%AA%20EE%5D%20VLESS-tcp%20%7C%20src%3Asub-1ab4d0e74a
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.182:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp&fp=edge#%5B%F0%9F%87%AA%F0%9F%87%AA%20EE%5D%20VLESS-tcp%20%7C%20src%3Asub-0f67e9280e
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@one.alpheratzz.org:8443?type=raw&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&alpn=h2&flow=xtls-rprx-vision&fp=qq#%5B%F0%9F%87%AA%F0%9F%87%AA%20EE%5D%20VLESS-raw%20%7C%20src%3Amorpheus-iran
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.143.239.6:443?type=grpc&security=reality&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&serviceName=204adda7e3da#%5B%F0%9F%87%AA%F0%9F%87%AA%20EE%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?encryption=none&security=reality&type=grpc&serviceName=204adda7e3da&mode=gun&sni=717252g.nl8.h1clayd.click&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28#%5B%F0%9F%87%AA%F0%9F%87%AA%20EE%5D%20VLESS-Reality%20%7C%20src%3Asub-3d14def1fc
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@one.alpheratzz.org:8443?type=raw&security=tls&flow=xtls-rprx-vision&fp=qq&sni=usr-6b09ce88-api-v3.alcors.net#%5B%F0%9F%87%AA%F0%9F%87%AA%20EE%5D%20VLESS-raw%20%7C%20src%3Asub-0f67e9280e

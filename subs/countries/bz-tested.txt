@@ -1,4 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0J6LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-30T17:34:29.743151+00:00
+# snapshot-time: 2026-12-01T08:00:10.848182+00:00
 
+vless://a3942a63-819f-4a68-bbbd-ffccedb0abd9@45.135.235.255:443?encryption=none&fp=firefox&host=worker3.wimat94374.workers.dev&path=%2FNxEvrDKOG7eWhZ20%3Fed%3D2560&security=tls&sni=worker3.wimat94374.workers.dev&type=ws#%5B%F0%9F%87%A7%F0%9F%87%BF%20BZ%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a

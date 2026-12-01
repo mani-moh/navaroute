@@ -1,4 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0dlLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-30T17:34:29.743151+00:00
+# snapshot-time: 2026-12-01T08:00:10.848182+00:00
 
+vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@196.196.148.211:443?flow=xtls-rprx-vision&security=reality&sni=6583f4t.ge2.h1clayd.shop&fp=safari&pbk=xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM&sid=83c407fc48bbc706&encryption=none&type=tcp#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20VLESS-Reality%20%7C%20src%3Asub-42245810b7

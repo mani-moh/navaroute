@@ -1,5 +1,9 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0VzLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-30T17:34:29.743151+00:00
+# snapshot-time: 2026-12-01T08:00:10.848182+00:00
 
-vless://00799b08-1090-4ed3-bec0-0fa26816a703@186.246.8.13:443?alpn=h2%2Chttp%2F1.1&encryption=none&host=wnl.bootless.ru&mode=auto&path=%2Fapi%2Fv2%2Fstream&security=tls&sni=wnl.bootless.ru&type=xhttp&fp=random#%5B%F0%9F%87%AA%F0%9F%87%B8%20ES%5D%20VLESS-xhttp%20%7C%20src%3Aewecrow78-whitelist1
+vless://7937f0f7-a291-4947-82fc-8b2a8e279667@194.87.45.35:443?fp=firefox&pbk=ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY&security=reality&serviceName=7232d6f110bc&sid=4861a62f39181e33&sni=4ad17eg.es17.h1clayd.shop&type=grpc#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%AA%F0%9F%87%B8%20ES%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all%20%7C%2093ms
+vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@latvia-1.shared-download.vip:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=latvia-1.shared-download.vip&fp=firefox&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&sid=6ba85179e30d4fc2&type=tcp&headerType=none#%5B%F0%9F%87%AA%F0%9F%87%B8%20ES%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
+vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@179.255.176.26:20113?security=reality&encryption=none&pbk=zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=betmenvpn.store&sid=fcfff30694e4a94b#%5B%F0%9F%87%AA%F0%9F%87%B8%20ES%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
+vless://7937f0f7-a291-4947-82fc-8b2a8e279667@4ad17eg.es17.h1clayd.shop:443?sni=4ad17eg.es17.h1clayd.shop&type=grpc&serviceName=7232d6f110bc&fp=firefox&security=tls#%5B%F0%9F%87%AA%F0%9F%87%B8%20ES%5D%20VLESS-grpc%20%7C%20src%3Asub-1c4e8c8bb3
+vless://00799b08-1090-4ed3-bec0-0fa26816a703@186.246.8.13:443?alpn=h2%2Chttp%2F1.1&encryption=none&host=wnl.bootless.ru&mode=auto&path=%2Fapi%2Fv2%2Fstream&security=tls&sni=wnl.bootless.ru&type=xhttp&fp=safari#%5B%F0%9F%87%AA%F0%9F%87%B8%20ES%5D%20VLESS-xhttp%20%7C%20src%3Aewecrow78-whitelist1
