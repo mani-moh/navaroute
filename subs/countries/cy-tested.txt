@@ -1,6 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0N5LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-01T08:00:10.848182+00:00
+# snapshot-time: 2026-12-02T05:24:00.925637+00:00
 
+vless://c086ebf9-79b8-4da8-aaf0-3d243dc945ee@45.15.169.84:777?security=reality&encryption=none&pbk=kuU6kCQnPZSnNxA2oAy3tBwE3puma1NOSAsrH-DiJmo&type=grpc&sni=it.nvidia.com&sid=06c60aeaf70291#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Afarid-karimi-mixed-iran
 vmess://eyJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICJ2MnJheTEuZG96YXBwLnh5eiIsICJpbnNlY3VyZSI6ICIwIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9sTW5zWlVONC8iLCAicGNzIjogIiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAidjJyYXkxLmRvemFwcC54eXoiLCAidGxzIjogInRscyIsICJ0eXBlIjogIiIsICJ2IjogIjIiLCAidmNuIjogIiIsICJwcyI6ICJb8J+HqPCfh74gQ1ldIFZNZXNzLXdzIHwgc3JjOnN1Yi0xYWI0ZDBlNzRhIiwgImFkZCI6ICIxNzIuNjcuMTYxLjE0NCIsICJwb3J0IjogODQ0MywgImlkIjogIjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyJ9
-vless://32161ae2-1a2d-4016-b765-0057247b366c@45.92.143.5:443?security=reality&sni=b2f3fet.tr2.h1clayd.click&fp=firefox&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&sid=246659a22149b0bf&encryption=none&type=tcp#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
+vless://018cc321-b683-400c-84df-9f94fc14e44f@45.15.161.5:443?security=reality&type=tcp&packetEncoding=xudp&sni=c3f5cb9e.fi23.h1clayd.shop&fp=firefox&flow=xtls-rprx-vision&sid=aaf5efcafe9a1b1e&pbk=IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4&encryption=none#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a

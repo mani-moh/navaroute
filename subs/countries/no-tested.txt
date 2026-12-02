@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL05vLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-01T08:00:10.848182+00:00
+# snapshot-time: 2026-12-02T05:24:00.925637+00:00
 
-vless://3de54b98-fdfe-4a8d-ae72-f2458dd5e5f4@chicago.gosgenarchive.com:443?type=xhttp&security=reality&sni=chicago.gosgenarchive.com&pbk=4ltYIatUJFFjrW8ZBDGLJaun0BnYIgxn-jmpmTEDGyc&fp=safari&host=chicago.gosgenarchive.com&extra=%7B%22mode%22%3A%22auto%22%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%2216-32%22%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22400-600%22%2C%22hMaxReusableSecs%22%3A%22600-900%22%7D%7D&mode=auto#%5B%F0%9F%87%B3%F0%9F%87%B4%20NO%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a

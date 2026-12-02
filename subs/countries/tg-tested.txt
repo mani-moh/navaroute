@@ -1,9 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1RnLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-01T08:00:10.848182+00:00
+# snapshot-time: 2026-12-02T05:24:00.925637+00:00
 
-vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@45.15.166.159:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=NWjKZ4WCyMLE-6qpwm4L1-kUbV0Mpx3SDmwvYrvvET4&security=reality&sid=cb455a7c358b4d84&sni=neae474.gangtype.com&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20VLESS-Reality%20%7C%20src%3Asub-0412351d9b
-vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@5.188.72.82:443?security=reality&encryption=none&pbk=4yLVV3M8vaHpurPJ2NvTwhWkhWmsNxPYtQMwEHYQBxc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=natakeh743.lkfnvflknsdn.com&sid=e6accea441fd1d07#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20VLESS-Reality%20%7C%20src%3Abarry-far-all
-vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@5.188.72.82:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=nepaly597.lkfnvflknsdn.com&pbk=0Z3I5CPO_-r4A7wQw9RT7lPwUzs-QroFCEYJbVUv2EA&sid=9ac2917279ee6eb8&fp=firefox#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20VLESS-Reality%20%7C%20src%3Asub-0412351d9b
-vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@78.159.240.93:443?encryption=none&type=raw&security=reality&fp=firefox&pbk=7Vxh4zGjWhTahJSLBItfK8ywBHKI_R1MULmNV7vn3DA&sni=m6.richhoodfoc.com&sid=21c48be99d7e13c8&flow=xtls-rprx-vision#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20VLESS-Reality%20%7C%20src%3Asub-0412351d9b
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@kuruish.org:443?type=tcp&encryption=none&flow=&security=tls&sni=kuruish.org&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20VLESS-tcp%20%7C%20src%3Asub-1ab4d0e74a

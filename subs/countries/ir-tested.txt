@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0lyLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-01T08:00:10.848182+00:00
+# snapshot-time: 2026-12-02T05:24:00.925637+00:00
 
-vless://a69c0748-9c41-44ff-8e8f-910ebd8e26ed@31.58.234.250:443?security=reality&encryption=none&sni=nl1.starisix2026.top&fp=firefox&pbk=osmv_68hih_V_A_ptwQj_TVmdj8ayt_chDCZdj1DrS4&sid=f1a5e1d9&flow=xtls-rprx-vision#%5B%F0%9F%87%AE%F0%9F%87%B7%20IR%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
-vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogIiIsICJzbmkiOiAiIiwgInRlc3RfbmFtZSI6ICIxMzYiLCAicHMiOiAiW/Cfh67wn4e3IElSXSBWTWVzcy10Y3AgfCBzcmM6c3ViLWU1YWM3Y2E4MGMiLCAiYWRkIjogImlyMjg0ODIuamRqY3IuMzg0Mi5tYXJ6YXJhLmlyIiwgInBvcnQiOiAxMzA0MSwgImlkIjogImJiYmQzNGMyLWJmNmMtNDhkMS04ZTkxLTNjZDEyZjE0ZjJmYiJ9
+vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.58.212.76:8443?security=reality&flow=xtls-rprx-vision&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976&fp=chrome&sni=frames.larchstatic.com&type=tcp&headerType=none&host=frames.larchstatic.com&path=%2F#%5B%F0%9F%87%AE%F0%9F%87%B7%20IR%5D%20VLESS-Reality%20%7C%20src%3Aigareck-vless-full
+vless://4b4bef53-7f9c-425b-8843-80588875e9c8@62.60.255.129:10443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=fi1.healvpn.space&fp=qq&pbk=S2eD61fCVg8SCE4JWloODFxnwhssnZjJ2xh0F4ELER4&sid=b48d95177b2468a8#%5B%F0%9F%87%AE%F0%9F%87%B7%20IR%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
