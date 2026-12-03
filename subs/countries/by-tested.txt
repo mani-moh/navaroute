@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0J5LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-02T05:24:00.925637+00:00
+# snapshot-time: 2026-12-03T05:55:00.635252+00:00
 
 vless://1af36694-b548-4b18-89a0-bc076eab4ed7@178.172.227.124:10443?security=none&sni=178.172.227.124&type=tcp#%5Bsource-claimed%5D%20%5B%F0%9F%87%A7%F0%9F%87%BE%20BY%5D%20VLESS-tcp%20%7C%20src%3A0xradikal-all
 vless://b6e5dc56-836f-48c1-9163-b0b0b43b647d@178.172.227.228:14430?security=none&type=ws&path=%2Fvless&host=178.172.227.228&packetEncoding=xudp#%5B%F0%9F%87%A7%F0%9F%87%BE%20BY%5D%20VLESS-ws%20%7C%20src%3Asub-ab0cef52c8

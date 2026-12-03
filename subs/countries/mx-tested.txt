@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL014LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-02T05:24:00.925637+00:00
+# snapshot-time: 2026-12-03T05:55:00.635252+00:00
 
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogIiIsICJzbmkiOiAiIiwgInBzIjogIlvwn4ey8J+HvSBNWF0gVk1lc3MtdGNwIHwgc3JjOnN1Yi0xYWI0ZDBlNzRhIiwgImFkZCI6ICIzOC42MC4yMjQuMTczIiwgInBvcnQiOiAzMjE1MywgImlkIjogIjVjZjFmNDcwLTNmNzAtNDU4OS1hMmE0LTQ2NTdlYTNhMWVkZiJ9
 vless://5445f463-c444-47f7-aeb6-9800b6f89715@40.233.14.223:61263?flow=xtls-rprx-vision&fp=firefox&host=www.cloudflare.com&path=%2F&pbk=U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU&security=reality&sid=1f2519bb96e5589c&sni=www.cloudflare.com&type=tcp#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%B2%F0%9F%87%BD%20MX%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all%20%7C%2058ms

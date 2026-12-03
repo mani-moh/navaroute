@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0luLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-02T05:24:00.925637+00:00
+# snapshot-time: 2026-12-03T05:55:00.635252+00:00
 
 vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@187.127.191.9:8443?fp=qq&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&security=reality&serviceName=ftp.debian.org&sni=ftp.debian.org&type=grpc#%5B%F0%9F%87%AE%F0%9F%87%B3%20IN%5D%20VLESS-Reality%20%7C%20src%3Aau1rxx-v2ray-b64
 vless://213224a4-6cd1-b7f4-8bbc-4f50e5ed847b@13.140.74.242:443?security=tls&sni=xray-ikmqcro3-rapid-river-6.cloady.io&type=ws&host=xray-ikmqcro3-rapid-river-6.cloady.io&path=%2Fc54a815e676d9acc&allowInsecure=0#%5B%F0%9F%87%AE%F0%9F%87%B3%20IN%5D%20VLESS-ws%20%7C%20src%3Aigareck-vless-full
@@ -15,4 +15,5 @@ vmess://eyJhaWQiOiAiMCIsICJob3N0IjogIiIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIiLCAic25p
 vmess://eyJhaWQiOiAiMCIsICJob3N0IjogIiIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIiLCAic25pIjogImluLTE1Mi42Ny44LjIwNS0wMjAwIiwgInRscyI6ICIiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJwcyI6ICJb8J+HrvCfh7MgSU5dIFZNZXNzLXdzIHwgc3JjOjB4cmFkaWthbC1hbGwiLCAiYWRkIjogIjE1Mi42Ny44LjIwNSIsICJwb3J0IjogODAsICJpZCI6ICI5ZGI0YzcwOC1hZWY4LTQzNTktODIxYi0zOGU0Nzk5MGJlMGQifQ==
 vmess://eyJhaWQiOiAiMCIsICJob3N0IjogIiIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIiLCAic25pIjogImluLTE1Mi42Ny44LjIwNS0wMjQyIiwgInRscyI6ICIiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJwcyI6ICJb8J+HrvCfh7MgSU5dIFZNZXNzLXdzIHwgc3JjOjB4cmFkaWthbC1hbGwiLCAiYWRkIjogIjE1Mi42Ny44LjIwNSIsICJwb3J0IjogODAsICJpZCI6ICI5ZGI0YzcwOC1hZWY4LTQzNTktODIxYi0zOGU0Nzk5MGJlMGQifQ==
 vmess://eyJhaWQiOiAiMCIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvIiwgInNjeSI6ICJhdXRvIiwgInRscyI6ICIiLCAidHlwZSI6ICIiLCAidiI6ICIyIiwgInBzIjogIlvwn4eu8J+HsyBJTl0gVk1lc3Mtd3MgfCBzcmM6YmFyYWJhbWEtbWVyZ2VkIiwgImFkZCI6ICIxNTIuNjcuOC4yMDUiLCAicG9ydCI6IDgwLCAiaWQiOiAiOWRiNGM3MDgtYWVmOC00MzU5LTgyMWItMzhlNDc5OTBiZTBkIn0=
+vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@india.fastdbn.com:8443?fp=edge&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&security=reality&serviceName=ftp.debian.org&sni=ftp.debian.org&type=grpc#%5B%F0%9F%87%AE%F0%9F%87%B3%20IN%5D%20VLESS-Reality%20%7C%20src%3Aau1rxx-v2ray-b64
 vless://213224a4-6cd1-b7f4-8bbc-4f50e5ed847b@13.140.74.242:443?type=ws&path=%2Fc54a815e676d9acc&host=xray-ikmqcro3-rapid-river-6.cloady.io&security=tls&sni=xray-ikmqcro3-rapid-river-6.cloady.io&fp=firefox#%5B%F0%9F%87%AE%F0%9F%87%B3%20IN%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a

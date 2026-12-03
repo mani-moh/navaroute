@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1RyLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-02T05:24:00.925637+00:00
+# snapshot-time: 2026-12-03T05:55:00.635252+00:00
 
 hysteria2://287ad9d1-692f-4db1-b6cd-972239afcfea@185.39.204.19:443?sni=metricsthumb.newbuzideas.org#%5B%F0%9F%87%B9%F0%9F%87%B7%20TR%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
 vless://55ed484a-734b-4b76-b7ae-c7d95683bad3@206.1.103.253:2087?security=reality&encryption=mlkem768x25519plus.native.0rtt.9lO5AQgtdV4KDMWEfnAJ9aGyFzjBrHeFQB5DZ-9MoEA&pbk=_WRPtP31nSHz3D0IxG4jLU7u5VYelFysm6Sg5RxAPBg&headerType=none&fp=chrome&spx=%2F7c44937e55259c2&type=tcp&sni=www.google.com&sid=8fb07ccb02#%5B%F0%9F%87%B9%F0%9F%87%B7%20TR%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all

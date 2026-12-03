@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1VhLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-02T05:24:00.925637+00:00
+# snapshot-time: 2026-12-03T05:55:00.635252+00:00
 
 trojan://963A4918-A630-29DA-A873-093CDF8AD784@bitter-math-4364.vpnetwork3567.workers.dev:443?sni=bitter-math-4364.vpnetwork3567.workers.dev&type=ws&path=%2F&alpn=http%2F1.1&fp=chrome#%5B%F0%9F%87%BA%F0%9F%87%A6%20UA%5D%20Trojan-ws%20%7C%20src%3Abarabama-merged
