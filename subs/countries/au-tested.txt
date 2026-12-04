@@ -1,7 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0F1LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-03T05:55:00.635252+00:00
+# snapshot-time: 2026-12-04T06:28:52.667778+00:00
 
 vless://03fcc618-b93d-6796-6aed-8a38c975d581@82.117.225.12:443?sni=kuruish.org&security=tls#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS%20%7C%20src%3Asub-1ab4d0e74a
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@203.27.107.67:52014?flow=xtls-rprx-vision&fp=ios&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-Reality%20%7C%20src%3Aau1rxx-v2ray-b64
-vless://a2fe6247-e0af-33e4-ffc8-32102454c573@109.123.227.30:443?encryption=none&fp=firefox&host=xray-e2vfrajc-workspace-obdg27.cloady.io&path=%2Fa1d5764573bf8925&security=tls&sni=xray-e2vfrajc-workspace-obdg27.cloady.io&type=ws#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a
+vless://a2fe6247-e0af-33e4-ffc8-32102454c573@109.123.227.30:443?encryption=none&fp=firefox&host=xray-e2vfrajc-workspace-obdg27.cloady.io&path=%2Fa1d5764573bf8925&security=tls&sni=xray-e2vfrajc-workspace-obdg27.cloady.io&type=ws#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-ws%20%7C%20src%3Asub-ab0cef52c8

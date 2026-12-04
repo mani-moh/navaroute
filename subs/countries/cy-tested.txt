@@ -1,7 +1,8 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0N5LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-03T05:55:00.635252+00:00
+# snapshot-time: 2026-12-04T06:28:52.667778+00:00
 
-vless://c086ebf9-79b8-4da8-aaf0-3d243dc945ee@45.15.169.84:777?security=reality&encryption=none&pbk=kuU6kCQnPZSnNxA2oAy3tBwE3puma1NOSAsrH-DiJmo&type=grpc&sni=it.nvidia.com&sid=06c60aeaf70291#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Afarid-karimi-mixed-iran
-vmess://eyJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICJ2MnJheTEuZG96YXBwLnh5eiIsICJpbnNlY3VyZSI6ICIwIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9sTW5zWlVONC8iLCAicGNzIjogIiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAidjJyYXkxLmRvemFwcC54eXoiLCAidGxzIjogInRscyIsICJ0eXBlIjogIiIsICJ2IjogIjIiLCAidmNuIjogIiIsICJwcyI6ICJb8J+HqPCfh74gQ1ldIFZNZXNzLXdzIHwgc3JjOnN1Yi0xYWI0ZDBlNzRhIiwgImFkZCI6ICIxNzIuNjcuMTYxLjE0NCIsICJwb3J0IjogODQ0MywgImlkIjogIjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyJ9
-vless://018cc321-b683-400c-84df-9f94fc14e44f@45.15.161.5:443?security=reality&type=tcp&packetEncoding=xudp&sni=c3f5cb9e.fi23.h1clayd.shop&fp=firefox&flow=xtls-rprx-vision&sid=aaf5efcafe9a1b1e&pbk=IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4&encryption=none#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
+vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@45.15.167.171:443?encryption=none&type=tcp&security=reality&headerType=none&sni=nemicro504.gangtype.com&fp=chrome&pbk=jJL6_Mg1oY5gX6RRRBu_BgoW-pkDQnfajYVEQ3qg_m4&sid=f61b0a5407ee1ccb&flow=xtls-rprx-vision#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Ashabane-merged
+vless://743064d5-f1d6-4c04-bc2d-280eb047a750@45.15.178.226:443?encryption=none&type=grpc&security=tls&sni=45.15.178.226&fp=edge&alpn=http%2F1.1&mode=multi#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-grpc%20%7C%20src%3Asub-1df06b94c6
+vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@45.15.179.54:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=8e6bb6t.lt4.h1clayd.click&fp=firefox&pbk=fHff09fvQeBpw3zczO4b0vWU2MH26Da9LUb4qhVEPho&sid=9c145a27121cb35b&type=tcp&headerType=none#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Afree18-v
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@2fce41g.nl24.h1clayd.shop:443?type=grpc&security=reality&sni=2fce41g.nl24.h1clayd.shop&pbk=XHCqfsuGGyAuPdWsU77IqNH3lOwPH7yRKsOTuQKBR2k&sid=bc949760bafefd5d&fp=firefox&serviceName=609ddd87eaca&encryption=none#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6

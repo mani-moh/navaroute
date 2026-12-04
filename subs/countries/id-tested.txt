@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0lkLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-03T05:55:00.635252+00:00
+# snapshot-time: 2026-12-04T06:28:52.667778+00:00
 
 vless://506e4a91-1d05-5683-b84c-2113f673cb19@104.26.2.138:443?encryption=none&type=ws&host=vltj.qzz.io&path=%2Fid-pusat&security=tls&sni=vltj.qzz.io#%5B%F0%9F%87%AE%F0%9F%87%A9%20ID%5D%20VLESS-ws%20%7C%20src%3Asub-ab0cef52c8
-vless://ad295072-0049-4981-a9aa-6314c43e87e5@31.59.117.196:9443?security=reality&encryption=none&pbk=LGj0rJ5R28CbD24VRc5nCpNg-2EMU85fmUZNdrZ6CWI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=n3.fernstatic.com&sid=bc7b676b8ed7b300#%5B%F0%9F%87%AE%F0%9F%87%A9%20ID%5D%20VLESS-Reality%20%7C%20src%3Afarid-karimi-mixed-iran
+vless://40af9131-d540-448a-bc56-5bba147a1dc3@147.139.189.225:443?fp=qq&host=proxy-1cu.pages.dev&path=%2F&security=tls&sni=proxy-1cu.pages.dev&type=ws#%5B%F0%9F%87%AE%F0%9F%87%A9%20ID%5D%20VLESS-ws%20%7C%20src%3Asub-42245810b7
