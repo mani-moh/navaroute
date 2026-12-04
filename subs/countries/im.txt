@@ -1,9 +1,9 @@
 #profile-title: base64:TmF2YVJvdXRlIElNIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-04T07:39:49.424896+00:00
+# snapshot-time: 2026-12-04T20:29:57.818460+00:00
 
 vmess://eyJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICJsZzEudHJ1bXAyMDIzLnVzIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9FQ1RDSjBERiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAibGcxLnRydW1wMjAyMy51cyIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiIsICJwcyI6ICJb8J+HrvCfh7IgSU1dIFZNZXNzLXdzIHwgc3JjOmxhbGF0aW5haHViLW1pbmVyYWwiLCAiYWRkIjogIjE4NS4xNjIuMjI4LjIyOCIsICJwb3J0IjogNDQzLCAiaWQiOiAiNDBkNDk2YTYtY2VlYi00MDk2LWJhZWItNGNjNTJiMjA1NjIxIn0=
-vless://6202b230-417c-4d8e-b624-0f71afa9c75d@185.162.231.138:2096?path=%2F%3Fed%3D2560&security=tls&encryption=none&insecure=0&host=sni.111000.indevs.in&type=ws&allowInsecure=0&sni=sni.111000.indevs.in#%5B%F0%9F%87%AE%F0%9F%87%B2%20IM%5D%20VLESS-ws%20%7C%20src%3Afarid-karimi-vless-iran
+vless://6202b230-417c-4d8e-b624-0f71afa9c75d@185.162.231.138:2096?path=%2F%3Fed%3D2560&security=tls&encryption=none&insecure=0&host=sni.111000.indevs.in&type=ws&allowInsecure=0&sni=sni.111000.indevs.in#%5B%F0%9F%87%AE%F0%9F%87%B2%20IM%5D%20VLESS-ws%20%7C%20src%3Asub-ab0cef52c8
 vless://3f432179-166b-438a-8e4e-c39bf63f39aa@185.143.233.225:80?encryption=none&security=reality&sni=UKCfSHmcH.coytbayjp.fun&fp=firefox&pbk=r9xqYf3TXGXiuUiWewGsA2uMGgqC_WVZOn9WLojL10Q&sid=9d307375&spx=%2F&type=grpc&serviceName=rfjgl&mode=gun#%5B%F0%9F%87%AE%F0%9F%87%B2%20IM%5D%20VLESS-Reality%20%7C%20src%3Asub-f66beda748
 vless://4f576fe0-6f35-4894-90c3-260b76adbdd0@162.159.136.232:2087?encryption=none&security=tls&sni=microsoft.com.zula.ir.tk&alpn=h2%2Chttp%2F1.1&fp=android&type=grpc&serviceName=axpcc&mode=gun#%5B%F0%9F%87%AE%F0%9F%87%B2%20IM%5D%20VLESS-grpc%20%7C%20src%3Asub-f66beda748
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogImdycGMiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAibWljcm9zb2Z0LmNvbS56dWxhLmlyLmxpbmsiLCAidGxzIjogInRscyIsICJzbmkiOiAibWljcm9zb2Z0LmNvbS56dWxhLmlyLmxpbmsiLCAiYWxwbiI6ICIiLCAicHMiOiAiW/Cfh67wn4eyIElNXSBWTWVzcy1ncnBjIHwgc3JjOnN1Yi1mNjZiZWRhNzQ4IiwgImFkZCI6ICIxNzguMjEuNDEuMjciLCAicG9ydCI6IDIwNTMsICJpZCI6ICJkY2Y3OGVhMy04NDhmLTRkNmUtOGE5NC1kYTZlZDQyOTM1YzEifQ==

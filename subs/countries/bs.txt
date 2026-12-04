@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIEJTIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-04T07:39:49.424896+00:00
+# snapshot-time: 2026-12-04T20:29:57.818460+00:00
 
 trojan://1234567890@109.122.198.230:8443?security=tls&sni=kfm-bn0.pages.dev&insecure=1&allowInsecure=1&type=ws&host=kfm-bn0.pages.dev&path=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20Trojan-ws%20%7C%20src%3Asub-1f52888eb1
 trojan://1234567890@144.31.246.245:8443?security=tls&sni=kfm-bn0.pages.dev&insecure=1&allowInsecure=1&type=ws&host=kfm-bn0.pages.dev&path=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20Trojan-ws%20%7C%20src%3Asub-1f52888eb1
@@ -28,7 +28,6 @@ trojan://1234567890@95.164.123.131:8443?security=tls&sni=kfm-bn0.pages.dev&insec
 trojan://1234567890@83.242.100.181:8443?security=tls&sni=kfm-bn0.pages.dev&insecure=1&allowInsecure=1&type=ws&host=kfm-bn0.pages.dev&path=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20Trojan-ws%20%7C%20src%3Asub-1f52888eb1
 trojan://1234567890@144.31.62.181:8443?security=tls&sni=kfm-bn0.pages.dev&insecure=1&allowInsecure=1&type=ws&host=kfm-bn0.pages.dev&path=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20Trojan-ws%20%7C%20src%3Asub-1f52888eb1
 trojan://1234567890@2.27.121.32:8443?security=tls&sni=kfm-bn0.pages.dev&insecure=1&allowInsecure=1&type=ws&host=kfm-bn0.pages.dev&path=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20Trojan-ws%20%7C%20src%3Asub-1f52888eb1
-vless://b69cf773-da16-486e-afce-a45b94f998b3@45.147.200.141:8443?encryption=none&host=senflarelink-node-2ott2x.pages.dev&path=%2Fflow%3D&security=tls&sni=senflarelink-node-2ott2x.pages.dev&type=ws#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs
 hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@178.18.147.66:29900?insecure=1&sni=www.microsoft.com#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20Hysteria2%20%7C%20src%3Asub-1f52888eb1
 trojan://1234567890@138.124.230.75:8443?security=tls&sni=kfm-bn0.pages.dev&insecure=1&allowInsecure=1&type=ws&host=kfm-bn0.pages.dev&path=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20Trojan-ws%20%7C%20src%3Asub-1f52888eb1
 trojan://1234567890@144.31.241.145:8443?security=tls&sni=kfm-bn0.pages.dev&insecure=1&allowInsecure=1&type=ws&host=kfm-bn0.pages.dev&path=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20Trojan-ws%20%7C%20src%3Asub-1f52888eb1
