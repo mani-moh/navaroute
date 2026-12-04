@@ -1,6 +1,9 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0llLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-04T06:28:52.667778+00:00
+# snapshot-time: 2026-12-04T16:30:28.971846+00:00
 
-vless://55ba7b31-b0eb-4362-9c9b-fc53b0a53fab@89.125.13.161:8443?encryption=none&type=xhttp&security=reality&path=%2F810011f9c542&host=89.125.13.161&mode=auto&sni=ee1.setlocation.top&fp=firefox&pbk=8kxKr4wsOvuLmNXQFdtPqKwtIA-zX2nvrZ2ro_nMTVA&sid=14605d12bfd95119&spx=%2F#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
+vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@83.141.74.58:443?security=reality&encryption=none&pbk=OPqpiPHg4PwPwe4au_D_CtON_mhEbih5ccYcAjY-Zz4&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=c4e18b88#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Afarid-karimi-vless-iran
+vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@83.141.91.114:443?security=reality&encryption=none&pbk=PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=1ef51449#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Afarid-karimi-vless-iran
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogImh0dHAiLCAidGxzIjogIiIsICJwYXRoIjogIi8iLCAiaG9zdCI6ICJsZXZpa28taWU2MzY0LnNob3BpbmdnZ2cuaXIiLCAicHMiOiAiW/Cfh67wn4eqIElFXSBWTWVzcy10Y3AgfCBzcmM6MHhyYWRpa2FsLWFsbCIsICJhZGQiOiAibGV2aWtvLWllNjM2NC5zaG9waW5nZ2dnLmlyIiwgInBvcnQiOiA1OTIzNiwgImlkIjogIjIzODdiZmJjLTEwYTYtNGJkNy1kYzU1LTdjYmE5NTRjZTZlOCJ9
+vless://a7595994-695d-484e-bfcb-e9fbb73cfa39@83.141.92.168:443?security=reality&amp%3Bencryption=none&amp%3Bpbk=kpQWnVk3fEJXfPGFsMerUoPV_ZqUJUJFRnF1FvKyhRY&amp%3BheaderType=none&amp%3Bfp=firefox&amp%3Btype=tcp&amp%3Bflow=xtls-rprx-vision&amp%3Bsni=sladovna.russianpiwo.fun&amp%3Bsid=7a7d19880a9ee786#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Aheliataromi-confighub-mixed
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@83.141.95.172:443?security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=kAfKLqqj_z-eC7IuDGnXxwnWTtYoGlgOEjuC7efcCnA&sid=72e12fcf01e0bd79&sni=da5d47t.ch5.h1clayd.click&encryption=none&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Ashabane-merged

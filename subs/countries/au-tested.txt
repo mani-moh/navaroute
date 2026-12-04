@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0F1LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-04T06:28:52.667778+00:00
+# snapshot-time: 2026-12-04T16:30:28.971846+00:00
 
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@82.117.225.12:443?sni=kuruish.org&security=tls#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS%20%7C%20src%3Asub-1ab4d0e74a
-vless://a2fe6247-e0af-33e4-ffc8-32102454c573@109.123.227.30:443?encryption=none&fp=firefox&host=xray-e2vfrajc-workspace-obdg27.cloady.io&path=%2Fa1d5764573bf8925&security=tls&sni=xray-e2vfrajc-workspace-obdg27.cloady.io&type=ws#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-ws%20%7C%20src%3Asub-ab0cef52c8
+vless://f7fa5a16-1279-46ba-ac18-001b41884080@46.250.240.80:2053?fp=ios&path=%2F&pbk=nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE&security=reality&sid=3611e663b53177f2&sni=www.cloudflare.com&type=tcp#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-Reality%20%7C%20src%3Aau1rxx-v2ray-b64
+vless://f7fa5a16-1279-46ba-ac18-001b41884080@46.250.240.80:2053?fp=safari&pbk=nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE&security=reality&sid=3611e663b53177f2&sni=www.cloudflare.com&type=tcp#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all%20%7C%20222ms
