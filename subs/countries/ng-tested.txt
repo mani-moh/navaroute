@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL05nLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-05T00:18:47.213723+00:00
+# snapshot-time: 2026-12-05T09:54:39.705962+00:00
 
-vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@leviko-us4350.shopingggg.ir:443?path=%2Fproxyip&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=freeceshi6.frii.site&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#%5B%F0%9F%87%B3%F0%9F%87%AC%20NG%5D%20VLESS-ws%20%7C%20src%3Afarid-karimi-vless-iran

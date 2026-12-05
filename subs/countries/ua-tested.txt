@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1VhLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-05T00:18:47.213723+00:00
+# snapshot-time: 2026-12-05T09:54:39.705962+00:00
 
 vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@104.21.17.239:443?mode=gun&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&allowInsecure=0&sni=a.55-p1.kdns.fr#%5B%F0%9F%87%BA%F0%9F%87%A6%20UA%5D%20VLESS-grpc%20%7C%20src%3Asub-1ab4d0e74a

@@ -1,8 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0F1LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-05T00:18:47.213723+00:00
+# snapshot-time: 2026-12-05T09:54:39.705962+00:00
 
-vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@27.123.224.194:8080?security=reality&sni=cdn.shopify.com&fp=firefox&pbk=BdP6J16lFLZtQKwujGOU-EF0sDsKPxM6GREJTxo3mlE&sid=e4&type=grpc&serviceName=&mode=gun#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-Reality%20%7C%20src%3Aigareck-vless-full
+vless://3c778768-d511-4221-8be3-3eba45640e9e@51.161.204.242:443?encryption=none&security=reality&flow=xtls-rprx-vision&type=tcp&sni=www.cloudflare.com&fp=chrome&pbk=l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24&sid=d432fe14bbdc17f6#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-Reality%20%7C%20src%3Aigareck-vless-full
 vless://7b102311-43fd-4e8f-877e-8090623c101d@125.7.24.251:443?encryption=none&security=tls&sni=vp58.cc.cd&fp=chrome&type=ws&host=vp58.cc.cd&path=%2FTelegram%E9%A6%83%E5%9A%9A%E9%A6%83%E5%9A%A6+%40VPNine1#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
-wireguard://cIq%2B3tcHVT7gRMl4kIv0WE68ERiTmDtA7rhyHhLJ%2Fmg%3D@116.206.228.180:65142?address=100.80.234.177%2F32&presharedkey=N%2FgfMZSjvP8mbXfVP2hnD5CX8BkGvOyheJ67mCpD%2BQQ%3D&reserved=0%2C0%2C0&publickey=r5BDU0T%2BVGZU6I%2BzuF3vlGrdORtgNvLhY08gQxrFRCw%3D&mtu=1280#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20WireGuard%20%7C%20src%3Avestranet-mix-b64
-vless://71fc1517-a797-459d-9b01-ab495dbe17e6@z3ph.mediastok.shop:2409?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&sni=z3ph.mediastok.shop#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-Reality%20%7C%20src%3Aluxxuria-speed-tested%20%7C%201492ms

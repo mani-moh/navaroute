@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0lkLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-05T00:18:47.213723+00:00
+# snapshot-time: 2026-12-05T09:54:39.705962+00:00
 
 vless://506e4a91-1d05-5683-b84c-2113f673cb19@104.26.2.138:443?encryption=none&type=ws&host=vltj.qzz.io&path=%2Fid-pusat&security=tls&sni=vltj.qzz.io#%5B%F0%9F%87%AE%F0%9F%87%A9%20ID%5D%20VLESS-ws%20%7C%20src%3Asub-ab0cef52c8
