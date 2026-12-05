@@ -1,9 +1,0 @@
-#profile-title: base64:TmF2YVJvdXRlIE1FIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
-#profile-update-interval: 6
-# snapshot-time: 2026-12-04T20:29:57.818460+00:00
-
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjNDA2NDFjMWY4OWU3YWNi@tr.vpnsparta.pro:57456#%5B%F0%9F%87%B2%F0%9F%87%AA%20ME%5D%20SS%20%7C%20src%3Aelf2017spring-configshub
-vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwgInBhdGgiOiAiL3dzIiwgImhvc3QiOiAidm1lc3MubGJ3NjY2LmRwZG5zLm9yZyIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAicHMiOiAiW/Cfh7Lwn4eqIE1FXSBWTWVzcy13cyB8IHNyYzppZ2FyZWNrLXNzLWFsbCIsICJhZGQiOiAiMTcyLjY3LjE1Mi4xODMiLCAicG9ydCI6IDQ0MywgImlkIjogIjBjZjZkOTcwLTNmMWQtNGFhZS1hOTg5LTkyYThmNzZhZTNkYiJ9
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpWWk5Sd3pZTjJxR3NQN2pxVGR2cHE1azZqM2c3aFUyZGJNNExrZDNuOVVveDMyNGluZjZQUFVpaDJRbzl3ZlhFb0dOQ0JoZERzclZ1dExtbXZVWmloTXNtc3VHcE11N1I@94.131.127.154:48877#%5B%F0%9F%87%B2%F0%9F%87%AA%20ME%5D%20SS%20%7C%20src%3Agfpcom-ss
-vless://Parsashonam-289@[2a01:4f8:1c1a:dc2b::1]:8888?security=none&encryption=none&headerType=none&type=tcp#%5B%F0%9F%87%B2%F0%9F%87%AA%20ME%5D%20VLESS-tcp%20%7C%20src%3Aelf2017spring-configshub
-vless://5445f463-c444-47f7-aeb6-9800b6f89715@40.233.14.223:61263?security=reality&flow=xtls-rprx-vision&pbk=U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU&sid=1f2519bb96e5589c&fp=firefox&sni=www.cloudflare.com&type=tcp&headerType=none&host=www.cloudflare.com&path=%2F#%5B%F0%9F%87%B2%F0%9F%87%AA%20ME%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
