@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JnLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-05T09:54:39.705962+00:00
+# snapshot-time: 2026-12-05T18:30:50.711255+00:00
 
 vless://26f16409-ff65-48bc-8405-7525eed0f596@157.228.163.186:443?type=xhttp&security=reality&fp=firefox&pbk=yLfesFT9sSvZqIwa_yTlZic5ldZDZqjyVvui2bqvIEY&sid=32f08f4d7899991c&sni=sf.forum-prsv-reverse-mirror.s-keno.ru&path=%2F4a783ccbb36a&mode=auto#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%A7%F0%9F%87%AC%20BG%5D%20VLESS-Reality%20%7C%20src%3Aluxxuria-speed-tested%20%7C%20120ms
 vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?flow=xtls-rprx-vision&fp=chrome&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&security=reality&sid=77bb0d07bddbc832&sni=gateway.icloud.com&type=tcp#%5B%F0%9F%87%A7%F0%9F%87%AC%20BG%5D%20VLESS-Reality%20%7C%20src%3Abarry-far-all
@@ -13,5 +13,7 @@ vless://6e07414e-335e-4a9a-b426-f6733e1c6a1d@sof.edgeptr.org:443?encryption=none
 vless://d9fc2109-33ee-4f57-b67a-7c6ea3a1c645@sof.edgeptr.org:443?security=reality&encryption=none&pbk=EtKRG8sxUJsdy-KwUOtYUNJnSn5VMx2sfKvvdpzg2X0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.lovelive-anime.jp&sid=f0eb800bd980b00b#%5B%F0%9F%87%A7%F0%9F%87%AC%20BG%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
 vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.43.28:443?security=reality&encryption=none&pbk=vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=betmenvpn.store&sid=c8ac2d3510a3907b#%5B%F0%9F%87%A7%F0%9F%87%AC%20BG%5D%20VLESS-Reality%20%7C%20src%3Amhyrv-stash
 vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=chrome&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&security=reality&sid=77bb0d07bddbc832&sni=gateway.icloud.com&type=tcp#%5B%F0%9F%87%A7%F0%9F%87%AC%20BG%5D%20VLESS-Reality%20%7C%20src%3Asub-1924222fbd
+vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@194.147.88.91:20116?flow=xtls-rprx-vision&fp=edge&pbk=vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA&security=reality&sid=c8ac2d3510a3907b&sni=betmenvpn.store&type=raw#%5B%F0%9F%87%A7%F0%9F%87%AC%20BG%5D%20VLESS-Reality%20%7C%20src%3Aigareck-vless-full
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@assets2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=assets2.plumstatic.com&fp=chrome&encryption=none#%5B%F0%9F%87%A7%F0%9F%87%AC%20BG%5D%20VLESS-ws%20%7C%20src%3Awhitedns-cf
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8566?security=reality&sni=www.siemens.com&fp=firefox&pbk=5DOBp9PufEQjX7KLJ3psQ65qkt4wT4zvHusFoL241SQ&sid=d53141e2#%5B%F0%9F%87%A7%F0%9F%87%AC%20BG%5D%20VLESS-Reality%20%7C%20src%3Aewecrow78-whitelist1
 vless://71fc1517-a797-459d-9b01-ab495dbe17e6@h6zp.mediastok.shop:2404?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=h6zp.mediastok.shop&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&fp=firefox#%5B%F0%9F%87%A7%F0%9F%87%AC%20BG%5D%20VLESS-Reality%20%7C%20src%3Aigareck-vless-full

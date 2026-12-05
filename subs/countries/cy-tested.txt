@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0N5LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-05T09:54:39.705962+00:00
+# snapshot-time: 2026-12-05T18:30:50.711255+00:00
 
 vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@213.111.177.107:443?security=tls&sni=vlso5.1d.mom&type=ws&path=%2Ffp%3Dchromesecurity%3Dtls&host=vlso5.1d.mom&insecure=1#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-ws%20%7C%20src%3Alorenzazy7kenyon-v2ray-base64
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?type=raw&security=reality&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&sni=bdc5a0t.lt4.h1clayd.click#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6

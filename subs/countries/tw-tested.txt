@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1R3LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-05T09:54:39.705962+00:00
+# snapshot-time: 2026-12-05T18:30:50.711255+00:00
 
 hysteria2://YlijfGmWucFyK7CWFSvhzNw9@sky1.tw.fastline0927.com:443?insecure=1&sni=sky1.tw.fastline0927.com#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3A0xradikal-all
 vless://6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35@sky1.tw.fastline0927.com:443?allowInsecure=1&sni=www.apple.com&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS%20%7C%20src%3Asub-1c4e8c8bb3

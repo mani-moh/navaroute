@@ -1,5 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JlLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-05T09:54:39.705962+00:00
+# snapshot-time: 2026-12-05T18:30:50.711255+00:00
 
 vless://71fc1517-a797-459d-9b01-ab495dbe17e6@m6ct.mediastok.shop:2413?type=tcp&headerType=none&security=reality&encryption=none&sni=m6ct.mediastok.shop&fp=firefox&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&flow=xtls-rprx-vision#%5B%F0%9F%87%A7%F0%9F%87%AA%20BE%5D%20VLESS-Reality%20%7C%20src%3Asub-0412351d9b
+vless://75c5f51b-d548-4eab-a26e-aa10fc3dbc7b@147.93.173.45:10444?encryption=none&flow=xtls-rprx-vision&security=reality&sni=video.yandex.ru&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sid=8debcf36f1cc69ff&fp=chrome&type=tcp#%5B%F0%9F%87%A7%F0%9F%87%AA%20BE%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
