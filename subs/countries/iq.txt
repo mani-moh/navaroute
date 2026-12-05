@@ -1,9 +1,8 @@
 #profile-title: base64:TmF2YVJvdXRlIElRIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-05T06:35:03.114638+00:00
+# snapshot-time: 2026-12-05T20:08:30.533720+00:00
 
-vless://6da2c981-8c77-4340-bda3-93399b7aea26@178.17.52.236:2083?mode=auto&path=%2Fv2%2Fsync%2F6e9367&security=reality&encryption=none&pbk=mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY&fp=edge&type=xhttp&sni=maps.blog-forme.ru&sid=3258252d44113e23#%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
-vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@94.183.195.211:20038?security=reality&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&sni=eu124.cdn77.icu#%5Bsource-claimed%5D%20%5Bsocket%3Afailed%5D%20%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20VLESS-Reality%20%7C%20src%3Aluxxuria-speed-tested
+vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@94.183.195.211:20038?security=reality&sni=eu124.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74#%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
 vless://3a7849e7-8ef6-492f-860d-54dd6aae400a@pl4.soshelper.space:443?security=reality&encryption=none&pbk=9UG9zvrDpiPgY_J0dvB-n10ygEw3FzJ2qT8PFtITUBE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=pl4.soshelper.space&sid=e06e30590f288e0f#%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
 vless://ff6d2dda-7b90-404e-9951-34b3124bfdfa@193.56.135.233:9543?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=123abcde#%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20VLESS-Reality%20%7C%20src%3Aalirewa-config
 vless://d9d0f208-d582-41d5-bb7b-742671402810@81.90.25.158:443?security=reality&encryption=none&pbk=evZScHEcyRLcHnrN8fzp3HtC5hQ_smUHdmCRpCqlwkY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=eu-central-de-3.hanvpn.biz&sid=0183b7681806bc97#%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
@@ -12,5 +11,6 @@ vless://ff6d2dda-7b90-404e-9951-34b3124bfdfa@193.56.135.137:9543?security=realit
 vless://bb0f1ed0-0298-40a1-adb1-1f5d6ab33d54@arcturus.yokkastars.com:40443?security=reality&encryption=none&pbk=w4AYHvQnQS6olDqoG9ptLOtgehaWOsv9HQhDax5bLA4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=db46e2946fc466fd#%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20VLESS-Reality%20%7C%20src%3Ashabane-merged
 vless://d2c4aef4-b125-4bab-8ce8-35879f613ab8@deu461.unboundworld.org:443?security=reality&encryption=none&pbk=BhTJ3phnq-Z-10aFKSsj1lzhA8mULR4L6leE4-0WTAs&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.heise.de#%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20VLESS-Reality%20%7C%20src%3Aelf2017spring-configshub
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2SDhRMU9YS1pST0pWeGRlT3Y2bG83@81.90.31.219:443#%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20SS%20%7C%20src%3Agfpcom-ss
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmOGY3YUN6Y1BLYnNGOHAz@154.93.37.110:990#%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20SS%20%7C%20src%3Agfpcom-ss
 vless://ff6d2dda-7b90-404e-9951-34b3124bfdfa@193.56.135.212:9543?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=123abcde#%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
 vless://8b6aceff-1db9-4d5b-b4b2-d727d55b0f96@81.90.25.123:46908?mode=gun&security=reality&encryption=none&pbk=xnETFrUlaDiU4HMW9E0MnKMNNeihztGyA1QKLcyX_xU&fp=firefox&type=grpc&sni=it.nvidia.com&sid=d8f1#%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6

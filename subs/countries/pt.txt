@@ -1,22 +1,26 @@
 #profile-title: base64:TmF2YVJvdXRlIFBUIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-05T06:35:03.114638+00:00
+# snapshot-time: 2026-12-05T20:08:30.533720+00:00
 
 ss://YWVzLTEyOC1nY206MzBlOWM3YWEtZDg2ZC00ZjBkLWEwZDYtOWQwZGRmM2Y1ZTQy@ruot.ayucloudservices.nl:35014#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20SS%20%7C%20src%3Agfpcom-ss
 vless://ba1fc4fe-c5a5-4ad3-b4e2-f02ecffd992e@141.227.176.48:10227?mode=gun&security=none&encryption=none&authority=&type=grpc&serviceName=ZEDMODEON-ZEDMODEON-ZEDMODEON-bia-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20VLESS-grpc%20%7C%20src%3Aelf2017spring-configshub
 ss://YWVzLTI1Ni1nY206c3V1Y1NlVkxtdDZQUUtBUDc3TnRHdzl4@91.250.240.148:49339#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20SS%20%7C%20src%3Afarid-karimi-mixed-iran
+ss://YWVzLTI1Ni1jZmI6MzEzNTc3MTYxOQ@185.113.140.247:50000#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://cc09e855-dfad-4587-9775-369a2df36a1f@45.159.251.8:81?allowInsecure=0&sni=joss.gpj.web.id&ws=1&wspath=%2FFree-VPN-CF-Geo-Project%2F45.159.251.8%3D81#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20Trojan%20%7C%20src%3Asub-654534efa6
 vless://0e8c32f7-a465-4ac7-b9a4-b6bf38a43e7f@104.22.13.192:2053?path=%2F&security=tls&encryption=none&alpn=h2%2Chttp%2F1.1&host=capitalnet.blacksugar.cfd&fp=chrome&type=ws&sni=joinchannel.blacksugar.cfd#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20VLESS-ws%20%7C%20src%3Apasimand-config
 trojan://0fc9c5ff-9531-4178-966f-7d958e1df64b@45.159.251.33:443?allowInsecure=1&sni=eats-rigor-judge.stark-industries.solutions#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20Trojan%20%7C%20src%3Asub-654534efa6
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@185.113.140.22:989#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://tunnel-astrovpn_official918@195.133.92.56:8441?allowInsecure=1&sni=zula.ir.AstroVPN-official.AstroVPN-official.workers.dev.AstroVPN_Official.org.AstroVPN.com.AstroVPN_Official.xyz.AstroVPN_Official.AstroVPN_Official.AstroVPN_Official.AstroVPN_Official.AstroVPN_Official.AstroVPN_Official.AstroVPN_Official.AstroVPN_Official.monster.AstroVPN_OfficialJoinTelegram-------------AstroVPN_Official----------Join.ir#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20Trojan%20%7C%20src%3Asub-654534efa6
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBUmd2R1p5d0ErZ2FjZ0dWMjZCdm11MDUrd1ptUlcvaitBZFUrWjhCdDQ0PQ@185.113.143.186:990#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://6fbbc277-f6b6-4ce5-a7b3-23ecbeb88140@45.12.131.34:443?allowInsecure=0&sni=joss.gpj.web.id&ws=1&wspath=%2FFree-VPN-CF-Geo-Project%2F45.12.131.34%3D443#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20Trojan%20%7C%20src%3Asub-654534efa6
 vless://a704443d-655e-4d9f-8ce6-12eeb17a9a08@152.233.62.135:9443?encryption=none&fp=firefox&pbk=kUuy5M4V5bfjri7m_XBryv1YTLLlPLPIwPotJJgpgEc&security=reality&serviceName=grpc&sid=87922049&sni=api-maps.yandex.ru&type=grpc#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
 trojan://e1c12e6f-a555-4ff8-b071-1e09dd5d91e6@94.23.78.106:443?type=tcp&security=tls&allowInsecure=1&path=%2F#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20Trojan-tcp%20%7C%20src%3Acoldwater-all
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0dW5uZWwtcnRyNmk3bzhvOG83@pt-1-sst.medicaldream.ir:8444#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20SS%20%7C%20src%3Asub-ab0cef52c8
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0dW5uZWwtcnRyNmk3bzhvOG83@pt-1-sst.medicaldream.ir:8444#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20SS%20%7C%20src%3Asub-e3db3bf16c
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHVElaWEdvZTB3a3Q@31.129.22.32:443#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20SS%20%7C%20src%3Agfpcom-ss
 vless://7K8ckQ9Odjv5ya@185.138.89.162:443?security=reality&encryption=none&pbk=I_PJRjRaDOYVO33p3dyMruZwyMAnvt1rG74NCZ2iXUY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.heise.de&sid=8a2a4eb0#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20VLESS-Reality%20%7C%20src%3Aleon406-subcrawler-vless
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@185.231.233.112:989#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20SS%20%7C%20src%3Agfpcom-ss
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozcFVSdVRVZi1sRmdnNXFXZzhldUZB@31.129.22.73:1080#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20SS%20%7C%20src%3Agfpcom-ss
 vless://c54d7bec-c7db-4e02-ba2c-03320150d648@onept.jojackcraft.ru:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=zema.su&fp=firefox&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&sid=428ef87fd47a3a32&spx=%2F#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
 vless://c7fc6e44-d57b-49b9-9ff2-a4e0aa9e9b8c@152.233.62.135:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=kUuy5M4V5bfjri7m_XBryv1YTLLlPLPIwPotJJgpgEc&security=reality&sid=87922049&sni=api-maps.yandex.ru&type=tcp#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
-vless://060a5db6-7ff9-4a64-87c1-8a27be4f11ab@93.119.168.215:60771?encryption=none&type=raw&headerType=none&security=none#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20VLESS-raw%20%7C%20src%3Asub-ab0cef52c8
+ss://YWVzLTI1Ni1nY206Q1VuZFNabllzUEtjdTZLajhUSFZNQkhE@194.39.127.191:39772#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20SS%20%7C%20src%3Agfpcom-ss
+vless://060a5db6-7ff9-4a64-87c1-8a27be4f11ab@93.119.168.215:60771?encryption=none&type=raw&headerType=none&security=none#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20VLESS-raw%20%7C%20src%3Asub-f8cf64fbe7

@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIElTIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-05T06:35:03.114638+00:00
+# snapshot-time: 2026-12-05T20:08:30.533720+00:00
 
 trojan://4f4d1167-ef14-4304-9bce-0740472503ef@155.117.198.82:47909?security=tls&sni=is.01.naiun.bilibili.com#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20Trojan%20%7C%20src%3Asub-654534efa6
 trojan://cTv.9PDdCt-wybBrG1qlxI5UJuaEj@167.17.185.228:10889?type=tcp&security=tls&sni=web.max&path=%2F#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
@@ -22,5 +22,7 @@ vless://12d7ba22-0b7a-5ba4-aa94-a004184284e1@89.221.224.11:8880?type=grpc&encryp
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@37.235.49.152:989#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20SS%20%7C%20src%3Acoldwater-all
 trojan://cTv.9PDdCt-wybBrG1qlxI5UJuaEj@167.17.185.172:10889?type=tcp&security=tls&sni=web.max.ru&path=%2F#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 vless://f82944fe-9863-494a-9a2d-0f3120a774c6@82.22.53.30:448?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.googletagmanager.com&fp=firefox&pbk=0B7XMJC-mBqvUkf_on0wPZeW1iVmZIbEPVyvz-V_jRI&sid=60d7a9bbacadc0fb&type=tcp&headerType=none#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
-vless://a40501f4-14b6-4ba0-a7d7-a9597aaadcae@is1.miamiclub.bar:443?encryption=none&type=xhttp&path=%2F__next%2Fstatic%2Fchunks%2Fapp%2F%28routes%29%2Fvolcano%2Fpage-6b3f9a1d.js%2F&host=icelandvolcano.land&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%22200-300%22%2C%22maxConnections%22%3A1%2C%22hKeepAlivePeriod%22%3A60%2C%22hMaxRequestTimes%22%3A%22200-300%22%2C%22hMaxReusableSecs%22%3A%22600-900%22%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxEachPostBytes%22%3A%22393216-786432%22%7D&security=none#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20VLESS-xhttp%20%7C%20src%3Asub-660b258b53
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@37.235.49.162:989#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20SS%20%7C%20src%3Agfpcom-ss
+vless://a40501f4-14b6-4ba0-a7d7-a9597aaadcae@is1.miamiclub.bar:443?encryption=none&type=xhttp&path=%2F__next%2Fstatic%2Fchunks%2Fapp%2F%28routes%29%2Fvolcano%2Fpage-6b3f9a1d.js%2F&host=icelandvolcano.land&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%22200-300%22%2C%22maxConnections%22%3A1%2C%22hKeepAlivePeriod%22%3A60%2C%22hMaxRequestTimes%22%3A%22200-300%22%2C%22hMaxReusableSecs%22%3A%22600-900%22%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxEachPostBytes%22%3A%22393216-786432%22%7D&security=none#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20VLESS-xhttp%20%7C%20src%3Atg-ffreecoffee
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@37.235.49.168:989#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20SS%20%7C%20src%3Aelf2017spring-configshub
+trojan://9e77b491-73d4-4ea3-985b-cfe3ae583580@89.221.224.93:80?security=tls&sni=is1-t.sshmax.xyz&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan

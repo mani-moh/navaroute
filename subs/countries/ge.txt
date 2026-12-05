@@ -1,16 +1,16 @@
 #profile-title: base64:TmF2YVJvdXRlIEdFIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-05T06:35:03.114638+00:00
+# snapshot-time: 2026-12-05T20:08:30.533720+00:00
 
-vless://7a27298f-4710-43f6-b81b-091ca8e09c88@home-desk-frf.mobileahmad.ir:9093?encryption=none&security=none&type=tcp&headerType=http&path=%2F&host=us.demonware.net#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
+vless://7a27298f-4710-43f6-b81b-091ca8e09c88@home-desk-frf.mobileahmad.ir:9093?encryption=none&security=none&type=tcp&headerType=http&path=%2F&host=us.demonware.net#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
 trojan://SrELvzRC7y7gMcypgQ8VSSSxzj354XEf@dc-74-ge.netzrun.at:5222?security=tls&sni=dc-74-ge.netzrun.at&fp=firefox#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20Trojan%20%7C%20src%3Agfpcom-trojan
-vless://f8cb3c89-32af-4255-bebc-d90aad175069@206.53.48.69:443?mode=gun&security=reality&encryption=none&pbk=pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ&fp=firefox&type=grpc&serviceName=neurex&sni=gea.kosmosapp.net&sid=27350908de933e09#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20VLESS-Reality%20%7C%20src%3Aleon406-subcrawler-vless
 trojan://1234567890@77.91.77.91:443?allowInsecure=0&sni=kfm-bn0.pages.dev&ws=1&wspath=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20Trojan%20%7C%20src%3Asub-1236bdffcd
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpwd0dTWEFPcVJnbkJQY2w5QnpWWllS@185.104.192.195:57104#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20SS%20%7C%20src%3Agfpcom-ss
 vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@185.104.192.15:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=safari&pbk=xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM&sid=83c407fc48bbc706&sni=6583f4t.ge2.h1clayd.shop#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
 vless://7c4e57be-ff6f-4ef7-ba17-f839351d9af9@areal5.greewebservices.ir:5455?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=edge&type=tcp&sni=amp-api-edge.apps.apple.com&sid=e3085d4fc679ba12#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20VLESS-Reality%20%7C%20src%3Aalirewa-config
 vless://738a43fa-b9d5-52f2-afb1-de4f5cd97753@turkey.cloudpath.live:443?type=tcp&security=reality&encryption=none&fp=chrome&pbk=BGyTFUj-3ZkYJeH7wFxtQ_kiJqTE48sUz2yUc5NILl4&sid=b9188d88&sni=microsoft.com&mux=true&muxConcurrency=8&fragment=100-200%2C10-20%2Ctlshello#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
-vless://afcac633-0e1a-46c3-bef2-cc01cc0097c8@r1.mizulina.top:22231?sni=r1.mizulina.top&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20VLESS%20%7C%20src%3Asub-ab0cef52c8
+vless://afcac633-0e1a-46c3-bef2-cc01cc0097c8@r1.mizulina.top:22231?sni=r1.mizulina.top&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20VLESS%20%7C%20src%3Asub-ea35dcb436
 vless://32cbcd17-9e70-4545-802d-1e8eca03c665@s2.milaty.ir:5020?mode=auto&path=%2Fapi%2Fv2%2Fcontent&security=reality&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=uXEC7J7sw5T9Zj1v2dATCASCvg9b9aQh7wJOCIeAOwg&host=add.my.yahoo.com&fp=chrome&spx=%2F21fa825eabc0a10&type=xhttp&sni=android.com&sid=a999eca7c33ab7#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
-vless://59c102fd-c013-4d75-ad86-26d4b877dde9@pubsub.m2ip-video.cloud:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=peplow-labs.info&pbk=cynncQk7kKzEQaExg-FN7pMqFaZPSXEi_Ggy7AXXmVg&sid=3f8ad1&fp=firefox#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
+vless://afcac633-0e1a-46c3-bef2-cc01cc0097c8@r1.mizulina.top:22231?encryption=none&security=tls&type=tcp&flow=xtls-rprx-vision#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20VLESS-tcp%20%7C%20src%3Asub-3d14def1fc
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpad3dCYlE2MnJqR1BIeXJEMXo2clNt@185.143.179.164:8443#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20SS%20%7C%20src%3Agfpcom-ss
-vless://afcac633-0e1a-46c3-bef2-cc01cc0097c8@85.234.114.53:443?allowInsecure=0&sni=r1.mizulina.top&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20VLESS%20%7C%20src%3Asub-3d14def1fc
+vless://afcac633-0e1a-46c3-bef2-cc01cc0097c8@r1.mizulina.top:22231?security=tls&type=tcp&packetEncoding=none&sni=r1.mizulina.top&fp=edge&flow=xtls-rprx-vision#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20VLESS-tcp%20%7C%20src%3Asub-3d14def1fc

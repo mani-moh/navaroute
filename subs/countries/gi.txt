@@ -1,0 +1,12 @@
+#profile-title: base64:TmF2YVJvdXRlIEdJIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
+#profile-update-interval: 6
+# snapshot-time: 2026-12-05T20:08:30.533720+00:00
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpNekZpWQ@95.164.69.152:8388#%5B%F0%9F%87%AC%F0%9F%87%AE%20GI%5D%20SS%20%7C%20src%3Agfpcom-ss
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpNekZpWQ@95.164.69.152:1443#%5B%F0%9F%87%AC%F0%9F%87%AE%20GI%5D%20SS%20%7C%20src%3Agfpcom-ss
+trojan://5d91f01a98@95.164.0.27:443?security=tls&sni=pol2.connecton.surf&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AC%F0%9F%87%AE%20GI%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozbXpzQzRYVTRlZEJwS0V1S0pVY3pKSjJmelh3TmNFRWl2SGo1S0tOSGs0MXlIYktxZVJncnZxclhMZHdYenNYTnBqMkRkU01lQ1daTVhGY255b0pSZnExR2tLR3M4Q3k@imap.roomyinmita.name:40565#%5B%F0%9F%87%AC%F0%9F%87%AE%20GI%5D%20SS%20%7C%20src%3Alalatinahub-mineral
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpLTzR0MWZpVDBPcDgyTGc4eDdVU3JU@95.164.68.112:46478#%5B%F0%9F%87%AC%F0%9F%87%AE%20GI%5D%20SS%20%7C%20src%3Agfpcom-ss
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxOFZ6MEdydU9oS2QzVGFSd0J3SUgy@95.164.6.178:1925#%5B%F0%9F%87%AC%F0%9F%87%AE%20GI%5D%20SS%20%7C%20src%3Agfpcom-ss
+trojan://299a6171-b4ce-403a-8157-c3dad55ef3a2@95.164.69.115:17728?security=tls&sni=gbs.pptv-tv.store&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AC%F0%9F%87%AE%20GI%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1VXlWY3g0allyY2JGd21oUGtoemlt@95.164.89.142:58603#%5B%F0%9F%87%AC%F0%9F%87%AE%20GI%5D%20SS%20%7C%20src%3Agfpcom-ss
