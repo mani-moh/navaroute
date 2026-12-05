@@ -1,8 +1,9 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0x0LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-04T16:30:28.971846+00:00
+# snapshot-time: 2026-12-05T00:18:47.213723+00:00
 
-vless://defca4fe-8922-40e6-8544-046b44ad2b4c@5.1.40.51:2083?path=%2Fvless-ws&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=onecloudstream.com#%5B%F0%9F%87%B1%F0%9F%87%B9%20LT%5D%20VLESS-ws%20%7C%20src%3Asolispirit-all
+vless://defca4fe-8922-40e6-8544-046b44ad2b4c@5.1.40.51:2083?path=%2Fvless-ws&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=onecloudstream.com#%5B%F0%9F%87%B1%F0%9F%87%B9%20LT%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
 vless://7967bf59-57e3-4cde-9898-527b0fe60022@89.116.250.7:8443?security=tls&type=ws&path=%2Fdula%3FTelegram-WangCai2fp%3Dchrome&host=speed.dulacloud.store&sni=speed.dulacloud.store&fp=chrome#%5B%F0%9F%87%B1%F0%9F%87%B9%20LT%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
 vless://7967bf59-57e3-4cde-9898-527b0fe60022@88.216.66.7:8443?security=tls&type=ws&path=%2Fdula%3FTelegram-WangCai2&host=speed.dulacloud.store&ed=2560&sni=speed.dulacloud.store&fp=chrome&encryption=none#%5B%F0%9F%87%B1%F0%9F%87%B9%20LT%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@13.141.36.121:443?security=reality&sni=bdc5a0t.lt1.h1clayd.click&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&encryption=none&type=tcp#%5B%F0%9F%87%B1%F0%9F%87%B9%20LT%5D%20VLESS-Reality%20%7C%20src%3Asub-42245810b7
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@89.40.0.183:443?security=reality&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&fp=chrome&sni=bdc5a0t.lt3.h1clayd.click&type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%B1%F0%9F%87%B9%20LT%5D%20VLESS-Reality%20%7C%20src%3Asub-42245810b7
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@13.141.36.121:443?security=reality&sni=bdc5a0t.lt1.h1clayd.click&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&encryption=none&type=tcp#%5B%F0%9F%87%B1%F0%9F%87%B9%20LT%5D%20VLESS-Reality%20%7C%20src%3Asub-757c8dc370

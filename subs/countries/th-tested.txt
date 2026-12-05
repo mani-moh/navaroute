@@ -1,6 +1,8 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1RoLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-04T16:30:28.971846+00:00
+# snapshot-time: 2026-12-05T00:18:47.213723+00:00
 
+vless://75af387f-99c5-47a8-9f1b-1eb9703a5707@aisplay.ais.co.th:80?encryption=none&security=none&type=ws&path=%2Fpro&host=d3ovxdam53bl8f.cloudfront.net#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-ws%20%7C%20src%3Asub-0f67e9280e
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?type=ws&path=%2Fzaya&host=d18hybc8il36ui.cloudfront.net#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a
 vmess://eyJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAibmV0IjogIm5vbmUiLCAicGF0aCI6ICIiLCAic2N5IjogImF1dG8iLCAic25pIjogIiIsICJ0bHMiOiAiIiwgInR5cGUiOiAiIiwgInYiOiAiMiIsICJwcyI6ICJb8J+HufCfh60gVEhdIFZNZXNzLW5vbmUgfCBzcmM6aGVsaWF0YXJvbWktY29uZmlnaHViLW1peGVkIiwgImFkZCI6ICIxMTkuNDYuNTEuNDUiLCAicG9ydCI6IDM3NTE1LCAiaWQiOiAiOWI3NmJjMzEtMTdhNS00NDU0LTkzNGEtOGQ1ZmI2MDJjZDcwIn0=
 vmess://eyJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInYiOiAiMiIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAiIiwgInNuaSI6ICIiLCAidHlwZSI6ICIiLCAic2VydmVyUG9ydCI6IDAsICJuYXRpb24iOiAiIiwgInBzIjogIlvwn4e58J+HrSBUSF0gVk1lc3MtdGNwIHwgc3JjOmhlbGlhdGFyb21pLWNvbmZpZ2h1Yi1taXhlZCIsICJhZGQiOiAiMTE5LjQ2LjUxLjQ1IiwgInBvcnQiOiAzNzUxNSwgImlkIjogIjliNzZiYzMxLTE3YTUtNDQ1NC05MzRhLThkNWZiNjAyY2Q3MCJ9

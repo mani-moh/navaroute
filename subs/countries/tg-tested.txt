@@ -1,5 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1RnLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-04T16:30:28.971846+00:00
+# snapshot-time: 2026-12-05T00:18:47.213723+00:00
 
 vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?type=raw&security=reality&fp=firefox&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&sni=8d3887t.nl25.h1clayd.shop#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@45.15.162.220:443?type=tcp&headerType=none&security=reality&encryption=none&sni=df1fa7t.fi25.nodegate.club&fp=firefox&pbk=ZekQDzATZuBXxxkszb01Z5Xy7Cmneyaf5e8LgWWmKi4&sid=371542a1abe2b9f7&flow=xtls-rprx-vision#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20VLESS-Reality%20%7C%20src%3Asub-0412351d9b
+vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@5.188.72.82:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=nepaly597.lkfnvflknsdn.com&pbk=0Z3I5CPO_-r4A7wQw9RT7lPwUzs-QroFCEYJbVUv2EA&sid=9ac2917279ee6eb8&fp=firefox#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20VLESS-Reality%20%7C%20src%3Asub-0f67e9280e
