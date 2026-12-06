@@ -1,8 +1,9 @@
 #profile-title: base64:TmF2YVJvdXRlIFBFIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-05T20:08:30.533720+00:00
+# snapshot-time: 2026-12-06T06:21:34.194363+00:00
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmOGY3YUN6Y1BLYnNGOHAz@185.47.252.251:990#%5B%F0%9F%87%B5%F0%9F%87%AA%20PE%5D%20SS%20%7C%20src%3Agfpcom-ss
+vless://40af9131-d540-448a-bc56-5bba147a1dc3@154.218.15.250:2083?security=tls&sni=proxy-1cu.pages.dev&type=ws&headerType=none&host=proxy-1cu.pages.dev&path=%2F#%5B%F0%9F%87%B5%F0%9F%87%AA%20PE%5D%20VLESS-ws%20%7C%20src%3Aigareck-vless-full
 ss://YWVzLTI1Ni1nY206RTRWV1RTWDBHVVBRT1ZPOA@185.47.252.16:20009#%5B%F0%9F%87%B5%F0%9F%87%AA%20PE%5D%20SS%20%7C%20src%3Asub-e3db3bf16c
 trojan://af4b064a9c39472fb34ad8b113acdc6b@38.180.173.150:443?sni=38.180.173.150&type=tcp#%5B%F0%9F%87%B5%F0%9F%87%AA%20PE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@138.186.143.32:989#%5B%F0%9F%87%B5%F0%9F%87%AA%20PE%5D%20SS%20%7C%20src%3Agfpcom-ss

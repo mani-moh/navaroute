@@ -1,9 +1,10 @@
 #profile-title: base64:TmF2YVJvdXRlIElTIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-05T20:08:30.533720+00:00
+# snapshot-time: 2026-12-06T06:21:34.194363+00:00
 
 trojan://4f4d1167-ef14-4304-9bce-0740472503ef@155.117.198.82:47909?security=tls&sni=is.01.naiun.bilibili.com#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20Trojan%20%7C%20src%3Asub-654534efa6
 trojan://cTv.9PDdCt-wybBrG1qlxI5UJuaEj@167.17.185.228:10889?type=tcp&security=tls&sni=web.max&path=%2F#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
+vless://43488128-319e-f480-64ea-0acdc712e2a8@45.83.21.39:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=7OqbbLDZwsSwh6D25ZavNneK3NiQs-gwrUJkrHAs_hI&security=reality&sid=f717aafc9dfcc96e&sni=www.grab.com&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20VLESS-Reality%20%7C%20src%3Asub-1f52888eb1
 trojan://p%3DXuu4jK_lJ9rOKw5%2B7BsW798DZ-01cv4S@37.235.49.118:443?security=tls#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20Trojan%20%7C%20src%3Aalirewa-config
 trojan://p%3DXuu4jK_lJ9rOKw5%2B7BsW798DZ-01cv4S@37.235.49.118:443?security=tls&amp%3Binsecure=0&amp%3BheaderType=none&amp%3Btype=tcp&amp%3BallowInsecure=0#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20Trojan%20%7C%20src%3Asub-654534efa6
 trojan://cTv.9PDdCt-wybBrG1qlxI5UJuaEj@167.17.185.169:10889?type=tcp&security=tls&sni=ya.ru&path=%2F#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
@@ -13,15 +14,12 @@ vless://677615f7-87d5-5019-a44d-4fc3ff8d59d7@212.192.214.167:443?type=tcp&encryp
 vless://b1c31d36-c6b5-414b-88d2-9e24e7bfcca3@185.146.234.242:443?encryption=none&security=tls&sni=www.nihaoyun.top&fp=chrome&type=ws&host=www.nihaoyun.top&path=%2F#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
 trojan://qmBSKnAl6LYi9%3Dz23Rs.Z@37.235.49.209:28099?type=tcp&security=tls&sni=celestialcorset.crystalhamster.click&path=%2F#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://4f4d1167-ef14-4304-9bce-0740472503ef@155.117.198.88:47909?security=tls&sni=is.01.naiun.bilibili.com#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20Trojan%20%7C%20src%3Asub-654534efa6
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@90081bb25c.node.tro.cac.cab:47909?security=tls&sni=is.01.naiun.bilibili.com#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20Trojan%20%7C%20src%3Asub-654534efa6
-vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@mj0eb53xe.it-node.552213.xyz:20000?type=tcp&security=reality&flow=xtls-rprx-vision&sni=docs.newsbank.com&fp=chrome&pbk=ZxiJPtxDoY0HSRIdacb904ZAbNQUyIkEujamOrbE6DU&sid=bf978d09#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
 trojan://4f4d1167-ef14-4304-9bce-0740472503ef@155.117.198.3:47909?security=tls&sni=is.01.naiun.bilibili.com#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20Trojan%20%7C%20src%3Asub-654534efa6
 trojan://qmBSKnAl6LYi9%3Dz23Rs.Z@37.235.49.209:28099?security=tls&headerType=none&type=tcp&sni=celestialcorset.crystalhamster.click#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20Trojan-tcp%20%7C%20src%3Av2raycollector-tcp-cloudzy
 vless://9a3d5f36-fa72-4ced-94d3-7f6f046ec085@144.31.128.84:24531?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=www.aviasales.com#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
 vless://12d7ba22-0b7a-5ba4-aa94-a004184284e1@89.221.224.11:8880?type=grpc&encryption=none&serviceName=vless-grpc&path=%2F#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20VLESS-grpc%20%7C%20src%3Acoldwater-all
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@37.235.49.152:989#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20SS%20%7C%20src%3Acoldwater-all
 trojan://cTv.9PDdCt-wybBrG1qlxI5UJuaEj@167.17.185.172:10889?type=tcp&security=tls&sni=web.max.ru&path=%2F#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-vless://f82944fe-9863-494a-9a2d-0f3120a774c6@82.22.53.30:448?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.googletagmanager.com&fp=firefox&pbk=0B7XMJC-mBqvUkf_on0wPZeW1iVmZIbEPVyvz-V_jRI&sid=60d7a9bbacadc0fb&type=tcp&headerType=none#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@37.235.49.162:989#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20SS%20%7C%20src%3Agfpcom-ss
 vless://a40501f4-14b6-4ba0-a7d7-a9597aaadcae@is1.miamiclub.bar:443?encryption=none&type=xhttp&path=%2F__next%2Fstatic%2Fchunks%2Fapp%2F%28routes%29%2Fvolcano%2Fpage-6b3f9a1d.js%2F&host=icelandvolcano.land&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%22200-300%22%2C%22maxConnections%22%3A1%2C%22hKeepAlivePeriod%22%3A60%2C%22hMaxRequestTimes%22%3A%22200-300%22%2C%22hMaxReusableSecs%22%3A%22600-900%22%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxEachPostBytes%22%3A%22393216-786432%22%7D&security=none#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20VLESS-xhttp%20%7C%20src%3Atg-ffreecoffee
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@37.235.49.168:989#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20SS%20%7C%20src%3Aelf2017spring-configshub
