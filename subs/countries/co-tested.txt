@@ -1,4 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0NvLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-05T18:30:50.711255+00:00
+# snapshot-time: 2026-12-06T01:20:07.962261+00:00
 
+vless://50414e45-4c5f-5a45-5553-3491f38fc8f6@rezblheru5ds.8cznx9eeukls.workers.dev:443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F3491f38fc8f6%2Floc-0&host=rezblheru5ds.8cznx9eeukls.workers.dev&packetEncoding=xudp&sni=rezblheru5ds.8cznx9eeukls.workers.dev&fp=unsafe#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-ws%20%7C%20src%3Aleon406-subcrawler-vless

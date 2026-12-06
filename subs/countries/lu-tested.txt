@@ -1,5 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0x1LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-05T18:30:50.711255+00:00
+# snapshot-time: 2026-12-06T01:20:07.962261+00:00
 
 vless://c7609676-36b4-4cfa-802a-38bb491b4103@subgift5.gcorecdn.com:443?encryption=mlkem768x25519plus.native.0rtt.msomSxZt7RPTqn2yr5wOCc4S8M18e1lvtoJyz23ZRWU&flow=xtls-rprx-vision&security=tls&sni=subgift5.gcorecdn.com&type=ws&host=subgift5.gcorecdn.com&path=%2Ft.me-SubGift#%5B%F0%9F%87%B1%F0%9F%87%BA%20LU%5D%20VLESS-ws%20%7C%20src%3A0xradikal-all
+vless://7967bf59-57e3-4cde-9898-527b0fe60022@188.42.88.7:8443?path=%2Fdula%3FTelegram-WangCai2&security=tls&encryption=none&insecure=0&host=speed.dulacloud.store&fp=chrome&type=ws&allowInsecure=0&sni=speed.dulacloud.store#%5B%F0%9F%87%B1%F0%9F%87%BA%20LU%5D%20VLESS-ws%20%7C%20src%3Alalatinahub-mineral

@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0RrLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-05T18:30:50.711255+00:00
+# snapshot-time: 2026-12-06T01:20:07.962261+00:00
 
-vless://8fcbb453-717d-4b29-8645-7e195c8daa26@193.181.218.106:443?encryption=none&security=tls&sni=xzf.wzs.cs.do&fp=chrome&type=ws&host=xzf.wzs.cs.do&path=%2F#%5B%F0%9F%87%A9%F0%9F%87%B0%20DK%5D%20VLESS-ws%20%7C%20src%3Aheliataromi-confighub-mixed
+vless://8fcbb453-717d-4b29-8645-7e195c8daa26@193.181.218.106:443?encryption=none&security=tls&sni=xzf.wzs.cs.do&fp=chrome&type=ws&host=xzf.wzs.cs.do&path=%2F#%5B%F0%9F%87%A9%F0%9F%87%B0%20DK%5D%20VLESS-ws%20%7C%20src%3Aleon406-subcrawler-vless

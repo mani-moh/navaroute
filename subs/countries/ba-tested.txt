@@ -1,4 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JhLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-05T18:30:50.711255+00:00
+# snapshot-time: 2026-12-06T01:20:07.962261+00:00
 
+vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@27.123.224.194:8080?security=reality&sni=cdn.shopify.com&fp=firefox&pbk=BdP6J16lFLZtQKwujGOU-EF0sDsKPxM6GREJTxo3mlE&sid=e4&type=grpc&serviceName=&mode=gun#%5B%F0%9F%87%A7%F0%9F%87%A6%20BA%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=ch.alderfield.apruxdomain.xyz#%5B%F0%9F%87%A7%F0%9F%87%A6%20BA%5D%20Hysteria2%20%7C%20src%3Aigareck-ss-all
