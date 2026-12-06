@@ -1,6 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1NhLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-06T01:20:07.962261+00:00
+# snapshot-time: 2026-12-06T09:35:07.437855+00:00
 
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.27.23.242:443?sni=se-reserv.alderfield.apruxdomain.xyz&alpn=h3#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20Hysteria2%20%7C%20src%3Asub-1ab4d0e74a
-vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform128.golnamakcert.top:80?type=ws&host=platform128.halalkhor.info&path=%2Fplatform128#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-ws%20%7C%20src%3Asub-3d14def1fc

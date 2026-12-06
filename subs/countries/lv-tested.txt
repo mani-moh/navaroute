@@ -1,8 +1,9 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0x2LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-06T01:20:07.962261+00:00
+# snapshot-time: 2026-12-06T09:35:07.437855+00:00
 
-vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@latvia-1.shared-download.vip:443?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&security=reality&sid=6ba85179e30d4fc2&sni=latvia-1.shared-download.vip&type=tcp#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%B1%F0%9F%87%BB%20LV%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all%20%7C%20155ms
-vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&security=reality&sid=5c256336e3b673fa&sni=www.cloudflare.com&type=raw#%5B%F0%9F%87%B1%F0%9F%87%BB%20LV%5D%20VLESS-Reality%20%7C%20src%3Asub-1924222fbd
+vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=chrome&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&security=reality&sid=5c256336e3b673fa&sni=www.cloudflare.com&type=raw#%5B%F0%9F%87%B1%F0%9F%87%BB%20LV%5D%20VLESS-Reality%20%7C%20src%3Asub-876a3f766a
 vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=5c256336e3b673fa&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo#%5B%F0%9F%87%B1%F0%9F%87%BB%20LV%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
+vless://b2770e22-06dd-49e0-bc94-b993de8673cf@185.230.136.79:49895?security=reality&amp%3Bencryption=none&amp%3Bpbk=WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI&amp%3BheaderType=none&amp%3Bfp=chrome&amp%3Bspx=%2Fb3f2fa7448676a1&amp%3Btype=tcp&amp%3Bsni=nvplm.stg.nvidia.com&amp%3Bsid=3b#%5B%F0%9F%87%B1%F0%9F%87%BB%20LV%5D%20VLESS-Reality%20%7C%20src%3Asub-7a13c5ecd0
 vless://b2770e22-06dd-49e0-bc94-b993de8673cf@185.230.136.79:49895?security=reality&pbk=WX0WiGMYtywkcpLtgkgVssLvIfSUnCm6ZMwBuX8D8VI&fp=chrome&spx=%2Fb3f2fa7448676a1&sni=nvplm.stg.nvidia.com&sid=3b#%5B%F0%9F%87%B1%F0%9F%87%BB%20LV%5D%20VLESS-Reality%20%7C%20src%3Aigareck-vless-full
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?type=xhttp&security=reality&fp=firefox&pbk=_NYsDQ9L1VzkIq24rFHS6jhqZS-0MoWnH1niOwlon1U&sid=5f848932f8ec5dcd&sni=878a3bx.pl17.hopnode.icu&path=%2F405a9161442e&mode=auto&encryption=none#%5B%F0%9F%87%B1%F0%9F%87%BB%20LV%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a

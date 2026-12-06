@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0toLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-06T01:20:07.962261+00:00
+# snapshot-time: 2026-12-06T09:35:07.437855+00:00
 
-hysteria2://25cccf16-5693-4c6e-9bb9-0e38da7d4475@kh2.yuntong.click:443?sni=kh2.yuntong.click&obfs=salamander&obfs-password=eNM%2FNfxTsBqQIKcN0ezARS1z0f5mIxRd9GSwhVsyJlo%3D#%5B%F0%9F%87%B0%F0%9F%87%AD%20KH%5D%20Hysteria2%20%7C%20src%3Avestranet-mix-b64

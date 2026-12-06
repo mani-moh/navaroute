@@ -1,6 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0x0LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-06T01:20:07.962261+00:00
+# snapshot-time: 2026-12-06T09:35:07.437855+00:00
 
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@13.141.36.121:443?security=reality&sni=bdc5a0t.lt1.h1clayd.click&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&encryption=none&type=tcp#%5B%F0%9F%87%B1%F0%9F%87%B9%20LT%5D%20VLESS-Reality%20%7C%20src%3Asub-757c8dc370
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@89.40.0.183:443?security=reality&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&fp=firefox&sni=bdc5a0t.lt3.h1clayd.click&type=tcp&headerType=none&host=bdc5a0t.lt3.h1clayd.click&path=%2F#%5B%F0%9F%87%B1%F0%9F%87%B9%20LT%5D%20VLESS-Reality%20%7C%20src%3Aheliataromi-confighub-mixed

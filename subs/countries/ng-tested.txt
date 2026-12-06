@@ -1,5 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL05nLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-06T01:20:07.962261+00:00
+# snapshot-time: 2026-12-06T09:35:07.437855+00:00
 
 vless://53bbdad4-2f4e-45db-8df4-fa491a6a7227@leviko-us4350.shopingggg.ir:443?path=%2Fproxyip&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=freeceshi6.frii.site&type=ws&allowInsecure=0&sni=freeceshi6.frii.site#%5B%F0%9F%87%B3%F0%9F%87%AC%20NG%5D%20VLESS-ws%20%7C%20src%3Afarid-karimi-vless-iran
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.149.13:25661?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=drive-spain.peregrine-sub.net&security=reality&pbk=6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4&sid=515609a16c7e755d&path=%2F#%5B%F0%9F%87%B3%F0%9F%87%AC%20NG%5D%20VLESS-Reality%20%7C%20src%3Abarry-far-all
