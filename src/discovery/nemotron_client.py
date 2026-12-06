@@ -588,10 +588,16 @@ class NemotronClient:
         if not self.is_available():
             return ""
 
-        # Reasoning tokens share the max_tokens budget on OpenRouter, so a
-        # high reasoning effort needs headroom for the answer itself.
+        # Reasoning tokens share the max_tokens budget, so a reasoning
+        # model needs headroom for the answer itself. NVIDIA documents
+        # for Nemotron 3.5 Super VL that it can spend more than 2,048
+        # tokens reasoning and then return empty content (finish_reason
+        # "length"); 8192 is their recommended minimum. This was the
+        # Dec 4-5 Daily Extended Discovery failure: 3x empty 200s.
         if self.provider == "openrouter":
             max_tokens = max(max_tokens, 4096)
+        if self.provider == "nvidia":
+            max_tokens = max(max_tokens, 8192)
         payload = {
             "model": self.model,
             "messages": [
@@ -684,7 +690,10 @@ class NemotronClient:
         image_url: str,
         prompt: str = "Extract all proxy configs (vless, vmess, trojan, ss, hysteria2) or subscription URLs visible in this image.",
         system_prompt: str = "You are a high-accuracy vision analysis agent for network configurations and QR codes.",
-        max_tokens: int = 1024,
+        # 8192: NVIDIA documents that Super VL can spend more than 2,048
+        # tokens reasoning about an image before writing the answer,
+        # ending with empty content; 8192 is their recommended minimum.
+        max_tokens: int = 8192,
     ) -> str:
         """Sends an image (downloaded to base64 data URI when possible) to Nemotron 3.5 Super VL."""
         self.last_image_outcome = "retryable"
