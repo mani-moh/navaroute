@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1R3LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-06T09:35:07.437855+00:00
+# snapshot-time: 2026-12-06T18:22:15.167288+00:00
 
 vless://f3d6326a-795c-4cd7-bd2a-13ef05ec93a3@xw600.tw.fastinterbf.com:443?allowInsecure=1&sni=www.apple.com&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS%20%7C%20src%3Asub-1c4e8c8bb3
 vless://f3d6326a-795c-4cd7-bd2a-13ef05ec93a3@xw600.tw.fastinterbf.com:443?flow=xtls-rprx-vision&fp=chrome&pbk=4OC3KaKmVLLb1opkA9C0HdcATtIJlYy_VQlkCMm0eVc&security=reality&sid=7dfc093ffd580612&sni=www.apple.com&type=tcp#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all%20%7C%20209ms

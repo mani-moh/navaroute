@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JsLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-06T09:35:07.437855+00:00
+# snapshot-time: 2026-12-06T18:22:15.167288+00:00
 
 vless://2500e602-671c-4654-a602-c518b7282167@104.18.37.116:8080?encryption=none&flow=&host=2639w-throbbing-band-3840.xphnn6jp.workers.dev&type=ws#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJwYXRoIjogIi8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiZnAiOiAiIiwgInBzIjogIlvwn4en8J+HsSBCTF0gVk1lc3MtdGNwIHwgc3JjOmlnYXJlY2stc3MtYWxsIiwgImFkZCI6ICIxNDIuMjAyLjUxLjQyIiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1In0=

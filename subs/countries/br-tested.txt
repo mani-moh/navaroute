@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JyLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-06T09:35:07.437855+00:00
+# snapshot-time: 2026-12-06T18:22:15.167288+00:00
 
 vless://43add026-128a-47d3-a403-b3875b4638db@177.3.213.177:8444?encryption=none&security=reality&sni=yastatic.net&pbk=1hJPKCOTjPXm93o2JEeb-dOuFSkCvHj41uKM6yrP32Q&sid=bcefc042d39188e0&fp=chrome&type=grpc&serviceName=grpc#%5B%F0%9F%87%A7%F0%9F%87%B7%20BR%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
 vmess://eyJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBjcyI6ICIiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICIiLCAidiI6ICIyIiwgInZjbiI6ICIiLCAicHMiOiAiW/Cfh6fwn4e3IEJSXSBWTWVzcy10Y3AgfCBzcmM6YmFycnktZmFyLWFsbCIsICJhZGQiOiAiMTAzLjE0LjI3LjIwNyIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSJ9

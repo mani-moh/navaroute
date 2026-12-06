@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0lyLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-06T09:35:07.437855+00:00
+# snapshot-time: 2026-12-06T18:22:15.167288+00:00
 
 vless://bc591bd5-3fc9-9f3e-b194-939100000004@a2c.ir:443?path=%2Fsync&security=tls&encryption=none&insecure=0&host=flow-turbo-727.deloy10120.workers.dev&fp=chrome&type=ws&allowInsecure=0&sni=flow-turbo-727.deloy10120.workers.dev#%5B%F0%9F%87%AE%F0%9F%87%B7%20IR%5D%20VLESS-ws%20%7C%20src%3Afarid-karimi-mixed-iran
 vless://772aeede-2097-4c7f-862b-28cc04ae8c1d@iran.sweetiepanel.ir:2762?security=reality&encryption=mlkem768x25519plus.native.0rtt.BPS8DToO_z2cyUNild69oKzXXrMmKmirx5UBh8Lr9CM&pbk=50g_scxzVvFiNSlCf9D0-uptzypONYLOPk-pjnHluSg&host=%2F%3FTelegram---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=2669bcf78c677e9b#%5B%F0%9F%87%AE%F0%9F%87%B7%20IR%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran

@@ -1,9 +1,10 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0diLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-06T09:35:07.437855+00:00
+# snapshot-time: 2026-12-06T18:22:15.167288+00:00
 
 vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@104.19.33.42:2083?fp=chrome&host=rezanoori4295.pages.dev&security=tls&type=ws#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs
 vless://55b3fd10-3658-40a2-8951-ec90932d1d30@188.114.98.0:443?alpn=http%2F1.1&fp=edge&host=sinavm2.soft10.ir&path=%2FSiNAVM-SiNAVM-SiNAVM-SiNAVM&security=tls&sni=sinavm2.soft10.ir&type=ws#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20VLESS-ws%20%7C%20src%3Asub-0f67e9280e
+vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&type=tcp&packetEncoding=xudp&sni=57.129.131.200#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20VLESS-tcp%20%7C%20src%3Abarabama-merged
 vmess://eyJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICJnb29nbGUuY29tIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL3ZtZXNzLz9lZCMiLCAicGNzIjogIiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICIiLCAidHlwZSI6ICItLS0iLCAidiI6ICIyIiwgInZjbiI6ICIiLCAicHMiOiAiW/Cfh6zwn4enIEdCXSBWTWVzcy13cyB8IHNyYzpiYXJyeS1mYXItYWxsIiwgImFkZCI6ICI1Ny4xMjkuMTMyLjIyMyIsICJwb3J0IjogODAsICJpZCI6ICJhMjVjYmYxMS0yOTA4LTRhMWItYTNhOC05YTU3MTc3N2RjYTMifQ==
 vless://9e20b04d-5a81-4e16-b421-01e502f0aac6@57.129.132.223:80?encryption=none&host=google.com&path=%2Fvless%2F&security=none&type=ws#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20VLESS-ws%20%7C%20src%3Akahrobas-bot
 vless://9e20b04d-5a81-4e16-b421-01e502f0aac6@57.129.132.223:80?encryption=none&type=ws&path=%2Fvless%2F&security=none#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
@@ -67,6 +68,7 @@ vless://d800b4d6-c1e8-f37b-80c1-49cbf4b0d630@xray-2-co69ox68-rapid-falcon-8.cloa
 vless://dbb78c94-9f87-4d7d-b945-2000b60352fd@57.129.132.223:80?path=%2Fvless%2F&security=none&sni=---%40vpnine1---%40vpnine1---%40vpnine1---%40vpnine1---%40vpnine1&type=ws#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20VLESS-ws%20%7C%20src%3Asub-757c8dc370
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.27.41.111:443?fp=firefox&insecure=1&sni=de.alderfield.apruxdomain.xyz#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20Hysteria2%20%7C%20src%3Aigareck-ss-all
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.27.41.111:443?sni=de.alderfield.apruxdomain.xyz&fp=firefox&alpn=h3#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20Hysteria2%20%7C%20src%3Aigareck-ss-all
+vless://400a220c-4092-4a6c-96e5-55d63d88eb67@136.148.213.89:443?type=grpc&security=reality&fp=firefox&pbk=Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8&sid=95f0026670f74aee&sni=0ec80ag.se-p1.hopnode.icu&mode=gun&serviceName=cc7ad600b3af&encryption=none#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
 trojan://5GLNLmNZFM@159.194.246.98:2095?allowInsecure=1&sni=159.194.246.98&alpn=h2#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20Trojan%20%7C%20src%3Apeasoft-nomorewalls
 vless://dbb78c94-9f87-4d7d-b945-2000b60352fd@57.129.132.223:80?path=%2Fvless%2F&security=none&sni=---%40v2ray_confiig&type=ws#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20VLESS-ws%20%7C%20src%3Asub-f4dfaba9eb
 vless://9e20b04d-5a81-4e16-b421-01e502f0aac6@57.129.132.223:80?type=ws&host=google.com&path=%2Fvless%2F#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20VLESS-ws%20%7C%20src%3Asub-757c8dc370

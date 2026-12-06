@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1NjLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-06T09:35:07.437855+00:00
+# snapshot-time: 2026-12-06T18:22:15.167288+00:00
 
 vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.18:8443?security=tls&amp%3Bencryption=none&amp%3Binsecure=0&amp%3BheaderType=none&amp%3Bfp=firefox&amp%3Btype=tcp&amp%3BallowInsecure=0&amp%3Bflow=xtls-rprx-vision&amp%3Bsni=api-v1-6b0eb825.vmagnum.win#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS%20%7C%20src%3Aheliataromi-confighub-mixed
 vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.226:8443?security=tls&alpn=h2&encryption=none&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=api-v1-6b0f0c5e.vmagnum.win#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-tcp%20%7C%20src%3Afarid-karimi-mixed-iran

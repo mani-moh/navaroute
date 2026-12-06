@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0N5LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-06T09:35:07.437855+00:00
+# snapshot-time: 2026-12-06T18:22:15.167288+00:00
 
 vless://254c0d38-c3b3-46cc-879b-b16191c1a7fb@45.15.186.177:23545?security=reality&encryption=none&pbk=IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fi-1.udpstream.shop&sid=4c9499e6fc251e0c#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Alalatinahub-mineral
 vless://a9b542bb-38ef-4cb4-9bba-0741f84222af@vde.b.qaz.it.com:9543?sni=storage.yandexcloud.net&flow=xtls-rprx-vision&fp=firefox&security=tls#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS%20%7C%20src%3Asub-1df06b94c6

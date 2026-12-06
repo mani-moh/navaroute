@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1JvLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-06T09:35:07.437855+00:00
+# snapshot-time: 2026-12-06T18:22:15.167288+00:00
 
 vless://23660041-3245-4df3-8906-e2dc22d141be@185.178.208.140:443?encryption=none&extra=null&fp=firefox&host=vibedamn.ru&mode=packet-up&path=%2Fxhttp&security=tls&sni=vibedamn.ru&type=xhttp#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-xhttp%20%7C%20src%3Aewecrow78-whitelist1
 vless://23660041-3245-4df3-8906-e2dc22d141be@185.178.208.140:443?security=tls&sni=vibedamn.ru&alpn=h2&fp=firefox&type=xhttp&host=vibedamn.ru&path=%2Fxhttp&mode=packet-up#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-xhttp%20%7C%20src%3Aewecrow78-whitelist1
