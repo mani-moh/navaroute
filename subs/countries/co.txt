@@ -1,38 +1,39 @@
 #profile-title: base64:TmF2YVJvdXRlIENPIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-07T06:50:01.896367+00:00
+# snapshot-time: 2026-12-07T12:38:10.449830+00:00
 
 vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.226.194:62145?security=&encryption=none&headerType=none&type=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Afree1zona-keyfreetee
 vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.208.150:62145?security=&encryption=none&headerType=none&type=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Afree1zona-keyfreetee
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.189.173:62145?security=none&type=tcp&packetEncoding=xudp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.189.173:62145?security=none&type=tcp&packetEncoding=xudp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
 vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.209.179:62145?security=&encryption=none&headerType=none&type=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Afree1zona-keyfreetee
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.236.160:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.191.130:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.179.102:62145?security=&amp%3Bencryption=none&amp%3BheaderType=&amp%3Btype=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS%20%7C%20src%3Asub-ab0cef52c8
+vmess://eyJhaWQiOiAiMCIsICJhbHBuIjogImh0dHAvMS4xIiwgImZwIjogImNocm9tZSIsICJob3N0IjogInYycmF5MS5kb3phcHAueHl6IiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9sTW5zWlVONC8iLCAic25pIjogInYycmF5MS5kb3phcHAueHl6IiwgInRscyI6ICJ0bHMiLCAidiI6ICIyIiwgInR5cGUiOiAibm9uZSIsICJzY3kiOiAiYXV0byIsICJwcyI6ICJb8J+HqPCfh7QgQ09dIFZNZXNzLXdzIHwgc3JjOnN1Yi0xYWI0ZDBlNzRhIiwgImFkZCI6ICIxMDQuMTcuMC4xIiwgInBvcnQiOiA4NDQzLCAiaWQiOiAiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIn0=
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.236.160:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.191.130:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.179.102:62145?security=&amp%3Bencryption=none&amp%3BheaderType=&amp%3Btype=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS%20%7C%20src%3Asub-4dea008b8e
 ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@156.244.32.9:7002#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20SS%20%7C%20src%3Agfpcom-ss
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@158.247.125.22:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.163.34:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.238.184:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.224.236:62145?security=false&fp=chrome&type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@158.247.125.22:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.163.34:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.238.184:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.224.236:62145?security=false&fp=chrome&type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-4dea008b8e
 vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.235.147:62145?security=none&encryption=none&headerType=none&type=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Ashabane-merged
 ss://YWVzLTI1Ni1nY206UENubkg2U1FTbmZvUzI3@149.104.107.41:8090#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20SS%20%7C%20src%3A0xradikal-all
 vless://0822b3b0-4c52-47c0-aed6-be7bf6f54aba@eu124.cdn77.icu:20019?security=reality&encryption=none&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&headerType=&fp=firefox&type=tcp&sni=eu124.cdn77.icu&sid=1ed136481e0ede74#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
 vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.191.105:62145?security=&encryption=none&headerType=none&type=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Afree1zona-keyfreetee
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.171.242:62145?security=false&fp=chrome&type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.171.242:62145?security=false&fp=chrome&type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-4dea008b8e
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmOGY3YUN6Y1BLYnNGOHAz@181.119.30.20:990#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20SS%20%7C%20src%3Aelf2017spring-configshub
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.238.218:62145?security=&amp%3Bencryption=none&amp%3BheaderType=&amp%3Btype=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.235.27:62145?security=false&fp=chrome&type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.190.130:62145?encryption=none&type=tcp&headerType=none&security=none#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.189.180:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.234.172:62145#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.182.124:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.238.218:62145?security=&amp%3Bencryption=none&amp%3BheaderType=&amp%3Btype=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS%20%7C%20src%3Asub-4dea008b8e
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.235.27:62145?security=false&fp=chrome&type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-4dea008b8e
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.190.130:62145?encryption=none&type=tcp&headerType=none&security=none#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.189.180:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.234.172:62145#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.182.124:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
 hysteria2://xtEhO9PxYujukjjVhHgsPhc7@starlink-co.251313.xyz:443?insecure=1&sni=www.cloudflare.com#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@190.120.231.45:989#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://sI0wl1bvYlSXu2RsMSAtAIMM@starlink-co.251313.xyz:14443?sni=www.cloudflare.com&type=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.177.227:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@154.223.16.41:4444#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20SS%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.185.228:62145?security=none&type=tcp&encryption=none#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.239.173:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.176.140:62145?encryption=none&security=none&type=tcp&headerType=none#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.177.227:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@154.223.16.41:4444#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20SS%20%7C%20src%3Asub-e3db3bf16c
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.185.228:62145?security=none&type=tcp&encryption=none#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.239.173:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.176.140:62145?encryption=none&security=none&type=tcp&headerType=none#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
 vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.221.15:62145?security=&encryption=none&headerType=none&type=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Afree1zona-keyfreetee
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@158.247.123.142:62145?security=false&fp=chrome&type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@158.247.123.142:62145?security=false&fp=chrome&type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-4dea008b8e

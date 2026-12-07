@@ -1,9 +1,10 @@
 #profile-title: base64:TmF2YVJvdXRlIE1LIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-07T06:50:01.896367+00:00
+# snapshot-time: 2026-12-07T12:38:10.449830+00:00
 
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@46.183.185.37:989#%5B%F0%9F%87%B2%F0%9F%87%B0%20MK%5D%20SS%20%7C%20src%3Aelf2017spring-configshub
 vless://2b6935ab-328e-4689-82b2-5bb7a62e5166@153.52.146.11:443?type=xhttp&security=reality&fp=firefox&pbk=BSPkA0yUFBZ7JS7rD69rLaTn_5QSAaPQZtO7HV_et30&sid=b868b87c347a451e&sni=mk-hy2.static-s3.org&path=%2Fapi&mode=auto#%5B%F0%9F%87%B2%F0%9F%87%B0%20MK%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
+vless://8344360f-0349-4784-a19f-33fd92e89389@104.19.28.32:443?encryption=none&security=tls&type=grpc&serviceName=v3-direct&mode=gun&sni=sync.2ml.bid&fp=chrome#%5B%F0%9F%87%B2%F0%9F%87%B0%20MK%5D%20VLESS-grpc%20%7C%20src%3Asub-1ab4d0e74a
 vless://ea21301c-3182-49b0-a3c3-dea85715f31e@217.60.55.48:443?encryption=none&flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&sni=mk16.static-s3.org&fp=chrome&pbk=ns8VhPHK6CCTvVDFQCefauocLZ0JVYlLvDuKe3V_K3Q&sid=464461ada4847b37&spx=%2F#%5B%F0%9F%87%B2%F0%9F%87%B0%20MK%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
 vless://cdfec011-66ee-4b1e-ace6-c8a73eced29b@153.52.146.11:443?encryption=none&flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&sni=mk.global-cdn.org&fp=firefox&pbk=BSPkA0yUFBZ7JS7rD69rLaTn_5QSAaPQZtO7HV_et30&sid=b868b87c347a451e&spx=%2F&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delays%22%3A%5B%220%22%2C%220%22%5D%2C%22length%22%3A%22256%22%2C%22packets%22%3A%22tlshello%22%2C%22maxSplit%22%3A%222%22%7D%7D%5D%7D#%5B%F0%9F%87%B2%F0%9F%87%B0%20MK%5D%20VLESS-Reality%20%7C%20src%3Asub-42245810b7
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBUmd2R1p5d0ErZ2FjZ0dWMjZCdm11MDUrd1ptUlcvaitBZFUrWjhCdDQ0PQ@46.183.185.37:990#%5B%F0%9F%87%B2%F0%9F%87%B0%20MK%5D%20SS%20%7C%20src%3Agfpcom-ss
