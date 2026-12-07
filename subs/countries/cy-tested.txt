@@ -1,9 +1,8 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0N5LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-06T18:22:15.167288+00:00
+# snapshot-time: 2026-12-07T01:33:38.195919+00:00
 
+vless://ff893538-4260-4236-8a20-055e9d45c0ce@vde.b.qaz.it.com:9543?encryption=none&type=tcp&security=reality&fp=firefox&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sni=storage.yandexcloud.net&sid=123abcdf&flow=xtls-rprx-vision#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Asub-0412351d9b
 vless://254c0d38-c3b3-46cc-879b-b16191c1a7fb@45.15.186.177:23545?security=reality&encryption=none&pbk=IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fi-1.udpstream.shop&sid=4c9499e6fc251e0c#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Alalatinahub-mineral
-vless://a9b542bb-38ef-4cb4-9bba-0741f84222af@vde.b.qaz.it.com:9543?sni=storage.yandexcloud.net&flow=xtls-rprx-vision&fp=firefox&security=tls#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS%20%7C%20src%3Asub-1df06b94c6
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a7dc6bg.pl2.safetunn.shop:443?encryption=none&security=reality&sni=a7dc6bg.pl2.safetunn.shop&fp=firefox&pbk=e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U&sid=2e09998233273745&type=tcp&headerType=none#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Afree18-v
-vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@a7dc6bg.pl7.nodegate.club:443?encryption=none&security=reality&sni=a7dc6bg.pl7.nodegate.club&fp=firefox&pbk=e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U&sid=2e09998233273745&type=tcp&headerType=none#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Afree18-v
+wireguard://cIq%2B3tcHVT7gRMl4kIv0WE68ERiTmDtA7rhyHhLJ%2Fmg%3D@46.199.75.107:65142?address=100.80.234.177%2F32&presharedkey=N%2FgfMZSjvP8mbXfVP2hnD5CX8BkGvOyheJ67mCpD%2BQQ%3D&reserved=0%2C0%2C0&publickey=90fjr1sq0Hgv2l%2BDgMaaGQ009SDw7VxmzJwaYmclaFs%3D&mtu=1280#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20WireGuard%20%7C%20src%3Avestranet-mix-b64
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@45.88.176.232:24475?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=KiDVh-3eqWU2ar7yT32242Gqbv_0k4xhbaWzA3bv0Do&sid=d3ae50b6978da5d4&sni=c81246t.nl5.h1clayd.lol#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
