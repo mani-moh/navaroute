@@ -1,0 +1,9 @@
+#profile-title: base64:TmF2YVJvdXRlIExZIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
+#profile-update-interval: 6
+# snapshot-time: 2026-12-07T06:50:01.896367+00:00
+
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@drive-spain.peregrine-sub.net:25661?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4&sid=515609a16c7e755d&sni=drive-spain.peregrine-sub.net#%5B%F0%9F%87%B1%F0%9F%87%BE%20LY%5D%20VLESS-Reality%20%7C%20src%3Asub-3214a1813d
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.149.13:25661?security=reality&flow=xtls-rprx-vision&pbk=6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4&sid=515609a16c7e755d&fp=firefox&sni=drive-spain.peregrine-sub.net&type=tcp&headerType=none&host=drive-spain.peregrine-sub.net&path=%2F#%5B%F0%9F%87%B1%F0%9F%87%BE%20LY%5D%20VLESS-Reality%20%7C%20src%3Aermaozi-get-subscribe
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.149.13:25661?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=drive-spain.peregrine-sub.net&fp=firefox&security=reality&pbk=6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4&sid=515609a16c7e755d&path=%2F#%5B%F0%9F%87%B1%F0%9F%87%BE%20LY%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.149.13:25661?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4&sid=515609a16c7e755d&sni=drive-spain.peregrine-sub.net&type=tcp#%5B%F0%9F%87%B1%F0%9F%87%BE%20LY%5D%20VLESS-Reality%20%7C%20src%3Alorenzazy7kenyon-v2ray-base64
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.149.13:25661?sni=drive-spain.peregrine-sub.net&flow=xtls-rprx-vision&fp=firefox&security=tls#%5B%F0%9F%87%B1%F0%9F%87%BE%20LY%5D%20VLESS%20%7C%20src%3Aautomergepublicnodes-list
