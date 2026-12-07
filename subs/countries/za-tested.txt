@@ -1,5 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1phLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-07T01:33:38.195919+00:00
+# snapshot-time: 2026-12-07T10:38:35.115393+00:00
 
-vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@139.84.242.103:443?encryption=none&security=tls&sni=vlso5.1d.mom&fp=chrome&type=ws&host=vlso5.1d.mom&path=%2F#%5B%F0%9F%87%BF%F0%9F%87%A6%20ZA%5D%20VLESS-ws%20%7C%20src%3Abarabama-merged
+vless://73615ac1-d383-4a53-a362-7de354de74ec@41.222.38.198:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=AqKOV1_TppVTDK8A2rx_-NZn5RKp-OvE1n08UzTQbgw&sid=2c3af3232c690b49&sni=gw-za-s2.api-mesh.dev#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%BF%F0%9F%87%A6%20ZA%5D%20VLESS-Reality%20%7C%20src%3Aluxxuria-speed-tested%20%7C%20241ms
+vless://73615ac1-d383-4a53-a362-7de354de74ec@gw-za-s2.api-mesh.dev:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=AqKOV1_TppVTDK8A2rx_-NZn5RKp-OvE1n08UzTQbgw&sid=2c3af3232c690b49&sni=gw-za-s2.api-mesh.dev#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%BF%F0%9F%87%A6%20ZA%5D%20VLESS-Reality%20%7C%20src%3Aluxxuria-speed-tested%20%7C%20319ms

@@ -1,7 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1JvLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-07T01:33:38.195919+00:00
+# snapshot-time: 2026-12-07T10:38:35.115393+00:00
 
-vless://23660041-3245-4df3-8906-e2dc22d141be@185.178.208.140:443?encryption=none&extra=null&fp=firefox&host=vibedamn.ru&mode=packet-up&path=%2Fxhttp&security=tls&sni=vibedamn.ru&type=xhttp#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-xhttp%20%7C%20src%3Aewecrow78-whitelist1
+vless://23660041-3245-4df3-8906-e2dc22d141be@185.178.208.140:443?encryption=none&extra=null&fp=firefox&host=vibedamn.ru&mode=packet-up&path=%2Fxhttp&security=tls&sni=vibedamn.ru&type=xhttp#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-xhttp%20%7C%20src%3Asub-0f67e9280e
 vless://23660041-3245-4df3-8906-e2dc22d141be@185.178.208.140:443?security=tls&sni=vibedamn.ru&alpn=h2&fp=firefox&type=xhttp&host=vibedamn.ru&path=%2Fxhttp&mode=packet-up#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-xhttp%20%7C%20src%3Asub-175d8dd145
-vless://cdfec011-66ee-4b1e-ace6-c8a73eced29b@187.54.9.16:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=ro.static-s3.org&fp=firefox&pbk=b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg&sid=1fc0086b06f0c819&spx=%2F&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delay%22%3A%220%22%2C%22delays%22%3A%5B%220%22%5D%2C%22length%22%3A%2220-30%22%2C%22lengths%22%3A%5B%2220-30%22%5D%2C%22packets%22%3A%22tlshello%22%7D%7D%5D%7D#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-Reality%20%7C%20src%3Aluxxuria-speed-tested%20%7C%20121ms

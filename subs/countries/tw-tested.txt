@@ -1,13 +1,9 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1R3LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-07T01:33:38.195919+00:00
+# snapshot-time: 2026-12-07T10:38:35.115393+00:00
 
 vless://6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35@103.246.219.152:443?security=reality&encryption=none&pbk=QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=5524f861c3b5d537#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all
 vless://f3d6326a-795c-4cd7-bd2a-13ef05ec93a3@xw600.tw.fastinterbf.com:443?flow=xtls-rprx-vision&fp=chrome&pbk=4OC3KaKmVLLb1opkA9C0HdcATtIJlYy_VQlkCMm0eVc&security=reality&sid=7dfc093ffd580612&sni=www.apple.com&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
 hysteria2://YlijfGmWucFyK7CWFSvhzNw9@sky1.tw.fastline0927.com:443?insecure=1&sni=sky1.tw.fastline0927.com#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3Asub-1df06b94c6
 vless://6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35@sky1.tw.fastline0927.com:443?allowInsecure=1&sni=www.apple.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS%20%7C%20src%3Asub-1df06b94c6
 vless://6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35@sky1.tw.fastline0927.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg&sid=5524f861c3b5d537&type=tcp&headerType=none#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-Reality%20%7C%20src%3Abarabama-merged
-vless://6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35@sky1.tw.fastline0927.com:443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=chrome&security=reality&pbk=QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg&sid=5524f861c3b5d537&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
-vless://adac6223-170c-4f1c-8f52-88e5b4020673@156.245.236.104:59317?type=ws&path=%2Fadac6223#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a
-vless://bf14dc50-e9f2-49fd-8642-620446edeafb@83.147.14.62:8443?type=ws&security=tls&fp=firefox&host=v3-duz.pages.dev#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-ws%20%7C%20src%3Asub-0412351d9b
-vless://2c366360-0333-4738-9423-6d5b378e3594@tww.cf.877774.xyz:443?host=tw1.bbusxxxh.top&path=%2Fimages&security=tls&sni=tw1.bbusxxxh.top&type=ws#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-ws%20%7C%20src%3Aigareck-vless-full

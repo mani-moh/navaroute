@@ -1,12 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0lsLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-07T01:33:38.195919+00:00
+# snapshot-time: 2026-12-07T10:38:35.115393+00:00
 
-vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&encryption=none&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&host=www.apple.com&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=a3a578ab#%5B%F0%9F%87%AE%F0%9F%87%B1%20IL%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
-vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@fdd919g.de40.hopnode.icu:443?type=grpc&security=reality&encryption=none&sni=fdd919g.de40.hopnode.icu&serviceName=ef359a01db50&fp=firefox&pbk=0_Q2mimWsTx9hOnAYlXSUkiFPP599SLbsjHpLWOHMzE&sid=9e2a54a22596a95d&spx=%2F#%5B%F0%9F%87%AE%F0%9F%87%B1%20IL%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
-vless://26843758-24de-4f76-b5d0-624038e353c4@71b840t.de7.h1clayd.click:443?encryption=none&type=tcp&security=reality&sni=71b840t.de7.h1clayd.click&fp=random&pbk=3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE&sid=e572b6579ea525d4&spx=%2F#%5B%F0%9F%87%AE%F0%9F%87%B1%20IL%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
-vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@64.177.66.9:8443?fp=chrome&host=vp7.1145678.xyz&path=%2Fevents%2Fclassfp%3Dchrome&security=tls&sni=vp7.1145678.xyz&type=ws#%5B%F0%9F%87%AE%F0%9F%87%B1%20IL%5D%20VLESS-ws%20%7C%20src%3Asub-42245810b7
+vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform101.golnamakcert.top:80?type=ws&headerType=none&host=platform101.halalkhor.info&path=%2Fplatform101#%5B%F0%9F%87%AE%F0%9F%87%B1%20IL%5D%20VLESS-ws%20%7C%20src%3Asub-3d14def1fc
 vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.12.18:8443?flow=xtls-rprx-vision&fp=firefox&pbk=6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg&security=reality&sid=583da7ff2ec7efa9&sni=betmenvpn.store&type=raw#%5B%F0%9F%87%AE%F0%9F%87%B1%20IL%5D%20VLESS-Reality%20%7C%20src%3Asub-42245810b7
-vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.12.18:8443?security=reality&pbk=6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg&sid=583da7ff2ec7efa9&fp=firefox&sni=betmenvpn.store&flow=xtls-rprx-vision#%5B%F0%9F%87%AE%F0%9F%87%B1%20IL%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@196.242.10.64:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ&sid=f29a40c384d08fe7&sni=805c0et.il1.safetunn.shop#%5B%F0%9F%87%AE%F0%9F%87%B1%20IL%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
-vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.12.18:8443?flow=xtls-rprx-vision&fp=firefox&pbk=6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg&security=reality&sid=583da7ff2ec7efa9&sni=betmenvpn.store&type=tcp&encryption=none#%5B%F0%9F%87%AE%F0%9F%87%B1%20IL%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
+vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@196.242.10.64:443?security=reality&pbk=_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ&sid=f29a40c384d08fe7&fp=firefox&sni=805c0et.il1.safetunn.shop&flow=xtls-rprx-vision#%5B%F0%9F%87%AE%F0%9F%87%B1%20IL%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a

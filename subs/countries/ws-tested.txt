@@ -1,4 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1dzLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-07T01:33:38.195919+00:00
+# snapshot-time: 2026-12-07T10:38:35.115393+00:00
 
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.26.13.54:8080?encryption=none&type=ws&host=free.nadun.store&fp=chrome&allowInsecure=1#%5B%F0%9F%87%BC%F0%9F%87%B8%20WS%5D%20VLESS-ws%20%7C%20src%3Amiladtahanian-mixed-iran
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.20.5.134:8080?encryption=none&type=ws&host=free.nadun.store&fp=chrome&allowInsecure=1#%5B%F0%9F%87%BC%F0%9F%87%B8%20WS%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@172.64.154.211:8080?encryption=none&host=free.nadun.store&path=%2F&security=none&type=ws#%5B%F0%9F%87%BC%F0%9F%87%B8%20WS%5D%20VLESS-ws%20%7C%20src%3Aitsyebekhe-psg-cdn
