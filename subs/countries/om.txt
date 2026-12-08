@@ -1,9 +1,0 @@
-#profile-title: base64:TmF2YVJvdXRlIE9NIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
-#profile-update-interval: 6
-# snapshot-time: 2026-12-08T02:24:56.519805+00:00
-
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpFSlFmRkZMMnJtMXNHMDVmUlIxN0ZN@154.205.147.68:8443#%5B%F0%9F%87%B4%F0%9F%87%B2%20OM%5D%20SS%20%7C%20src%3Agfpcom-ss
-vless://4925d57f-1fd6-4cf3-9640-c4cad64d604f@piki.speediihub.ir:2053?security=reality&encryption=none&pbk=80gx4VJQMhIOfst4X6MdcBqDSubKt5rPD9dB9LBTgwg&headerType=none&fp=chrome&type=tcp&sni=www.speedtest.net&sid=7b9af11c1921713b#%5B%F0%9F%87%B4%F0%9F%87%B2%20OM%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyMjcyZGU0OGM1M2UwYTU3@154.205.147.237:11201#%5B%F0%9F%87%B4%F0%9F%87%B2%20OM%5D%20SS%20%7C%20src%3Agfpcom-ss
-vless://16e55e1a-6152-4d92-a422-31490e8ef563@38.54.116.156:443?type=xhttp&mode=stream-one&path=%2Fad%3Fed%3D2048%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn----%40Evay_vpn&security=none#%5B%F0%9F%87%B4%F0%9F%87%B2%20OM%5D%20VLESS-xhttp%20%7C%20src%3Aelf2017spring-configshub
-ss://YWVzLTEyOC1nY206YjY2NzIzNGI4ZDJlN2ViMzQ0NDQ4NTdlYTNhOWIxOGE@130.94.81.180:18415#%5B%F0%9F%87%B4%F0%9F%87%B2%20OM%5D%20SS%20%7C%20src%3Asub-ab0cef52c8
