@@ -1,11 +1,10 @@
 #profile-title: base64:TmF2YVJvdXRlIExLIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-07T12:38:10.449830+00:00
+# snapshot-time: 2026-12-08T02:24:56.519805+00:00
 
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@170.114.45.239:8080?type=ws&host=free.nadun.store#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.16.118.43:8080?encryption=none&host=free.nadun.store&path=%2F&security=none&type=ws#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-ws%20%7C%20src%3Aigareck-vless-full
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@8.6.112.86:8080?security=tls&type=ws&path=%2F&host=free.nadun.store#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-ws%20%7C%20src%3Alorenzazy7kenyon-v2ray-base64
 vless://35066ccf-e303-4b0e-993b-aa2c2cef9c87@87.120.196.190:2443?security=reality&type=grpc&mode=gun&serviceName=grpc&packetEncoding=xudp&sni=ya.ru&fp=edge&sid=ef567890&pbk=rRg3JiP2006ldJYh2TDPAn7dtlXLcSHdgHgkGI_HZTE#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@185.193.30.94:8080?encryption=none&security=none&type=ws&host=free.nadun.store&path=%2F#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-ws%20%7C%20src%3Asub-f8cf64fbe7
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@185.193.30.94:8080?encryption=none&security=none&type=ws&host=free.nadun.store&path=%2F#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-ws%20%7C%20src%3Asub-ab0cef52c8
 vless://0ef68b97-f878-4cea-b756-c56ea3632851@news.zoom.us:2087?sni=free.vkehi.store&alpn=http%2F1.1&type=ws&host=free.vkehi.store&path=%2Ffp%3Dchrome&security=tls#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-ws%20%7C%20src%3Aleon406-subcrawler-vless
 vless://fcdb24e3-5e66-4c45-b89e-ac9441f4dcda@support.zoom.us:80?encryption=none&security=none&type=ws&host=free.sahanwickramasinghe.me&path=%2F#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-ws%20%7C%20src%3Abarabama-merged
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.37.228:8080?security=tls&type=ws&path=%2F&host=free.nadun.store#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-ws%20%7C%20src%3Alorenzazy7kenyon-v2ray-base64
