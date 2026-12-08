@@ -1,6 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0FxLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-07T10:38:35.115393+00:00
+# snapshot-time: 2026-12-08T00:54:11.939260+00:00
 
-vless://2b884bbc-5674-4360-a782-62189b5ec314@2.27.26.145:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335&sni=aq-1.global-cdn.org#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%A6%F0%9F%87%B6%20AQ%5D%20VLESS-Reality%20%7C%20src%3Aluxxuria-speed-tested%20%7C%20132ms
-vless://cdfec011-66ee-4b1e-ace6-c8a73eced29b@2.27.26.145:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335&sni=aq-1.global-cdn.org#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%A6%F0%9F%87%B6%20AQ%5D%20VLESS-Reality%20%7C%20src%3Aluxxuria-speed-tested%20%7C%20126ms
+vless://2b884bbc-5674-4360-a782-62189b5ec314@2.27.26.145:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335&sni=aq-1.global-cdn.org#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%A6%F0%9F%87%B6%20AQ%5D%20VLESS-Reality%20%7C%20src%3Aluxxuria-speed-tested%20%7C%20124ms

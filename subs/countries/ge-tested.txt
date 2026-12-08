@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0dlLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-07T10:38:35.115393+00:00
+# snapshot-time: 2026-12-08T00:54:11.939260+00:00
 
 vless://2da4ad05-f029-43a1-927c-fa50b817f2b5@217.11.164.93:443?encryption=none&fp=firefox&path=%2F9af41b71538f&pbk=AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk&security=reality&sid=8c69d2534718cd95&sni=3e043ex.de40.hopnode.icu&type=xhttp#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
