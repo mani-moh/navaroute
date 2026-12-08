@@ -1,5 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1JvLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-08T00:54:11.939260+00:00
+# snapshot-time: 2026-12-08T12:30:14.490779+00:00
 
-vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&security=reality&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&sid=d06d78e974491b6e&path=%2F#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-Reality%20%7C%20src%3Asub-3d14def1fc
+vless://4747f3ca-f6bb-405b-85f3-e697cd3c1522@5.42.126.25:443?security=tls&sni=contentx.cpinet.online&alpn=h2&type=xhttp&host=contentx.cpinet.online&path=%2Fvpn%2Fconnect-25542988bb68d547%2Frumunia&mode=packet-up&fp=android#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-xhttp%20%7C%20src%3Aewecrow78-whitelist1
+vless://4747f3ca-f6bb-405b-85f3-e697cd3c1522@5.42.126.25:443?security=tls&sni=contentx.cpinet.online&alpn=h2&type=xhttp&host=contentx.cpinet.online&path=%2Fvpn%2Fconnect-25542988bb68d547%2Frumunia&mode=packet-up&fp=chrome#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-xhttp%20%7C%20src%3Aewecrow78-whitelist1
+vless://4747f3ca-f6bb-405b-85f3-e697cd3c1522@5.42.126.25:443?security=tls&sni=contentx.cpinet.online&alpn=h2&type=xhttp&host=contentx.cpinet.online&path=%2Fvpn%2Fconnect-25542988bb68d547%2Frumunia&mode=packet-up&fp=firefox#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-xhttp%20%7C%20src%3Aewecrow78-whitelist1

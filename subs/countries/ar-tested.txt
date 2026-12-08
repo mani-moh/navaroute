@@ -1,6 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0FyLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-08T00:54:11.939260+00:00
+# snapshot-time: 2026-12-08T12:30:14.490779+00:00
 
-vless://59ded0dc-106a-4c00-aef8-1d7a6ffb931c@23.106.155.178:802?type=ws&security=tls&fp=random&sni=mymi.zhmajcl.dpdns.org&host=mymi.zhmajcl.dpdns.org&proxyip=kr.pelabetty.dpdns.org%3A50000&s5=iKWYjsymBc%3AvQGCDqyuLh%40dj.757705.xyz%3A38381#%5B%F0%9F%87%A6%F0%9F%87%B7%20AR%5D%20VLESS-ws%20%7C%20src%3Aigareck-vless-full
-vless://73615ac1-d383-4a53-a362-7de354de74ec@31.77.161.81:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Emq3j3MfMMDcnV9Quf-U-qqNLarXqCFcVbe3ww_KD3U&sid=1133&sni=ar-v1.sys-api-gateway.net&encryption=none&type=tcp#%5B%F0%9F%87%A6%F0%9F%87%B7%20AR%5D%20VLESS-Reality%20%7C%20src%3Asub-42245810b7
+vless://59ded0dc-106a-4c00-aef8-1d7a6ffb931c@23.106.155.178:802?type=ws&security=tls&fp=random&sni=mymi.zhmajcl.dpdns.org&host=mymi.zhmajcl.dpdns.org&proxyip=kr.pelabetty.dpdns.org%3A50000&s5=iKWYjsymBc%3AvQGCDqyuLh%40dj.757705.xyz%3A38381#%5B%F0%9F%87%A6%F0%9F%87%B7%20AR%5D%20VLESS-ws%20%7C%20src%3Asub-0f67e9280e

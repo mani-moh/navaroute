@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL01rLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-08T00:54:11.939260+00:00
+# snapshot-time: 2026-12-08T12:30:14.490779+00:00
 
-vless://8344360f-0349-4784-a19f-33fd92e89389@104.19.28.32:443?encryption=none&security=tls&type=grpc&serviceName=v3-direct&mode=gun&sni=sync.2ml.bid&fp=chrome#%5B%F0%9F%87%B2%F0%9F%87%B0%20MK%5D%20VLESS-grpc%20%7C%20src%3Asub-1ab4d0e74a

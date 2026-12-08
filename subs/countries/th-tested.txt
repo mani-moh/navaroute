@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1RoLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-08T00:54:11.939260+00:00
+# snapshot-time: 2026-12-08T12:30:14.490779+00:00
 
 vless://d54a7bcb-8ef0-4048-8098-e1864293880c@103.80.48.239:443?flow=xtls-rprx-vision&security=reality&sni=taiman.lerogrenta.shop&fp=firefox&pbk=ZqxrJhM3TRr1EOKWzyUHE4epf_sVkGHZ1UmMo4KCfzg&sid=da9b621f02317be2#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
 vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?type=ws&path=%2Fzaya&host=d18hybc8il36ui.cloudfront.net#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a

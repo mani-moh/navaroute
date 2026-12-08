@@ -1,8 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1VhLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-08T00:54:11.939260+00:00
+# snapshot-time: 2026-12-08T12:30:14.490779+00:00
 
-vless://0b7337bf-dcff-432b-9ec6-b4fb6d22fc92@45.135.235.255:443?fp=chrome&host=worker3.fivon81984.workers.dev&path=%2F&security=tls&sni=worker3.fivon81984.workers.dev&type=ws#%5B%F0%9F%87%BA%F0%9F%87%A6%20UA%5D%20VLESS-ws%20%7C%20src%3Asub-1924222fbd
-vless://0b7337bf-dcff-432b-9ec6-b4fb6d22fc92@45.135.235.255:443?host=worker3.fivon81984.workers.dev&path=%2Ffp%3Dchrome&security=tls&sni=worker3.fivon81984.workers.dev&type=ws#%5B%F0%9F%87%BA%F0%9F%87%A6%20UA%5D%20VLESS-ws%20%7C%20src%3Asub-1924222fbd
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?path=%2F%3FTELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2560&amp%3Bsecurity=tls&amp%3Balpn=http%2F1.1&amp%3Bencryption=none&amp%3Binsecure=0&amp%3Bhost=farsnewsir.pages.dev&amp%3Btype=ws&amp%3BallowInsecure=0&amp%3Bsni=farsnewsir.pages.dev#%5B%F0%9F%87%BA%F0%9F%87%A6%20UA%5D%20VLESS%20%7C%20src%3Asub-7a13c5ecd0
-vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@194.147.88.91:20116?flow=xtls-rprx-vision&fp=edge&pbk=vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA&security=reality&sid=c8ac2d3510a3907b&sni=betmenvpn.store&type=raw#%5B%F0%9F%87%BA%F0%9F%87%A6%20UA%5D%20VLESS-Reality%20%7C%20src%3Aigareck-vless-full

@@ -1,4 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0hyLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-08T00:54:11.939260+00:00
+# snapshot-time: 2026-12-08T12:30:14.490779+00:00
 
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?type=grpc&security=tls&fp=firefox&sni=shop-2pbd.sagereef.org&serviceName=mobile.api.Event#%5Bsource-claimed%5D%20%5B%F0%9F%87%AD%F0%9F%87%B7%20HR%5D%20VLESS-grpc%20%7C%20src%3Aluxxuria-speed-tested
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.44:443?type=grpc&security=tls&fp=firefox&sni=shop-2pbd.sagereef.org&serviceName=mobile.api.Event#%5Bsource-claimed%5D%20%5B%F0%9F%87%AD%F0%9F%87%B7%20HR%5D%20VLESS-grpc%20%7C%20src%3Aluxxuria-speed-tested
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?type=grpc&security=tls&fp=firefox&sni=pages-q2dd.sagereef.org&serviceName=mobile.api.Event#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%AD%F0%9F%87%B7%20HR%5D%20VLESS-grpc%20%7C%20src%3Aigareck-vless-full%20%7C%20160ms
