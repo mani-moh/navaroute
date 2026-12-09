@@ -5,10 +5,10 @@ NavaRoute has two different public pages — do not confuse them:
 | Page | Audience | URL | Source |
 |---|---|---|---|
 | **Public site** (this doc) | Proxy users | `https://mani-moh.github.io/navaroute/` (mirror) + Cloudflare Pages (primary) | `scripts/build_public_site.py` |
-| **Pipeline Explorer** | Repo readers | `https://mani-moh.github.io/navaroute/explorer/` | `docs/explorer/` (Vite app) |
+| **Pipeline Explorer** | Repo readers | `https://mani-moh.github.io/navaroute/explorer/` | `docs/explorer/` (single self-contained `index.html`) |
 
 The public site is a single self-contained `index.html`: every feed link,
-count and tier-1 figure is baked in at build time. It makes **no runtime
+count and Tier 1 figure is baked in at build time. It makes **no runtime
 request to GitHub or anywhere else**, so it loads from any mirror and in
 places where `github.com` is unreachable. It carries **no credentials, no
 owner controls and no tokens** — just feeds, clients and how-to guidance,
@@ -20,7 +20,7 @@ in Persian (default) and English.
 
 - `subs/*.txt` — feed inventory + config counts (plain feeds; `_base64`
   twins ride along as copy buttons)
-- `data/tier1_results.json` — per-feed tier-1 tested/passed
+- `data/tier1_results.json` — per-feed Tier 1 tested/passed
 - `STATUS.md` (README fallback) — accepted / socket-reachable snapshot
 - `sources.json` — source count
 
@@ -44,7 +44,7 @@ GitHub-connected auto-deploy). Honest caveat: `*.pages.dev` is
 intermittently throttled by some Iranian ISPs (Cloudflare Community,
 Nov 2026), so the robust setup is a **custom domain on Cloudflare** —
 Cloudflare's main edge is far harder to blanket-block than `pages.dev`.
-Ryan already needs a Cloudflare account + domain for the WhiteDNS Wizard,
+John already needs a Cloudflare account + domain for the WhiteDNS Wizard,
 so the same account can host this site.
 
 ### Connecting Cloudflare Pages (owner, ~5 minutes, one time)
@@ -80,9 +80,10 @@ go unreachable in a blackout. The Iranian mirror is a **separate,
 deliberately bare** deployment:
 
 - **Private data repo** `mani-moh/feed-data` — holds only the base64
-  feed files, nothing else in the repo root. Its workflow (the only
-  non-data file) syncs the `*_base64.txt` files from this repo every
-  6 hours, builds the mirror page, and uploads both to ArvanCloud.
+  feed files, nothing else in the repo root. Its workflow (`feed-data sync`, the only
+  non-data file) syncs the `*_base64.txt` files from this repo, builds
+  the mirror page, and uploads both to ArvanCloud; the Soar server's
+  `relay sync` then re-syncs the mirror hourly.
 - **Mirror page** — built by `scripts/build_mirror_page.py`. One copy
   button per feed, neutral labels only ("working", "online", "recent",
   "top 100", "lite"). It names no product, protocol or purpose, makes
