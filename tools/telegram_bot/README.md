@@ -8,6 +8,10 @@ confirmation first.
 Commands: `/start` (menu), `/status` (latest runs of the five
 workflows), `/feeds` (links page and feed links), `/help`.
 
+The same bot also serves the owner-only `/key` command (the Blackout Key Bot
+— see [docs/BLACKOUT-KIT.md](../docs/BLACKOUT-KIT.md)): it sends the Blackout
+Kit decryption key, from the `BLACKOUT_KEY` env var, to the owner only.
+
 ## 1. Create the bot
 
 1. In Telegram, message `@BotFather` and send `/newbot`. Pick a name
