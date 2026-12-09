@@ -1,11 +1,11 @@
-"""Tier-1 / tier-2 (PattN) testing: selection, state, variants, results.
+"""Tier 1 / Tier 2 (PattN) testing: selection, state, variants, results.
 
 Tier 1 runs the headless PattN WebAPI on a GitHub Windows runner every
 2 hours and Realping-tests configs (full end-to-end delay, not the
 socket probe the 6-hourly aggregation does). Tier 2 is the owner-PC
 app (tools/tier2/) that re-tests from Iran and uploads the results.
 
-Failure backoff (tier 1): a config is due again after an interval that
+Failure backoff (Tier 1): a config is due again after an interval that
 grows with its consecutive-failure streak, so healthy configs are
 re-tested often and dead ones fade out of the rotation instead of
 burning the whole budget every run:
@@ -13,13 +13,13 @@ burning the whole budget every run:
 
 GitHub-blocked special treatment: data/github_blocked.json (written by
 tier 2) lists fingerprints that consistently fail on GitHub (streak >= 2)
-but pass from Iran. Those configs are force-included in every tier-1
+but pass from Iran. Those configs are force-included in every Tier 1
 variant even when GitHub keeps failing them, and they never accumulate
 a GitHub failure streak in the output sense -- they are counted
 separately (github_blocked) so the dashboard can tell them apart.
 
 Per-feed variants: for each core group (all, online, online-week,
-fastest-100, balanced-500), a tier-1 variant and an Iran (tier-2)
+fastest-100, balanced-500), a Tier 1 variant and an Iran (Tier 2)
 variant, each in plain and Base64:
   subs/tested.txt, subs/tested_base64.txt,
   subs/tested-iran.txt, subs/tested-iran_base64.txt,
@@ -61,8 +61,8 @@ BACKOFF_HOURS = {0: 0, 1: 4, 2: 8, 3: 16, 4: 32}
 BACKOFF_CAP_HOURS = 48
 DEFAULT_PER_RUN_CAP = 8000
 
-# Tested-variant naming (the single source of truth; the tier-1 driver,
-# the tier-2 app and the public site all derive names from these).
+# Tested-variant naming (the single source of truth; the Tier 1 driver,
+# the Tier 2 app and the public site all derive names from these).
 # tier is "tested" (Realping on GitHub) or "tested-iran" (Realping from
 # Iran). The global feed "all" shortens to just the tier name; every
 # other feed -- a core group or a slice path like "protocols/vless" --
@@ -159,24 +159,24 @@ def load_state(path: Path, live_fingerprints: set[str] | None = None,
     if not path.exists():
         return {}
     if path.stat().st_size > STATE_MAX_BYTES and live_fingerprints is None:
-        raise ValueError("Tier-1 state exceeds size limit")
+        raise ValueError("Tier 1 state exceeds size limit")
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, UnicodeError, ValueError) as exc:
-        raise ValueError("Invalid tier-1 state") from exc
+        raise ValueError("Invalid Tier 1 state") from exc
     if not isinstance(data, dict) or data.get("version") != STATE_VERSION or not isinstance(data.get("entries"), dict):
-        raise ValueError("Invalid tier-1 state")
+        raise ValueError("Invalid Tier 1 state")
     entries: dict[str, dict] = {}
     for fingerprint, entry in data["entries"].items():
         if not isinstance(fingerprint, str) or not isinstance(entry, dict):
-            raise ValueError("Invalid tier-1 state")
+            raise ValueError("Invalid Tier 1 state")
         failures = entry.get("failures")
         last_test = entry.get("last_test")
         last_delay = entry.get("last_delay")
         if type(failures) is not int or failures < 0 or not isinstance(last_test, str):
-            raise ValueError("Invalid tier-1 state")
+            raise ValueError("Invalid Tier 1 state")
         if last_delay is not None and (type(last_delay) is not int or last_delay < 0):
-            raise ValueError("Invalid tier-1 state")
+            raise ValueError("Invalid Tier 1 state")
         _parse_time(last_test)
         entries[fingerprint] = {"failures": failures, "last_test": last_test, "last_delay": last_delay}
     if live_fingerprints is not None:
@@ -209,7 +209,7 @@ def update_state(state: dict[str, dict], results: dict[str, int | None],
 
 
 def passing_fingerprints(state: dict[str, dict]) -> set[str]:
-    """Fingerprints whose last tier-1 test passed (streak 0 with a delay)."""
+    """Fingerprints whose last Tier 1 test passed (streak 0 with a delay)."""
     return {fp for fp, e in state.items()
             if e["failures"] == 0 and e["last_delay"] is not None}
 
@@ -275,7 +275,7 @@ def save_blocked(path: Path, entries: dict[str, dict]) -> None:
 # -- variants and results ----------------------------------------------
 def build_variants(feed_uris: dict[str, list[str]], uri_to_fp: dict[str, str],
                    state: dict[str, dict], blocked: dict[str, dict]) -> dict[str, list[str]]:
-    """Per-group tier-1 variants: the feed's configs that passed tier 1,
+    """Per-group Tier 1 variants: the feed's configs that passed Tier 1,
     plus the GitHub-blocked set, sorted by delay (lowest first)."""
     passing = passing_fingerprints(state)
     variants: dict[str, list[str]] = {}
