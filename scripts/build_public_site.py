@@ -41,8 +41,8 @@ MAIN_DESCRIPTIONS = {
     "all": "every accepted, deduplicated public config",
     "online": "configs that answered a socket check in the latest run",
     "online-week": "configs that answered a socket check at least once in the last 7 days",
-    "fastest-100": "up to 100 of the online pool, fastest socket latency first",
-    "speed-100": "up to 100 configs ranked by measured HTTPS download throughput (Mbps) from GitHub runners",
+    "fastest-100": "up to 100 of the online pool, fastest socket latency first (latency-100)",
+    "speed-100": "up to 100 configs ranked by measured HTTPS download throughput (Mbps) from GitHub runners (throughput-100)",
     "balanced-500": "up to 500 configs sampled across protocol groups",
 }
 
@@ -166,9 +166,9 @@ STRINGS = {
     ),
     "meanings_tested_iran": (
         "<b>tested-iran</b> — configs that passed the same end-to-end test "
-        "from inside Iran (owner's PC). Appears once the owner runs the tier-2 test.",
+        "from inside Iran (owner's PC). Appears once the owner runs the Tier 2 test.",
         "<b>tested-iran</b> — کانفیگ‌هایی که همان تست را از داخل ایران (رایانه مالک) گذرانده‌اند. "
-        "پس از اجرای تست tier-2 توسط مالک ظاهر می‌شود.",
+        "پس از اجرای تست Tier 2 توسط مالک ظاهر می‌شود.",
     ),
     "meanings_b64": (
         "<b>_base64</b> — the same feed with the config rows Base64-encoded. "
@@ -186,7 +186,7 @@ STRINGS = {
         "<b>فقط کانفیگ کارا می‌خواهم (هر جا)</b> → tested",
     ),
     "chooser_fast": (
-        "<b>I want the fastest, and a short list</b> → fastest-100 "
+        "<b>I want the fastest, and a short list</b> → fastest-100 (latency-100) "
         "(or fastest-100-tested-iran in Iran)",
         "<b>سریع‌ترین را می‌خواهم، و لیست کوتاه</b> → fastest-100 "
         "(یا fastest-100-tested-iran در ایران)",
@@ -227,10 +227,10 @@ STRINGS = {
     ),
     "faq_often_q": ("How often do the feeds update?", "فیدها هر چند وقت به‌روز می‌شوند؟"),
     "faq_often_a": (
-        "The main feeds refresh every 6 hours from 181 sources; the tested "
+        "The main feeds refresh every 6 hours from 574 sources; the tested "
         "feeds re-test configs every 2 hours. This page rebuilds itself on "
         "every update.",
-        "فیدهای اصلی هر ۶ ساعت از ۱۸۱ منبع به‌روز می‌شوند؛ فیدهای تست‌شده هر ۲ ساعت "
+        "فیدهای اصلی هر ۶ ساعت از ۵۷۴ منبع به‌روز می‌شوند؛ فیدهای تست‌شده هر ۲ ساعت "
         "دوباره تست می‌شوند. این صفحه با هر به‌روز‌رسانی خودش را بازسازی می‌کند.",
     ),
     "faq_why_q": ("Why do most configs fail?", "چرا بیشتر کانفیگ‌ها کار نمی‌کنند؟"),
@@ -481,7 +481,7 @@ def _done_attrs(key: str = "copied") -> str:
 def render_html(feeds: list[dict], snapshot: dict, sources: int, tier1: dict,
                 iran: dict | None = None) -> str:
     iran = iran or {}
-    # The headline tested number is the global tested feed (tier-1 "all"
+    # The headline tested number is the global tested feed (Tier 1 "all"
     # group), not a sum over groups (a config in several groups would be
     # counted several times).
     tested_total = tier1.get("all", {}).get("passed", 0)
