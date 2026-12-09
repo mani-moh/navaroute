@@ -1,7 +1,7 @@
-# 🛰️ Autonomous Subscription Discovery Leaderboard
+# 🛰️ Daily Extended Discovery Leaderboard
 
 > Real-time ranking of auto-discovered proxy feeds, Telegram channels, and aggregators
-> *Updated automatically by NavaRoute Autonomous Agent (powered by NVIDIA NIM Frontier AI: Kimi K2.6 / Mistral Large 4 / Nemotron)*
+> *Updated automatically by NavaRoute Daily Extended Discovery (NVIDIA-direct, `nvidia/nemotron-3.5-super-vl-120b-a12b`; OpenRouter fallback)*
 
 **Last Sync:** `2026-12-07 12:35:54 UTC`  
 **Total Channels Scanned:** `1251` | **Pending Queue:** `18` | **Active Discovered Feeds:** `440` | **Current Node Yield:** `734261`
@@ -45,7 +45,7 @@
 
 - Channels waiting for deep-inspection in next cycle: **18**
 - Unique query patterns synthesized: **224**
-- NVIDIA Nemotron API calls (last run / cumulative): **258** / **2259**
+- Discovery API calls (last run / cumulative): **258** / **2259**
 
 ---
 *Automated intelligence powered by NavaRoute Pipeline*
