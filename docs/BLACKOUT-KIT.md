@@ -1,6 +1,6 @@
 # Blackout Kit
 
-During an internet blackout in Iran, Ryan still needs fresh ways to
+During an internet blackout in Iran, John still needs fresh ways to
 connect. The Blackout Kit publishes **special feeds** on the
 Iranian-hosted ArvanCloud mirror (bucket `repoget`, region
 `ir-central1`) that carry new connection methods, resolver lists,
@@ -15,22 +15,28 @@ Telegram mining (public channels/groups + Saved Messages)
         → dedupe (content hash, never publish twice)
         → encrypt (AES-256-GCM, BK1 envelope)
         → feed-data repo (kit-1..4_base64.txt)
-        → relay / GitHub Actions sync → ArvanCloud mirror
+        → feed-data sync (GitHub Action) + relay sync (hourly, Soar server) → ArvanCloud mirror
         → mirror page (neutral labels) + Telegram bot /key (owner-only)
 ```
 
 The publish path writes files to the private `mani-moh/feed-data`
-repo; the existing relay/sync pushes them to ArvanCloud. The kit
+repo; the existing feed-data sync (GitHub Action in the feed-data repo)
+plus relay sync (hourly, Soar server) push them to ArvanCloud. The kit
 never talks to S3 itself and never deletes mirror-only files.
 
 ## Special feeds
 
-| File | Mirror label | Contents (encrypted) |
+| File | Canonical name | Mirror label | Contents (encrypted) |
 |---|---|---|
-| `kit-1_base64.txt` | extra · 1 | resolver lists (IP:port, one per line) |
-| `kit-2_base64.txt` | extra · 2 | connection entries (one per line) |
-| `kit-3_base64.txt` | extra · 3 | app/installer download links (one per line) |
-| `kit-4_base64.txt` | extra · 4 | method notes (short plain-language how-tos) |
+| `kit-1_base64.txt` | kit-resolvers | extra · 1 | resolver lists (IP:port, one per line) |
+| `kit-2_base64.txt` | kit-connections | extra · 2 | connection entries (one per line) |
+| `kit-3_base64.txt` | kit-installers | extra · 3 | app/installer download links (one per line) |
+| `kit-4_base64.txt` | kit-guides | extra · 4 | method notes (short plain-language how-tos) |
+
+The `kit-N_base64.txt` filenames never change: the filename is bound as
+additional authenticated data (AAD) for decryption, so renaming a file
+would break decryption. The canonical names above are prose/docs names
+only (see docs/NAMING.md).
 
 Labels on the mirror page are deliberately neutral — the page
 enforces a forbidden-word list by test (`tests/test_mirror_page.py`).
@@ -72,7 +78,7 @@ AES core (`python3 -m tools.blackout_kit.make_decrypt_helper`) so it
 can never drift from the kit's crypto; the test suite asserts the
 checked-in copy matches a fresh build.
 
-## Key distribution (Telegram bot)
+## Key distribution (Telegram bot — Blackout Key Bot)
 
 `/key` in @awsmanibot sends the key — **owner-only** (Telegram user
 ID `204376459`). Anyone else gets "This action is owner-only", and
@@ -82,7 +88,7 @@ The bot reads the key from the `BLACKOUT_KEY` environment variable
 (base64, same form as the key file).
 
 Caveat: a Telegram bot chat is not end-to-end encrypted. The key is
-sent only to Ryan, in a private chat with the bot, and only on his
+sent only to John, in a private chat with the bot, and only on his
 explicit `/key` request. If that trade-off ever stops being
 acceptable, rotate the key (generate a new one, re-encrypt and
 republish the feeds) instead of using `/key`.
@@ -92,7 +98,7 @@ republish the feeds) instead of using `/key`.
 The miner (`tools/blackout_kit/telegram_mine.py`) reads **only**:
 
 - public channels/groups, by @username or t.me link, and
-- Ryan's own Saved Messages (`me`).
+- John's own Saved Messages (`me`).
 
 It **never** reads private 1:1 chats. This is enforced in code:
 sources are validated by `assert_allowed_source` (a phone number, a
@@ -132,13 +138,13 @@ command from the same hourly slot as the blackout check (e.g. right
 after `auto_start.py` in the hourly cron). The loop itself decides
 whether the verdict warrants searching.
 
-## What Ryan must do
+## What John must do
 
-Two steps need Ryan; neither can be done from this VM.
+Two steps need John; neither can be done from this VM.
 
 ### 1. Telegram login (phone number + code)
 
-The miner logs in as Ryan's personal Telegram account (a user
+The miner logs in as John's personal Telegram account (a user
 client, not a bot). On the VM:
 
 ```bash
@@ -147,7 +153,7 @@ python3 -m tools.blackout_kit.login --api-id <id> --api-hash <hash>
 ```
 
 - The API id/hash come from https://my.telegram.org/apps (create an
-  app once; they identify the app, not Ryan).
+  app once; they identify the app, not John).
 - The script asks for his **phone number**, then for the **login code**
   Telegram sends him (and his two-step password, if he has one).
   Both are typed at the terminal prompt only — never in chat, never
@@ -196,7 +202,7 @@ aws lambda update-function-code \
   --zip-file fileb:///tmp/bot.zip
 ```
 
-Then test with Ryan's account: send `/key` to @awsmanibot — the bot
+Then test with John's account: send `/key` to @awsmanibot — the bot
 replies with the key. Send `/key` from any other account to confirm
 it refuses.
 
