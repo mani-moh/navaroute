@@ -1,7 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1JvLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-08T12:30:14.490779+00:00
+# snapshot-time: 2026-12-09T00:26:15.020451+00:00
 
-vless://4747f3ca-f6bb-405b-85f3-e697cd3c1522@5.42.126.25:443?security=tls&sni=contentx.cpinet.online&alpn=h2&type=xhttp&host=contentx.cpinet.online&path=%2Fvpn%2Fconnect-25542988bb68d547%2Frumunia&mode=packet-up&fp=android#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-xhttp%20%7C%20src%3Aewecrow78-whitelist1
-vless://4747f3ca-f6bb-405b-85f3-e697cd3c1522@5.42.126.25:443?security=tls&sni=contentx.cpinet.online&alpn=h2&type=xhttp&host=contentx.cpinet.online&path=%2Fvpn%2Fconnect-25542988bb68d547%2Frumunia&mode=packet-up&fp=chrome#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-xhttp%20%7C%20src%3Aewecrow78-whitelist1
-vless://4747f3ca-f6bb-405b-85f3-e697cd3c1522@5.42.126.25:443?security=tls&sni=contentx.cpinet.online&alpn=h2&type=xhttp&host=contentx.cpinet.online&path=%2Fvpn%2Fconnect-25542988bb68d547%2Frumunia&mode=packet-up&fp=firefox#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-xhttp%20%7C%20src%3Aewecrow78-whitelist1
+hysteria2://9f1c560b-441f-40a4-a5fd-14b81b53838e@72.5.43.195:443?sni=buch-3.turbo-tunnel.com#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20Hysteria2%20%7C%20src%3Aermaozi-get-subscribe
+vless://4747f3ca-f6bb-405b-85f3-e697cd3c1522@5.42.126.25:443?security=tls&sni=contentx.cpinet.online&alpn=h2&type=xhttp&host=contentx.cpinet.online&path=%2Fvpn%2Fconnect-25542988bb68d547%2Frumunia&mode=packet-up&fp=chrome#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-xhttp%20%7C%20src%3Apasimand-config
+vless://4747f3ca-f6bb-405b-85f3-e697cd3c1522@5.42.126.25:443?security=tls&sni=contentx.cpinet.online&alpn=h2&type=xhttp&host=contentx.cpinet.online&path=%2Fvpn%2Fconnect-25542988bb68d547%2Frumunia&mode=packet-up&fp=firefox#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-xhttp%20%7C%20src%3Asub-42245810b7
