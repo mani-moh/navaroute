@@ -23,18 +23,18 @@ Plain `.txt` feeds contain comment headers followed by one proxy URI per line. T
 | [all.txt](https://raw.githubusercontent.com/mani-moh/navaroute/master/subs/all.txt) | All accepted, deduplicated public connections. Acceptance is not a working-credential claim. |
 | [online.txt](https://raw.githubusercontent.com/mani-moh/navaroute/master/subs/online.txt) | Successful dated socket observations from that generation, not end-to-end tests. Empty if checks did not run or none succeeded. |
 | [online-week.txt](https://raw.githubusercontent.com/mani-moh/navaroute/master/subs/online-week.txt) | Configs with a successful socket observation in the last 7 days, from the committed reachability history. Socket reachability only, not end-to-end or Iran-tested working. |
-| [fastest-100.txt](https://raw.githubusercontent.com/mani-moh/navaroute/master/subs/fastest-100.txt) | Up to 100 from the online pool, measured connection latency first, with deterministic ties; not throughput or streaming performance. |
-| [speed-100.txt](https://raw.githubusercontent.com/mani-moh/navaroute/master/subs/speed-100.txt) | Up to 100 configs ranked by measured HTTPS download throughput (Mbps, then latency, then fingerprint) from GitHub runners; not a guarantee of end-user or Iran performance. |
+| [fastest-100.txt](https://raw.githubusercontent.com/mani-moh/navaroute/master/subs/fastest-100.txt) | Up to 100 from the online pool, measured connection latency first, with deterministic ties; not throughput or streaming performance. Canonical display name: **latency-100**. |
+| [speed-100.txt](https://raw.githubusercontent.com/mani-moh/navaroute/master/subs/speed-100.txt) | Up to 100 configs ranked by measured HTTPS download throughput (Mbps, then latency, then fingerprint) from GitHub runners; not a guarantee of end-user or Iran performance. Canonical display name: **throughput-100**. |
 | [balanced-500.txt](https://raw.githubusercontent.com/mani-moh/navaroute/master/subs/balanced-500.txt) | Up to 500 connections, sampled across protocol buckets. |
 | [tested.txt](https://raw.githubusercontent.com/mani-moh/navaroute/master/subs/tested.txt) | Configs that passed a full-connection Realping test on GitHub runners. The global tested feed. |
-| [tested-iran.txt](https://raw.githubusercontent.com/mani-moh/navaroute/master/subs/tested-iran.txt) | Configs that passed the same Realping test from inside Iran (owner PC). Appears once the owner runs the tier-2 test. |
+| [tested-iran.txt](https://raw.githubusercontent.com/mani-moh/navaroute/master/subs/tested-iran.txt) | Configs that passed the same Realping test from inside Iran (owner PC). Appears once the owner runs the Tier 2 test. |
 
 ### Which feed should I use?
 
 - **I am in Iran and I just want configs that work** → `tested-iran`
 - **I just want configs that work (anywhere)** → `tested`
-- **I want the fastest, and a short list** → `fastest-100` (or `fastest-100-tested-iran` in Iran)
-- **I want the highest measured download speed** → `speed-100` (measured from GitHub runners)
+- **I want the fastest, and a short list** → `fastest-100` (latency-100; or `fastest-100-tested-iran` in Iran)
+- **I want the highest measured download speed** → `speed-100` (throughput-100, measured from GitHub runners)
 - **I want a small list that covers every protocol** → `balanced-500`
 - **I want configs that are up right now** → `online`
 - **I want configs that worked at least once this week** → `online-week`
@@ -47,8 +47,8 @@ Protocol groups cover VLESS, VMess, Trojan, Shadowsocks, Hysteria2 and TUIC. Cou
 
 - Primary special path: [`categories/navaroute-special.txt`](https://raw.githubusercontent.com/mani-moh/navaroute/master/subs/categories/navaroute-special.txt). No generated variants or universal bypass claim.
 - `categories/pattn-special.txt` is the **only old-brand raw-path alias**, with NavaRoute headers and the same special URI rows.
-- `categories/iran-optimized.txt` is a legacy filename for **Iran-related upstream claims**, not optimized routing or Iranian ISP evidence.
-- Reality and web-transport groups describe supplied settings; ConfigsHUB and whitelist groups are source claims, not verified functionality.
+- `categories/iran-optimized.txt` (display label: **iran-claimed**) is a legacy filename for **Iran-related upstream claims**, not optimized routing or Iranian ISP evidence — a claim, not a test.
+- Reality and web-transport groups describe supplied settings; `confighub` and whitelist groups are source claims, not verified functionality.
 
 ### Tested feeds
 
@@ -344,14 +344,14 @@ The `update-subs` workflow (`0 */6 * * *`) fetches the registry of public subscr
 
 ### Discovery — daily 02:00 UTC
 
-The `daily-deep-discovery` workflow finds new subscription sources. An AI scout (default model `nvidia/nemotron-3.5-super-vl:free` via OpenRouter) extracts subscription URLs and Telegram handles from page snippets, judges ambiguous handles, and suggests fresh search queries when the candidate queue runs dry (at most 3 extra passes), steered by a compact list of already-known sources. Text fallbacks run `openrouter/free` → Nemotron Ultra 550B → Nano Omni → Lightning; vision falls back to Nano Omni. If OpenRouter itself is unreachable, the same models are retried on NVIDIA's own API with their IDs mapped (the free router has no direct twin). Ceilings are 500 actual API requests including retries/fallbacks, 5400 discovery network seconds and 2000 channels — not promised yields. The 6-hourly aggregation itself uses no AI.
+The `daily-deep-discovery` workflow (Daily Extended Discovery) finds new subscription sources. An AI scout runs NVIDIA-direct by default (scheduled model `nvidia/nemotron-3.5-super-vl-120b-a12b`); OpenRouter is the fallback provider, not the default. It extracts subscription URLs and Telegram handles from page snippets, judges ambiguous handles, and suggests fresh search queries when the candidate queue runs dry (at most 3 extra passes), steered by a compact list of already-known sources. Text fallbacks run `openrouter/free` → Nemotron Ultra 550B → Nano Omni → Lightning; vision falls back to Nano Omni. If OpenRouter itself is unreachable, the same models are retried on NVIDIA's own API with their IDs mapped (the free router has no direct twin). Ceilings are 500 actual API requests including retries/fallbacks, 5400 discovery network seconds and 2000 channels — not promised yields. The 6-hourly aggregation itself uses no AI.
 
 ### Tiered testing
 
 Socket reachability is not proof a config works end to end, so the feeds above are also Realping-tested in two tiers; see [TIERED-TESTING.md](TIERED-TESTING.md).
 
 - **Tier 1 — GitHub, every 2 hours** (`0 */2 * * *`): the `tier1-pattn-test` workflow runs the PattN WebAPI (pinned P40 release) on `windows-latest` and Realping-tests up to 8,000 due configs per run — an end-to-end HTTPS GET through the proxy, twice 100 ms apart, 5 s connect timeout, minimum recorded. It tests in batches of 100 across 4 servers side by side as a filling system (about 19 minutes for 8,000 configs, down from ~90). Results publish `subs/tested.txt` (plus `online-tested.txt`, `online-week-tested.txt`, `fastest-100-tested.txt`, `balanced-500-tested.txt` and a `-tested` variant for every slice feed) and `data/tier1_results.json`. Configs that consistently fail on GitHub but pass from Iran are force-included via `data/github_blocked.json` and counted separately.
-- **Tier 2 — owner PC, owner-triggered**: a single Windows executable (`NavaRouteTier2.exe`, built by the `build-tier2` workflow) drives PattN on the owner's PC with the Iran regional preset, tests the tier-1 passers or all configs, and publishes `subs/tested-iran.txt` variants (plus `online-tested-iran.txt`, `online-week-tested-iran.txt`, `fastest-100-tested-iran.txt`, `balanced-500-tested-iran.txt` and a `-tested-iran` variant for every slice feed) plus an updated `data/github_blocked.json` through a branch and PR. No scheduled tier-2 job exists; Iran testing is owner-only.
+- **Tier 2 — owner PC, owner-triggered**: a single Windows executable (`NavaRouteTier2.exe`, built by the `build-tier2` workflow) drives PattN on the owner's PC with the Iran regional preset, tests the Tier 1 passers or all configs, and publishes `subs/tested-iran.txt` variants (plus `online-tested-iran.txt`, `online-week-tested-iran.txt`, `fastest-100-tested-iran.txt`, `balanced-500-tested-iran.txt` and a `-tested-iran` variant for every slice feed) plus an updated `data/github_blocked.json` through a branch and PR. No scheduled Tier 2 job exists; Iran testing is owner-only.
 
 ### Download speed ranking — every 4 hours
 
@@ -364,7 +364,7 @@ The `nightly-snapshot` workflow runs the full snapshot verification the PR check
 ## Public site and mirrors
 
 - **Public site:** [mani-moh.github.io/navaroute](https://mani-moh.github.io/navaroute/) — bilingual (Persian default, English toggle), all feeds with copy buttons and mirrors, no runtime requests. Built by `scripts/build_public_site.py`; see [docs/PUBLIC-SITE.md](docs/PUBLIC-SITE.md). Cloudflare Pages is the primary host; GitHub Pages stays as a mirror.
-- **ArvanCloud mirror:** [repoget.s3.ir-central1.arvanstorage.ir](https://repoget.s3.ir-central1.arvanstorage.ir/index.html) — the base64 feeds behind neutral labels, synced every 6 hours from a private mirror repo.
+- **ArvanCloud mirror:** [repoget.s3.ir-central1.arvanstorage.ir](https://repoget.s3.ir-central1.arvanstorage.ir/index.html) — the base64 feeds behind neutral labels, synced hourly by relay sync from the private feed-data repo (`mani-moh/feed-data`).
 - **Telegram bot:** [@awsmanibot](https://t.me/awsmanibot) — `/status` and `/feeds` for anyone; discovery and aggregation triggers are owner-only.
 
 ## Separate owner-tested results
@@ -374,6 +374,8 @@ Only the owner's explicit standalone command may publish dated end-to-end eviden
 - [Tested URI feed](https://raw.githubusercontent.com/mani-moh/navaroute/iran-results/subs/iran-tested.txt)
 - [Base64 tested feed](https://raw.githubusercontent.com/mani-moh/navaroute/iran-results/subs/iran-tested_base64.txt)
 - [Dated provenance manifest](https://raw.githubusercontent.com/mani-moh/navaroute/iran-results/data/iran-verification.json)
+
+These standalone `iran-tested` / `iran-verification.json` names are the legacy standalone scheme (word order reversed from the Tier 2 `*-tested-iran` scheme); they stay until the `iran-results` branch files are renamed in the same change — see [docs/NAMING.md](docs/NAMING.md).
 
 These links are separate from scheduled `master` feeds. Availability and the first live owner test are pending release/owner acceptance, not claimed here. Evidence records the immutable public snapshot commit/digest, protected tester revision, core version/hash, UTC dates, policy and outcomes. It does not prove physical origin, current health, every carrier, every consumer, or unrestricted connectivity.
 
