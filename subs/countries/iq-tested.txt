@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0lxLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-09T00:26:15.020451+00:00
+# snapshot-time: 2026-12-09T13:50:49.027052+00:00
 
-vless://f7b5d933-d966-46f2-bf16-7824eeb41dfc@178.130.46.232:443?flow=xtls-rprx-vision&security=reality&sni=nl01.oasisv.su&fp=firefox&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&sid=e632bdae512b4ccc#%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
+vless://c08498df-c401-4371-b517-159ccd497137@172.67.96.241:2083?path=%2Fstream%2FDEVCOP%2F159ccd497137%2Fcf-direct%3Fed%3D2048&security=tls&encryption=none&insecure=0&host=vota-hp92.kabe-j644wz.workers.dev&fp=random&type=ws&allowInsecure=0&sni=vota-hp92.kabe-j644wz.workers.dev#%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs

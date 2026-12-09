@@ -1,6 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JlLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-09T00:26:15.020451+00:00
+# snapshot-time: 2026-12-09T13:50:49.027052+00:00
 
 vless://357edc04-9437-4e31-98a5-acc2e7680a60@109.69.218.75:443?encryption=none&type=grpc&serviceName=a66a7ab7623a8868&authority=juniper-flats.cdn.cachefleet.com&mode=gun&security=tls&sni=juniper-flats.cdn.cachefleet.com&fp=qq&alpn=h2#%5B%F0%9F%87%A7%F0%9F%87%AA%20BE%5D%20VLESS-grpc%20%7C%20src%3Atg-ffreecoffee
-vless://75c5f51b-d548-4eab-a26e-aa10fc3dbc7b@147.93.173.45:10444?encryption=none&flow=xtls-rprx-vision&security=reality&sni=video.yandex.ru&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sid=8debcf36f1cc69ff&fp=safari&type=tcp#%5B%F0%9F%87%A7%F0%9F%87%AA%20BE%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a

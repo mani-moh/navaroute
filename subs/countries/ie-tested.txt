@@ -1,9 +1,9 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0llLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-09T00:26:15.020451+00:00
+# snapshot-time: 2026-12-09T13:50:49.027052+00:00
 
 trojan://telegram-id-directvpn@54.228.129.213:22222?security=tls&sni=trojan.burgerip.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@83.141.91.113:443?security=reality&encryption=none&pbk=kka6kazYL9plTzCtPdFAWXxGFgdXYPcoJH47kCFNimI&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=388b930d#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Afarid-karimi-vless-iran
+vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@83.141.91.113:443?security=reality&encryption=none&pbk=kka6kazYL9plTzCtPdFAWXxGFgdXYPcoJH47kCFNimI&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=388b930d#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Alalatinahub-mineral
 trojan://telegram-id-privatevpns@52.48.4.221:22222?security=tls&sni=trj.rollingnext.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@83.141.91.114:443?security=reality&encryption=none&pbk=PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=1ef51449#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Afarid-karimi-vless-iran
 vmess://eyJhaWQiOiAiMCIsICJob3N0IjogImxldmlrby1pZTYzNjQuc2hvcGluZ2dnZy5pciIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJzY3kiOiAiYXV0byIsICJ0bHMiOiAiIiwgInR5cGUiOiAiaHR0cCIsICJ2IjogIjIiLCAicHMiOiAiW/Cfh67wn4eqIElFXSBWTWVzcy10Y3AgfCBzcmM6MHhyYWRpa2FsLWFsbCIsICJhZGQiOiAibGV2aWtvLWllNjM2NC5zaG9waW5nZ2dnLmlyIiwgInBvcnQiOiA1OTIzNiwgImlkIjogIjIzODdiZmJjLTEwYTYtNGJkNy1kYzU1LTdjYmE5NTRjZTZlOCJ9

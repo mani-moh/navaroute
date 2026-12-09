@@ -1,4 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL010LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-09T00:26:15.020451+00:00
+# snapshot-time: 2026-12-09T13:50:49.027052+00:00
 
+vless://8344360f-0349-4784-a19f-33fd92e89389@sync.2ml.bid:443?security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#%5B%F0%9F%87%B2%F0%9F%87%B9%20MT%5D%20VLESS-grpc%20%7C%20src%3Afarid-karimi-mixed-iran
