@@ -84,7 +84,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
         "--discover",
         action="store_true",
         default=False,
-        help="Run the autonomous Nemotron discovery agent before aggregation",
+        help="Run the Daily Extended Discovery agent before aggregation",
     )
     parser.add_argument(
         "--discover-only",
