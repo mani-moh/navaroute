@@ -1,0 +1,12 @@
+#profile-title: base64:TmF2YVJvdXRlIEJEIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
+#profile-update-interval: 6
+# snapshot-time: 2026-12-09T03:26:26.472495+00:00
+
+vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@114.129.9.132:8443?encryption=none&security=tls&sni=mama1455.baklajann.ru&fp=chrome&type=xhttp&path=%2F&host=mama1455.baklajann.ru&mode=auto#%5B%F0%9F%87%A7%F0%9F%87%A9%20BD%5D%20VLESS-xhttp%20%7C%20src%3Asub-1ab4d0e74a
+vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@213.219.212.164:80?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=de.drom-buy.help&type=raw&fp=ios#%5B%F0%9F%87%A7%F0%9F%87%A9%20BD%5D%20VLESS-raw%20%7C%20src%3Aewecrow78-whitelist1
+vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@213.219.212.164:80?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=de.drom-buy.help&type=raw&fp=android#%5B%F0%9F%87%A7%F0%9F%87%A9%20BD%5D%20VLESS-raw%20%7C%20src%3Aewecrow78-whitelist1
+ss://YWVzLTEyOC1nY206MjAyMzA4MzEyMzU4MDAwMDAwMDAwMDIw@103.151.40.98:1020#%5B%F0%9F%87%A7%F0%9F%87%A9%20BD%5D%20SS%20%7C%20src%3Agfpcom-ss
+vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@213.219.212.164:80?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=de.drom-buy.help&type=raw&fp=qq#%5B%F0%9F%87%A7%F0%9F%87%A9%20BD%5D%20VLESS-raw%20%7C%20src%3Aewecrow78-whitelist1
+vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@213.219.212.164:80?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=de.drom-buy.help&type=raw&fp=edge#%5B%F0%9F%87%A7%F0%9F%87%A9%20BD%5D%20VLESS-raw%20%7C%20src%3Aewecrow78-whitelist1
+vless://4f51ca84-43ea-4087-b8a2-938e0ccbe27a@31.59.36.107:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=mDDDyruO33nuqcTS7pZOjd9oOpDHUf0aEv2TQ1DFGV4&security=reality&sni=google.com&type=tcp#%5B%F0%9F%87%A7%F0%9F%87%A9%20BD%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
+vless://06faca2b-ccae-45c1-9b3a-5e927dc08efb@213.219.212.164:80?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=de.drom-buy.help&type=raw&fp=chrome#%5B%F0%9F%87%A7%F0%9F%87%A9%20BD%5D%20VLESS-raw%20%7C%20src%3Aewecrow78-whitelist1

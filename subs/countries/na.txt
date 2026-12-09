@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIE5BIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-08T17:53:02.780695+00:00
+# snapshot-time: 2026-12-09T03:26:26.472495+00:00
 
 trojan://2Telegram-id-DarkVPNpro@104.16.58.135:8443?security=tls&sni=nipeream6ioon-deadrengpartone-lmpossibl33.arshaproplus.cf&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=grpc&serviceName=Telegram-id-DarkVPNpro-Telegram-id-DarkVPNpro-Telegram-id-DarkVPNpro#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://IRnRhGfXmw@162.159.128.233:2087?security=tls&sni=trLtRLju26.pouriya.cf&allowInsecure=1&fp=chrome&type=grpc&serviceName=Amsterdam#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
@@ -30,7 +30,6 @@ trojan://6711c6cf-847a-4177-b059-55f519b09de4@188.114.96.1:38000?security=tls&sn
 trojan://74811f39-8f69-4334-9e0f-a8a25d7413c1@[2606:4700:3034::ac43:dbca]:993?security=none&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://669d0ac7b5b64ebbb1abb75d5d540a5c@104.17.147.10:443?security=tls&sni=jobsapplyworld.com&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0akI4M3J0M2kwakd6M3BtQUc3cw@104.26.14.85:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
-trojan://WOeXShhJpL@104.21.37.37:443?allowInsecure=1#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan%20%7C%20src%3Asub-654534efa6
 ss://YWVzLTI1Ni1nY206azVIY0xFeEdMQmdCaUVSbnA0QmJEdmZFcjltejUzSTlURUt6MHhqeWhwVT0@104.21.47.202:2086#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://6DU5YtGPiOYc8DvCY3w8Pw@104.21.20.148:2053?security=tls&sni=xp.foxitm.sbs&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=grpc&serviceName=Telegram%3A%40v2aNG-Telegram%3A%40v2aNG-Telegram%3A%40v2aNG-Telegram%3A%40v2aNG-Telegram%3A%40v2aNG-Telegram%3A%40v2aNG-Telegram%3A%40v2aNG-Telegram%3A%40v2aNG-Telegram%3A%40v2aNG-Telegram%3A%40v2aNG-Telegram%3A%40v2aNG-Telegram%3A%40v2aNG#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpNMWVVcjZLTmhHWVpkNTdLbXlsaFJqdUZoZkhWa0F3UC9kVmZFZHNpOXBRPQ@[::ffff]:342#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
