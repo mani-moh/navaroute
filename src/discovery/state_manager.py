@@ -476,10 +476,10 @@ class DiscoveryStateManager:
         timestamp_str = time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime())
 
         lines = [
-            "# 🛰️ Autonomous Subscription Discovery Leaderboard",
+            "# 🛰️ Daily Extended Discovery Leaderboard",
             "",
             "> Real-time ranking of auto-discovered proxy feeds, Telegram channels, and aggregators",
-            "> *Updated automatically by NavaRoute Autonomous Agent (powered by NVIDIA NIM Frontier AI: Kimi K2.6 / Mistral Large 4 / Nemotron)*",
+            "> *Updated automatically by NavaRoute Daily Extended Discovery (NVIDIA-direct, `nvidia/nemotron-3.5-super-vl-120b-a12b`; OpenRouter fallback)*",
             "",
             f"**Last Sync:** `{timestamp_str}`  ",
             f"**Total Channels Scanned:** `{visited_count}` | **Pending Queue:** `{queued_count}` | **Active Discovered Feeds:** `{len(active_sources)}` | **Current Node Yield:** `{total_nodes}`",
@@ -509,7 +509,7 @@ class DiscoveryStateManager:
             "",
             f"- Channels waiting for deep-inspection in next cycle: **{queued_count}**",
             f"- Unique query patterns synthesized: **{len(state.get('queries_executed', []))}**",
-            f"- NVIDIA Nemotron API calls (last run / cumulative): **{state.get('last_run_api_requests', 0)}** / **{state.get('total_api_requests', 0)}**",
+            f"- Discovery API calls (last run / cumulative): **{state.get('last_run_api_requests', 0)}** / **{state.get('total_api_requests', 0)}**",
             "",
             "---",
             "*Automated intelligence powered by NavaRoute Pipeline*",
