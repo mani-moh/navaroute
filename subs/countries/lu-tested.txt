@@ -1,7 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0x1LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-10T04:46:22.684159+00:00
+# snapshot-time: 2026-12-10T21:31:40.129483+00:00
 
-vless://c7609676-36b4-4cfa-802a-38bb491b4103@subgift5.gcorecdn.com:443?encryption=mlkem768x25519plus.native.0rtt.msomSxZt7RPTqn2yr5wOCc4S8M18e1lvtoJyz23ZRWU&flow=xtls-rprx-vision&security=tls&sni=subgift5.gcorecdn.com&type=ws&host=subgift5.gcorecdn.com&path=%2Ft.me-SubGift#%5B%F0%9F%87%B1%F0%9F%87%BA%20LU%5D%20VLESS-ws%20%7C%20src%3Ashabane-merged
-vless://bec73e79-a311-45f5-bfdc-7ec29343b252@subgift3.gcorecdn.com:443?security=tls&type=ws&path=%2Ft.me-SubGift&host=subgift3.gcorecdn.com&sni=subgift3.gcorecdn.com&fp=chrome&flow=xtls-rprx-vision&encryption=mlkem768x25519plus.native.0rtt.akSjofdKlYOGikwg9mLebADYefVsD4ONpod8kMs4Vhk#%5B%F0%9F%87%B1%F0%9F%87%BA%20LU%5D%20VLESS-ws%20%7C%20src%3Amiladtahanian-mixed-iran
+vless://c7609676-36b4-4cfa-802a-38bb491b4103@subgift5.gcorecdn.com:443?encryption=mlkem768x25519plus.native.0rtt.msomSxZt7RPTqn2yr5wOCc4S8M18e1lvtoJyz23ZRWU&flow=xtls-rprx-vision&security=tls&sni=subgift5.gcorecdn.com&type=ws&host=subgift5.gcorecdn.com&path=%2Ft.me-SubGift#%5B%F0%9F%87%B1%F0%9F%87%BA%20LU%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
+vless://bec73e79-a311-45f5-bfdc-7ec29343b252@subgift3.gcorecdn.com:443?security=tls&type=ws&path=%2Ft.me-SubGift&host=subgift3.gcorecdn.com&sni=subgift3.gcorecdn.com&fp=chrome&flow=xtls-rprx-vision&encryption=mlkem768x25519plus.native.0rtt.akSjofdKlYOGikwg9mLebADYefVsD4ONpod8kMs4Vhk#%5B%F0%9F%87%B1%F0%9F%87%BA%20LU%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
 vless://7967bf59-57e3-4cde-9898-527b0fe60022@188.42.88.7:8443?path=%2Fdula%3FTelegram-WangCai2&security=tls&encryption=none&insecure=0&host=speed.dulacloud.store&fp=chrome&type=ws&allowInsecure=0&sni=speed.dulacloud.store#%5B%F0%9F%87%B1%F0%9F%87%BA%20LU%5D%20VLESS-ws%20%7C%20src%3Alalatinahub-mineral

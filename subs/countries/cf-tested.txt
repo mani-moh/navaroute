@@ -1,4 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0NmLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-10T04:46:22.684159+00:00
+# snapshot-time: 2026-12-10T21:31:40.129483+00:00
 
+vless://f2af602e-d3e5-4dfe-9821-f779cb704130@77.239.124.122:443?security=reality&encryption=none&pbk=ziF0djglBZ6RzGPBHgbujVSpR8KHm2KtDW04cU9qwlU&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.samsung.com&sid=2068ff83d754dc49#%5B%F0%9F%87%A8%F0%9F%87%AB%20CF%5D%20VLESS-Reality%20%7C%20src%3Ablueknight-sub

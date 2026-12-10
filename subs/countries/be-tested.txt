@@ -1,4 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JlLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-10T04:46:22.684159+00:00
+# snapshot-time: 2026-12-10T21:31:40.129483+00:00
 
+vless://6a3c68b1-d4b8-4dff-975f-a01da4184225@trend6.kiska.lol:443?security=reality&encryption=none&pbk=0_FWbcTe6tvBuSZ7_7PrMaNmg44a8VxYRXPKjZuERwQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=trend6.kiska.lol&sid=a150dff4#%5B%F0%9F%87%A7%F0%9F%87%AA%20BE%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran

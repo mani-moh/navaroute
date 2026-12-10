@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0FxLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-10T04:46:22.684159+00:00
+# snapshot-time: 2026-12-10T21:31:40.129483+00:00
 
-vless://2b884bbc-5674-4360-a782-62189b5ec314@2.27.26.145:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=aq-1.global-cdn.org&fp=firefox&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335&type=tcp&headerType=none#%5B%F0%9F%87%A6%F0%9F%87%B6%20AQ%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
