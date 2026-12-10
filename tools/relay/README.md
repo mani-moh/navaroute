@@ -1,6 +1,6 @@
-# ArvanCloud mirror relay
+# Arvan mirror relay
 
-Keeps the ArvanCloud mirror (bucket `repoget`, region `ir-central1`)
+Keeps the Arvan mirror (bucket `repoget`, region `ir-central1`)
 fresh from GitHub, independently of GitHub Actions. It runs on two
 hosts for redundancy during blackouts: the Muse VM (hourly)
 and the AWS EC2 server (systemd timer, hourly).
