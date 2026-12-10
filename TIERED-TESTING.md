@@ -45,27 +45,27 @@ whole list takes roughly a day at the 2-hourly cadence.
   Fingerprints only (SHA-256 of the canonical connection, the same
   values that key the published feeds and the health history).
 - `data/tier1_results.json` — per-feed {tested, passed, github_blocked}
-  plus totals. `passed` is what is currently passing tier 1 in the
-  feed; the OS dashboard's Feeds sort reads this file.
+  plus totals. `passed` is what is currently passing Tier 1 in the
+  feed; the public site's Feeds sort reads this file.
 - `subs/tested.txt` and `subs/tested_base64.txt` — the global tested
   feed — plus `online-tested.txt`, `online-week-tested.txt`,
   `fastest-100-tested.txt` and `balanced-500-tested.txt` (and their
-  `_base64` twins): each feed's configs that passed tier 1, plus the
+  `_base64` twins): each feed's configs that passed Tier 1, plus the
   GitHub-blocked set, sorted by delay. Every slice feed gets the same
   treatment: `protocols/<proto>-tested.txt`, `countries/<cc>-tested.txt`
   and `categories/<name>-tested.txt` (plain + base64), each the slice
-  intersected with the tier-1 passing set. A slice with no passers
+  intersected with the Tier 1 passing set. A slice with no passers
   still gets an empty file — the run never aborts over an empty slice.
 
 **GitHub-blocked special treatment.** `data/github_blocked.json`
-(written by tier 2) lists fingerprints that consistently fail tier 1
+(written by Tier 2) lists fingerprints that consistently fail Tier 1
 (streak ≥ 2) but pass from Iran. Tier 1 force-includes them in every
 variant even when GitHub keeps failing them, and counts them
 separately (`github_blocked`) so the dashboard can tell them apart.
-A config leaves the list when it passes tier 1 again or fails tier 2.
+A config leaves the list when it passes Tier 1 again or fails Tier 2.
 
-**Honest limits.** Tier-1 delay is measured from GitHub's datacenter,
-not Iran — that is tier 2's job. Some nodes block datacenter IPs;
+**Honest limits.** Tier 1 delay is measured from GitHub's datacenter,
+not Iran — that is Tier 2's job. Some nodes block datacenter IPs;
 backoff keeps them in rotation, and the blocked list is the escape
 hatch for the ones that work from Iran.
 
@@ -81,7 +81,7 @@ on your PC: it opens a dashboard at http://127.0.0.1:8765.
 - It finds your PattN folder (`D:\PattN-windows-64-desktop\PattN-windows-64`)
   and reuses its cores, or downloads the pinned P40 WebAPI once and
   caches it under `%LOCALAPPDATA%\NavaRouteTier2`.
-- It applies the Iran regional preset, then tests either the tier-1
+- It applies the Iran regional preset, then tests either the Tier 1
   passers (`subs/tested.txt`, default) or **all configs**
   (`subs/all.txt`, the full sweep — chunked and resumable, progress
   saved per chunk under the same cache dir). The scope picker narrows
@@ -94,7 +94,7 @@ on your PC: it opens a dashboard at http://127.0.0.1:8765.
   does NOT prove the proxy can do HTTPS/web traffic — only Realping
   does, so a UDP-only run is labelled `mode: udp` in
   `data/iran_results.json` and in the PR body, and should not be read
-  as Iran-verified for web traffic. **UDP-then-Realping** screens
+  as Iran-verified for web traffic. **UDP then Realping** screens
   with UDP first and Realping-confirms only the UDP passers, so the
   published set stays Realping-proven while the slow Realping step
   skips configs that already fail UDP. The P40 WebAPI accepts
@@ -115,7 +115,7 @@ on your PC: it opens a dashboard at http://127.0.0.1:8765.
   server poll. Before starting it shows an estimate from the last
   run's rate (`%LOCALAPPDATA%\NavaRouteTier2\last-rate.json`,
   written at the end of every run); with no previous run there is no
-  estimate yet. For UDP-then-Realping the confirm phase counts in the
+  estimate yet. For UDP then Realping the confirm phase counts in the
   progress total, so the ETA stays honest through phase 2.
 - **Upload to repo** (needs a fine-grained PAT for `mani-moh/navaroute`
   with contents + pull requests, entered once in the UI and stored in
@@ -145,10 +145,10 @@ engine behind it.
 | `src/pattn_client.py` | WebAPI client + launcher (shared by both tiers) |
 | `src/tier1.py` | Backoff, state, variants, results (pure, tested) |
 | `src/speedtest.py` | Download throughput testing, state pruning, top-100 ranking |
-| `scripts/tier1_pattn.py` | Tier-1 driver (GitHub runner) |
+| `scripts/tier1_pattn.py` | Tier 1 driver (GitHub runner) |
 | `scripts/speedtest_feeds.py` | Download speedtest driver (`subs/speed-100.txt`) |
-| `tools/tier2/tier2_pattn.py` | Tier-2 owner-PC app + browser UI |
+| `tools/tier2/tier2_pattn.py` | Tier 2 owner-PC app + browser UI |
 | `tools/tier2/tier2_pattn.spec` | PyInstaller spec for the .exe |
-| `.github/workflows/tier1-pattn-test.yml` | Tier-1 schedule (every 2 h) |
+| `.github/workflows/tier1-pattn-test.yml` | Tier 1 schedule (every 2 h) |
 | `.github/workflows/speedtest-feeds.yml` | Download speedtest schedule (every 4 h) |
-| `.github/workflows/build-tier2.yml` | Builds the tier-2 .exe |
+| `.github/workflows/build-tier2.yml` | Builds the Tier 2 .exe |

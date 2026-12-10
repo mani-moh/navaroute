@@ -1,15 +1,15 @@
-# ArvanCloud mirror relay
+# Arvan mirror relay
 
-Keeps the ArvanCloud mirror (bucket `repoget`, region `ir-central1`)
+Keeps the Arvan mirror (bucket `repoget`, region `ir-central1`)
 fresh from GitHub, independently of GitHub Actions. It runs on two
-hosts for redundancy during blackouts: the Muse VM (every 15 minutes)
-and the AWS EC2 server (systemd timer, every 15 minutes).
+hosts for redundancy during blackouts: the Muse VM (hourly)
+and the AWS EC2 server (systemd timer, hourly).
 
 ## What it does
 
 Two stages, both idempotent:
 
-- **Stage A — upstream → feed-data (GitHub).** Copies the current
+- **Stage A — upstream → feed-data (GitHub), the `feed-data sync` step.** Copies the current
   base64 feed files (the `FEEDS` list from
   `scripts/build_mirror_page.py`) from the public navaroute repo into
   the private `mani-moh/feed-data` repo, and deletes `*_base64.txt`
@@ -17,7 +17,7 @@ Two stages, both idempotent:
   access (a token or `gh`). Runs even without S3 credentials, so
   content keeps flowing via the Actions deploy while the S3 keys are
   not yet configured.
-- **Stage B — feed-data → ArvanCloud S3.** Uploads the feed files
+- **Stage B — feed-data → ArvanCloud S3 (`relay sync`).** Uploads the feed files
   plus the generated `index.html` to the bucket, using
   **newest-wins**: a file is uploaded only when its repo version is
   strictly newer than the mirror's copy (Git commit time of that
@@ -77,9 +77,10 @@ unreachable or a stage errored.
 
 ## VM (Muse)
 
-A cron runs the relay every 15 minutes (job `arvan-relay-15min`):
+A cron runs the relay hourly (job `arvan-relay-15min` — name kept from
+when it ran every 15 min; slowed to hourly 2026-11-26):
 `~/workspace/arvan-relay/.venv/bin/python
-~/workspace/projects/navaroute-git/tools/relay/relay.py
+<path-to-navaroute-checkout>/tools/relay/relay.py
 --status ~/workspace/arvan-relay/status.json`.
 Status: `cat ~/workspace/arvan-relay/status.json`.
 
@@ -92,8 +93,8 @@ ssh -i ~/.ssh/whitedns-key.pem ubuntu@16.58.75.182 \
   "curl -fsSL https://raw.githubusercontent.com/mani-moh/navaroute/master/tools/relay/install-aws.sh | sudo bash"
 ```
 
-This installs the relay as a systemd service + timer (every 15
-minutes, starts on boot). Then fill in
+This installs the relay as a systemd service + timer (hourly,
+starts on boot). Then fill in
 `/home/ubuntu/.config/arvan-relay/env` on the server with the S3 keys
 and run `sudo systemctl start arvan-relay.service` once. Status:
 `cat /var/log/arvan-relay/status.json`.

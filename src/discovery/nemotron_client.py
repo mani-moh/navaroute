@@ -1,5 +1,17 @@
 from __future__ import annotations
 
+# TODO (naming standardisation, Phase 2): rename this module to
+# src/discovery/discovery_client.py and NemotronClient to DiscoveryClient.
+# The class name is a leftover: the scheduled provider is NVIDIA-direct
+# (nvidia/nemotron-3.5-super-vl-120b-a12b), not a Nemotron-only client,
+# and OpenRouter is the fallback. The rename needs every import and test
+# updated in the same PR (src/discovery/agent.py, tests/test_discovery.py,
+# tests/test_discovery_provider.py, tests/test_nemotron_default.py —
+# including patch() target strings); docs already use the canonical name
+# "Daily Extended Discovery" (see docs/NAMING.md). Do not rename the
+# model IDs (nvidia/nemotron-*) — those are upstream model names.
+
+
 import base64
 import hashlib
 import json

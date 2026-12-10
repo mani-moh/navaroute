@@ -1,4 +1,4 @@
-name: Provider smoke test
+name: NavaRoute Provider Smoke Test
 
 # Manual-only live check of the discovery LLM providers (see
 # scripts/smoke_test_providers.py). Dispatch it after a provider change

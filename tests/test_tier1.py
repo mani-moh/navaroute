@@ -1,8 +1,8 @@
-"""Tests for the tier-1 / tier-2 PattN testing system (src/tier1, src/pattn_client).
+"""Tests for the Tier 1 / Tier 2 PattN testing system (src/tier1, src/pattn_client).
 
 The WebAPI itself is not run here (no Windows host in CI); the client
-is tested against a mocked HTTP layer, and the tier-1 logic is tested
-purely. The first real WebAPI run is the tier-1 workflow on a Windows
+is tested against a mocked HTTP layer, and the Tier 1 logic is tested
+purely. The first real WebAPI run is the Tier 1 workflow on a Windows
 runner.
 """
 from __future__ import annotations
@@ -983,8 +983,8 @@ class PrivacyGateTests(unittest.TestCase):
 
 class TierVariantCountsTests(unittest.TestCase):
     def test_tier1_variant_files_match_results_json(self):
-        # The README stats table has no rows for tier-1 variants (they
-        # are published by the tier-1 workflow, not the aggregator), so
+        # The README stats table has no rows for Tier 1 variants (they
+        # are published by the Tier 1 workflow, not the aggregator), so
         # test_rebrand.py skips its README-count check for them; pin
         # their row counts here against tier1_results.json instead.
         # Variants hold the passing configs plus the GitHub-blocked set
@@ -1002,7 +1002,7 @@ class TierVariantCountsTests(unittest.TestCase):
 
     def test_slice_tested_variant_is_slice_intersected_with_passing(self):
         # A slice's -tested variant is exactly the slice intersected with
-        # the tier-1 passing set; an empty slice produces an empty file,
+        # the Tier 1 passing set; an empty slice produces an empty file,
         # not an error.
         feed_uris = {
             "protocols/vless": ["vless://a@x.example:443", "vless://b@x.example:443"],

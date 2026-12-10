@@ -25,12 +25,11 @@ from pathlib import Path
 # (file stem, label, few-word description). Order is the page order.
 # Deliberately neutral wording: no product, protocol or purpose words.
 FEEDS = (
-    # Tier-2 feeds: verified working from the owner's local network.
+    # Tier 2 feeds: verified working from the owner's local network.
     ("tested-iran_base64", "working · local", "tested locally, working"),
     ("online-tested-iran_base64", "working · online · local", "tested locally, responding now"),
     ("online-week-tested-iran_base64", "working · recent · local", "tested locally, worked this week"),
     ("fastest-100-tested-iran_base64", "working · top 100 · local", "tested locally, fastest 100"),
-    ("speed-100-tested-iran_base64", "working · top speed 100 · local", "tested locally, top download speed 100"),
     ("balanced-500-tested-iran_base64", "working · lite · local", "tested locally, small list"),
     ("tested_base64", "working", "tested, working"),
     ("online_base64", "online", "responding now"),
@@ -39,7 +38,6 @@ FEEDS = (
     ("speed-100_base64", "top speed 100", "top download speed 100"),
     ("balanced-500_base64", "lite", "small list"),
     ("fastest-100-tested_base64", "working · top 100", "tested, fastest 100"),
-    ("speed-100-tested_base64", "working · top speed 100", "tested, top download speed 100"),
     ("balanced-500-tested_base64", "working · lite", "tested, small list"),
     ("online-tested_base64", "working · online", "tested, responding now"),
     # Blackout Kit special feeds (encrypted; see docs/BLACKOUT-KIT.md).

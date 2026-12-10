@@ -1,4 +1,4 @@
-"""Tier-1 PattN driver: Realping-test due configs on a GitHub Windows runner.
+"""Tier 1 PattN driver: Realping-test due configs on a GitHub Windows runner.
 
 Reads the published feeds (subs/<group>.txt), picks the configs due
 under the failure backoff, imports them into fresh headless PattN
@@ -7,8 +7,8 @@ WebAPIs (pinned P40 release), runs Realping, and writes:
   data/tier1_results.json    (per-feed tested / passed / github_blocked)
   subs/tested.txt and subs/tested_base64.txt
   subs/<group>-tested.txt and subs/<group>-tested_base64.txt
-    (the feed's configs that passed tier 1, plus the GitHub-blocked
-    set, sorted by delay; "tested" is the global all-tested feed)
+    (the feed's configs that passed Tier 1, plus the GitHub-blocked
+    set, sorted by delay; "tested" is the global tested feed)
   subs/protocols/<proto>-tested.txt, subs/countries/<cc>-tested.txt,
   subs/categories/<name>-tested.txt (and _base64 twins)
     (the same intersection for every slice feed; an empty intersection

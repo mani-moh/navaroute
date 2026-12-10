@@ -1,6 +1,6 @@
 """Blackout Kit configuration: paths, sources, search queries.
 
-The channel/group list ships EMPTY on purpose: Ryan adds the public
+The channel/group list ships EMPTY on purpose: John adds the public
 channels/groups he trusts (and his Saved Messages, "me") by editing
 the JSON file at ~/.config/blackout-kit/config.json -- never by
 committing names to the repo. Only public channels/groups and Saved

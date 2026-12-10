@@ -75,7 +75,7 @@ jobs:
         shell: pwsh
         run: python scripts/public_git.py check
 
-      - name: Commit tier-1 outputs
+      - name: Commit Tier 1 outputs
         shell: pwsh
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -85,7 +85,7 @@ jobs:
           git add -- data/tier1_state.json data/tier1_results.json subs/tested.txt subs/tested_base64.txt subs/*-tested.txt subs/*-tested_base64.txt subs/protocols/*-tested.txt subs/protocols/*-tested_base64.txt subs/countries/*-tested.txt subs/countries/*-tested_base64.txt subs/categories/*-tested.txt subs/categories/*-tested_base64.txt
           git diff --cached --quiet
           if ($LASTEXITCODE -eq 0) {
-            echo 'No tier-1 changes to commit'
+            echo 'No Tier 1 changes to commit'
             return
           }
           python scripts/public_git.py check --staged

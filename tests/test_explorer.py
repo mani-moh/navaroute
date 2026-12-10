@@ -95,7 +95,7 @@ class TestExplorer(unittest.TestCase):
 
     def test_slice_meaning_tested_variants(self) -> None:
         en, _fa = be.slice_meaning("protocols/vless-tested.txt", "vless-tested")
-        self.assertIn("tier-1 Realping", en)
+        self.assertIn("Tier 1 Realping", en)
         en, _fa = be.slice_meaning("countries/us-tested-iran.txt", "us-tested-iran")
         self.assertIn("from inside Iran", en)
         en, _fa = be.slice_meaning("protocols/hysteria2.txt", "hysteria2")
@@ -125,8 +125,8 @@ class TestExplorer(unittest.TestCase):
                 self.assertIn(new, page, f"new feed name {new!r} missing")
             self.assertIn("NavaRoute Pipeline Explorer", page)
             self.assertIn("The data pipeline, stage by stage", page)
-            self.assertIn("Tier-1 Realping", page)
-            self.assertIn("Tier-2 Iran testing", page)
+            self.assertIn("Tier 1 Realping", page)
+            self.assertIn("Tier 2 Iran testing", page)
             self.assertIn("کاوشگر", page)
 
     def test_render_is_self_contained_and_secret_free(self) -> None:

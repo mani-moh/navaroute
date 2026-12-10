@@ -2,8 +2,8 @@
 
 The WebAPI is the headless engine behind the PattN GUI: an ASP.NET Core
 server on 127.0.0.1:5080 that drives Xray / sing-box / mihomo / Aether.
-This module is shared by the tier-1 GitHub runner (scripts/tier1_pattn.py)
-and the tier-2 owner-PC app (tools/tier2/tier2_pattn.py).
+This module is shared by the Tier 1 GitHub runner (scripts/tier1_pattn.py)
+and the Tier 2 owner-PC app (tools/tier2/tier2_pattn.py).
 
 Verified against the PattN source (patterniha/PattN, branch my-releases,
 v2rayN/v2rayN.WebAPI/Api/WebApiEndpoints.cs, Contracts/ApiModels.cs,
@@ -20,7 +20,7 @@ Api/WebAuthEndpoints.cs):
   - GET  /api/operations -> ["speedtest", ...]    (running operations;
        "speedtest" is present while a speed test runs)
   - GET  /api/status                             (core/profile snapshot)
-  - POST /api/settings/regional-presets/Iran     (Iran preset, tier 2)
+  - POST /api/settings/regional-presets/Iran     (Iran preset, Tier 2)
 
 Realping is an end-to-end HTTPS GET through the proxy to a generate_204
 URL, twice 100 ms apart, 5 s connect timeout, the minimum recorded;
@@ -32,7 +32,7 @@ speed test. The server tests in batches of SpeedTestPageSize profiles
 between batches — so a batch waits for its slowest member. The page
 size is a setting in the server's guiNConfig.json (SpeedTestItem),
 read at startup; the /api/settings/speedtest endpoint cannot set it.
-The tier-1 driver therefore writes it into <exe-dir>/guiConfigs/
+The Tier 1 driver therefore writes it into <exe-dir>/guiConfigs/
 guiNConfig.json before starting the server, and runs several servers
 (a filling system) so a slow batch on one never idles the others.
 """
@@ -50,11 +50,11 @@ from pathlib import Path
 
 DEFAULT_PORT = 5080
 DEFAULT_BASE_URL = f"http://127.0.0.1:{DEFAULT_PORT}"
-# The Realping batch size the tier-1 driver writes into the server's
+# The Realping batch size the Tier 1 driver writes into the server's
 # guiNConfig.json: 100 profiles per batch, the way the PattN GUI is
 # normally run, instead of the binary's default of 16.
 DEFAULT_SPEEDTEST_PAGE_SIZE = 100
-# How many WebAPI servers the tier-1 driver runs side by side (the
+# How many WebAPI servers the Tier 1 driver runs side by side (the
 # filling system: each server tests one chunk at a time and is refilled
 # the moment its chunk finishes).
 DEFAULT_SPEEDTEST_WORKERS = 4
@@ -86,7 +86,7 @@ def _normalize_keys(payload: object) -> object:
     The WebAPI serializes JSON in camelCase (ASP.NET Core's default),
     but this client and its callers use the PascalCase field names from
     the PattN source (Delay, Protocol, CanTest, ...). Without this the
-    client read every profile's Delay as None and the tier-1 driver
+    client read every profile's Delay as None and the Tier 1 driver
     concluded 200 profiles were untested when the server had in fact
     tested them (run 43495662919). PascalCase keys are unchanged, so
     the normalization is idempotent.
@@ -248,7 +248,7 @@ class PattnClient:
 
         Reads GET /api/operations (the only endpoint that reports it);
         the /api/status snapshot carries no operations field, so guessing
-        from it always returned False and the tier-1 wait loop bailed
+        from it always returned False and the Tier 1 wait loop bailed
         after 45 s while the test was still running (run 43491830408:
         200 tested, 0 passed, 200 untested).
         """

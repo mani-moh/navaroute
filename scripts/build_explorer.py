@@ -54,19 +54,21 @@ CORE_MEANINGS = {
     "online-week": (
         "Configs with a successful socket observation in the last 7 days, "
         "from the committed reachability history. Socket observation only, "
-        "not end-to-end or Iran-tested.",
+        "not end-to-end tested, nor tested from Iran.",
         "کانفیگ‌هایی با مشاهده سوکت موفق در ۷ روز گذشته، از تاریخچه ثبت‌شده. "
         "فقط مشاهده سوکت است، نه تست سرتاسری و نه تست‌شده از ایران.",
     ),
     "fastest-100": (
         "Up to 100 from the online pool, measured connection latency "
-        "first; not throughput or streaming performance.",
+        "first; not throughput or streaming performance. "
+        "Canonical display name: latency-100.",
         "تا ۱۰۰ مورد از استخر online، بر اساس کمترین تأخیر اتصال؛ نه توان "
         "عملیاتی و نه عملکرد استریم.",
     ),
     "speed-100": (
         "Up to 100 configs ranked by measured HTTPS download speed (Mbps) "
-        "from GitHub runners; not a guarantee of end-user or Iran speed.",
+        "from GitHub runners; not a guarantee of end-user or Iran speed. "
+        "Canonical display name: throughput-100.",
         "تا ۱۰۰ کانفیگ بر اساس سرعت دانلود HTTPS اندازه‌گیری‌شده (مگابیت بر ثانیه) "
         "از سرورهای GitHub؛ تضمینی برای سرعت کاربر نهایی یا داخل ایران نیست.",
     ),
@@ -82,9 +84,9 @@ CORE_MEANINGS = {
     ),
     "tested-iran": (
         "Configs that passed the same Realping test from inside Iran "
-        "(owner PC). Appears once the owner runs the tier-2 test.",
+        "(owner PC). Appears once the owner runs the Tier 2 test.",
         "کانفیگ‌هایی که همان تست Realping را از داخل ایران (رایانه مالک) "
-        "گذرانده‌اند. پس از اجرای تست tier-2 توسط مالک ظاهر می‌شود.",
+        "گذرانده‌اند. پس از اجرای تست Tier 2 توسط مالک ظاهر می‌شود.",
     ),
 }
 
@@ -119,9 +121,9 @@ CATEGORY_MEANINGS = {
         "نه مدرک تست از ISP ایران.",
     ),
     "confighub": (
-        "ConfigsHUB-labelled nodes; source identity claim, functionality "
+        "confighub-labelled nodes; source identity claim, functionality "
         "not validated.",
-        "گره‌های برچسب‌خورده ConfigsHUB؛ ادعای هویت منبع است و عملکرد آن "
+        "گره‌های برچسب‌خورده confighub؛ ادعای هویت منبع است و عملکرد آن "
         "اعتبارسنجی نشده است.",
     ),
     "whitelist": (
@@ -170,8 +172,8 @@ def slice_meaning(rel: str, name: str) -> tuple[str, str]:
     else:
         en, fa = CORE_MEANINGS.get(base, ("", ""))
     if tested_suffix == "t1":
-        en += " This variant keeps only the configs that passed tier-1 Realping on GitHub, plus the GitHub-blocked set, sorted by delay."
-        fa += " این گونه فقط کانفیگ‌هایی را نگه می‌دارد که Realping tier-1 را در GitHub گذرانده‌اند، به‌علاوه مجموعه مسدودشده در GitHub، مرتب‌شده بر اساس تأخیر."
+        en += " This variant keeps only the configs that passed Tier 1 Realping on GitHub, plus the GitHub-blocked set, sorted by delay."
+        fa += " این گونه فقط کانفیگ‌هایی را نگه می‌دارد که Realping Tier 1 را در GitHub گذرانده‌اند، به‌علاوه مجموعه مسدودشده در GitHub، مرتب‌شده بر اساس تأخیر."
     elif tested_suffix == "iran":
         en += " This variant keeps only the configs that passed Realping from inside Iran, sorted by Iran delay."
         fa += " این گونه فقط کانفیگ‌هایی را نگه می‌دارد که Realping را از داخل ایران گذرانده‌اند، مرتب‌شده بر اساس تأخیر ایران."
@@ -223,8 +225,8 @@ def load_workflows(repo_root: Path) -> list[dict]:
          "Aggregation with socket checks; publishes the feeds.",
          "جمع‌آوری با تست سوکت؛ انتشار فیدها."),
         ("tier1-pattn-test.yml", "0 */2 * * *",
-         "Tier-1 Realping testing on GitHub; publishes the tested feeds.",
-         "تست Realping tier-1 در GitHub؛ انتشار فیدهای تست‌شده."),
+         "Tier 1 Realping testing on GitHub; publishes the tested feeds.",
+         "تست Realping Tier 1 در GitHub؛ انتشار فیدهای تست‌شده."),
         ("daily-deep-discovery.yml", "0 2 * * *",
          "Bounded discovery of new sources (500 API requests / 5400 s / 2000 channels).",
          "کشف محدود منابع جدید (۵۰۰ درخواست API / ۵۴۰۰ ثانیه / ۲۰۰۰ کانال)."),
@@ -235,8 +237,8 @@ def load_workflows(repo_root: Path) -> list[dict]:
          "Rebuilds the public site and this explorer; deploys to GitHub Pages.",
          "بازسازی سایت عمومی و این کاوشگر؛ انتشار در GitHub Pages."),
         ("build-tier2.yml", "on demand",
-         "Builds the tier-2 Windows tester (.exe) as a workflow artifact.",
-         "ساخت تست‌کننده ویندوزی tier-2 (فایل .exe) به‌عنوان مصنوع workflow."),
+         "Builds the Tier 2 Windows tester (.exe) as a workflow artifact.",
+         "ساخت تست‌کننده ویندوزی Tier 2 (فایل .exe) به‌عنوان مصنوع workflow."),
         ("ci.yml", "on push / PR",
          "Matrix tests (3.12/3.14), privacy gate, byte-compile; contents: read.",
          "تست‌های ماتریسی (۳٫۱۲/۳٫۱۴)، دروازه حریم خصوصی، بایت‌کامپایل؛ دسترسی خواندنی."),
@@ -254,7 +256,7 @@ def load_workflows(repo_root: Path) -> list[dict]:
 
 # The pipeline, stage by stage. Each stage: (title, subtitle, detail),
 # each as (en, fa). The first seven are the aggregation pipeline (the
-# original explorer's stages); tier-1, tier-2 and mirror/site extend it
+# original explorer's stages); Tier 1, Tier 2 and mirror/site extend it
 # to the full flow the brief asks for.
 PIPELINE_STAGES = [
     ("Sources registry",
@@ -306,7 +308,7 @@ PIPELINE_STAGES = [
     ("Categorize & render",
      "دسته‌بندی و رندر",
      "categorizer.py — outputs + counts",
-     "balanced-500 samples protocol-balanced up to 500 rows; fastest-100 "
+     "balanced-500 samples protocol-balanced up to 500 rows; fastest-100 (latency-100) "
      "ranks the online pool by connection latency; country/category feeds "
      "are upstream claims. Round-trip render validation; one snapshot "
      "timestamp per publication.",
@@ -314,8 +316,8 @@ PIPELINE_STAGES = [
      "استخر online را بر اساس تأخیر اتصال رتبه‌بندی می‌کند؛ فیدهای کشور/دسته "
      "ادعای منبع هستند. اعتبارسنجی رندر رفت‌وبرگشتی؛ یک زمان اسنپ‌شات برای "
      "هر انتشار."),
-    ("Tier-1 Realping",
-     "تست Realping tier-1",
+    ("Tier 1 Realping",
+     "تست Realping Tier 1",
      "tier1_pattn.py — every 2 hours on GitHub",
      "PattN WebAPI Realping-tests up to 8,000 due configs per run: an "
      "end-to-end HTTPS GET through the proxy, twice 100 ms apart, 5 s "
@@ -325,16 +327,16 @@ PIPELINE_STAGES = [
      "تست می‌کند: یک GET سراسری HTTPS از طریق پروکسی، دو بار با فاصله ۱۰۰ "
      "میلی‌ثانیه، مهلت اتصال ۵ ثانیه. گذرنده‌ها فیدهای tested می‌شوند؛ "
      "وضعیت به فیدهای زنده هرس می‌شود تا محدود بماند."),
-    ("Tier-2 Iran testing",
-     "تست tier-2 از ایران",
+    ("Tier 2 Iran testing",
+     "تست Tier 2 از ایران",
      "tier2_pattn.py — owner PC, owner-triggered",
      "The same Realping test run from inside Iran on the owner's PC. "
      "Passers become the tested-iran feeds; configs that fail on GitHub "
      "but pass from Iran are tracked as GitHub-blocked and force-included "
-     "in tier 1.",
+     "in Tier 1.",
      "همان تست Realping از داخل ایران روی رایانه مالک اجرا می‌شود. گذرنده‌ها "
      "فیدهای tested-iran می‌شوند؛ کانفیگ‌هایی که در GitHub رد می‌شوند ولی "
-     "از ایران می‌گذرند به‌عنوان مسدودشده در GitHub ردیابی و در tier-1 "
+     "از ایران می‌گذرند به‌عنوان مسدودشده در GitHub ردیابی و در Tier 1 "
      "اجباری گنجانده می‌شوند."),
     ("Journaled publish",
      "انتشار ژورنالی",
@@ -349,11 +351,11 @@ PIPELINE_STAGES = [
      "حفظ می‌کنند."),
     ("Mirror & site",
      "آینه و سایت",
-     "ArvanCloud mirror + public site",
+     "Arvan mirror + public site",
      "Base64 feeds sync to ArvanCloud Object Storage (accessible inside "
-     "Iran) every 6 hours, and the public site and this explorer rebuild "
+     "Iran) hourly by relay sync, and the public site and this explorer rebuild "
      "on every data push, so the live pages always match the repo.",
-     "فیدهای Base64 هر ۶ ساعت به ArvanCloud Object Storage (قابل دسترس از "
+     "فیدهای Base64 هر ساعت با relay sync به ArvanCloud Object Storage (قابل دسترس از "
      "داخل ایران) همگام می‌شوند و سایت عمومی و این کاوشگر با هر پوش داده "
      "بازسازی می‌شوند، پس صفحات زنده همیشه با مخزن هماهنگ‌اند."),
 ]
@@ -409,9 +411,9 @@ ANATOMY = [
     ]),
     ("Operations & gates", "عملیات و دروازه‌ها", [
         ("scripts/tier1_pattn.py", "Tier 1",
-         "Tier-1 driver on the GitHub runner; filling system over 4 WebAPI "
+         "Tier 1 driver on the GitHub runner; filling system over 4 WebAPI "
          "servers.",
-         "راننده tier-1 روی GitHub؛ سیستم پرکننده روی ۴ سرور WebAPI."),
+         "راننده Tier 1 روی GitHub؛ سیستم پرکننده روی ۴ سرور WebAPI."),
         ("scripts/public_git.py", "Gate",
          "Quiet tracked/index role gate; exact staged-file audit; "
          "non-forced rebased pushes.",
@@ -444,8 +446,8 @@ ANATOMY = [
          "Backoff, state pruning, variant counts.",
          "تأخیر تصاعدی، هرس وضعیت، شمار گونه‌ها."),
         ("tests/test_tier2.py", "Tier 2",
-         "Tier-2 upload and slice-variant logic.",
-         "منطق بارگذاری و گونه برش tier-2."),
+         "Tier 2 upload and slice-variant logic.",
+         "منطق بارگذاری و گونه برش Tier 2."),
         ("tests/test_public_site.py", "Site",
          "Public-site generator: self-contained, secret-free.",
          "سازنده سایت عمومی: خودکفا، بدون رمز."),
@@ -468,8 +470,8 @@ ANATOMY = [
          "Machine-readable migration record for the offline snapshot.",
          "رکورد ماشینی مهاجرت برای اسنپ‌شات آفلاین."),
         ("TIERED-TESTING.md", "Docs",
-         "How tier-1 and tier-2 Realping testing work.",
-         "تست Realping tier-1 و tier-2 چگونه کار می‌کند."),
+         "How Tier 1 and Tier 2 Realping testing work.",
+         "تست Realping Tier 1 و Tier 2 چگونه کار می‌کند."),
         ("docs/PUBLIC-SITE.md", "Docs",
          "How the public site and mirrors are published.",
          "سایت عمومی و آینه‌ها چگونه منتشر می‌شوند."),
@@ -534,7 +536,7 @@ TRUST_NOTES = [
      "آخرین انتشار سبز سر جایش می‌ماند."),
     ("Socket observation ≠ evidence",
      "مشاهده سوکت ≠ مدرک",
-     "online.txt is dated socket observations only; fastest-100 ranks by "
+     "online.txt is dated socket observations only; fastest-100 (latency-100) ranks by "
      "measured connection latency. Nothing here proves credential validity "
      "or carrier interoperability.",
      "online.txt فقط مشاهده‌های سوکت تاریخ‌دار است؛ fastest-100 بر اساس "
