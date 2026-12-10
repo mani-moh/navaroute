@@ -90,7 +90,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
         "--discover-only",
         action="store_true",
         default=False,
-        help="Run ONLY the autonomous discovery agent and exit",
+        help="Run ONLY the Daily Extended Discovery agent and exit",
     )
     parser.add_argument(
         "--discovery-time",
