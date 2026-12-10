@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0lxLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-09T13:50:49.027052+00:00
+# snapshot-time: 2026-12-10T04:46:22.684159+00:00
 
-vless://c08498df-c401-4371-b517-159ccd497137@172.67.96.241:2083?path=%2Fstream%2FDEVCOP%2F159ccd497137%2Fcf-direct%3Fed%3D2048&security=tls&encryption=none&insecure=0&host=vota-hp92.kabe-j644wz.workers.dev&fp=random&type=ws&allowInsecure=0&sni=vota-hp92.kabe-j644wz.workers.dev#%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs
+vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@81.90.25.216:443?flow=xtls-rprx-vision&security=reality&sni=gm2.cdnbeelinebp.space&fp=firefox&pbk=Zt0h6JXTBSsDwgl1duhGNc3q6tpE1IVYbJcThjTN9gY&sid=072e288e84e5dd58#%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran

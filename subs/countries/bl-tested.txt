@@ -1,5 +1,8 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JsLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-09T13:50:49.027052+00:00
+# snapshot-time: 2026-12-10T04:46:22.684159+00:00
 
+vless://2ea2719c-23e1-4cde-b192-c8652d55d9e5@cfnode-11ivy8.pages.dev:443?type=ws&security=tls&fp=chrome#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-ws%20%7C%20src%3Asub-0412351d9b
+vmess://eyJhaWQiOiAiMCIsICJob3N0IjogImF2Z29iZWF0Lm9yZyIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvbGlua3Z3cyIsICJzbmkiOiAiYXZnb2JlYXQub3JnIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJzY3kiOiAiYXV0byIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAicHMiOiAiW/Cfh6fwn4exIEJMXSBWTWVzcy13cyB8IHNyYzppZ2FyZWNrLXNzLWFsbCIsICJhZGQiOiAiYXZnb2JlYXQub3JnIiwgInBvcnQiOiA0NDMsICJpZCI6ICJlZTcxNjIzOC0wODA4LTRkYjUtYTZiZS0xNDVkYWI0NzUxMTQifQ==
+vless://018a0a24-2004-4a65-9a84-45b90773ba2a@support.zoom.us:80?security=false&fp=chrome&type=ws&headerType=none&host=sg2.encryzon.com&path=%2F#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-ws%20%7C%20src%3Aigareck-vless-full
 vless://6461860a-d367-4d47-8e82-7d8e1047a152@8.35.211.238:2053?fp=chrome&host=aier.eu.cc&path=%2F&security=tls&sni=aier.eu.cc&type=ws#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-ws%20%7C%20src%3Asub-ab0cef52c8
