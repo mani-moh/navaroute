@@ -54,7 +54,7 @@ CORE_MEANINGS = {
     "online-week": (
         "Configs with a successful socket observation in the last 7 days, "
         "from the committed reachability history. Socket observation only, "
-        "not end-to-end or Iran-tested.",
+        "not end-to-end tested, nor tested from Iran.",
         "کانفیگ‌هایی با مشاهده سوکت موفق در ۷ روز گذشته، از تاریخچه ثبت‌شده. "
         "فقط مشاهده سوکت است، نه تست سرتاسری و نه تست‌شده از ایران.",
     ),
@@ -121,9 +121,9 @@ CATEGORY_MEANINGS = {
         "نه مدرک تست از ISP ایران.",
     ),
     "confighub": (
-        "ConfigsHUB-labelled nodes; source identity claim, functionality "
+        "confighub-labelled nodes; source identity claim, functionality "
         "not validated.",
-        "گره‌های برچسب‌خورده ConfigsHUB؛ ادعای هویت منبع است و عملکرد آن "
+        "گره‌های برچسب‌خورده confighub؛ ادعای هویت منبع است و عملکرد آن "
         "اعتبارسنجی نشده است.",
     ),
     "whitelist": (
@@ -351,11 +351,11 @@ PIPELINE_STAGES = [
      "حفظ می‌کنند."),
     ("Mirror & site",
      "آینه و سایت",
-     "ArvanCloud mirror + public site",
+     "Arvan mirror + public site",
      "Base64 feeds sync to ArvanCloud Object Storage (accessible inside "
-     "Iran) every 6 hours, and the public site and this explorer rebuild "
+     "Iran) hourly by relay sync, and the public site and this explorer rebuild "
      "on every data push, so the live pages always match the repo.",
-     "فیدهای Base64 هر ۶ ساعت به ArvanCloud Object Storage (قابل دسترس از "
+     "فیدهای Base64 هر ساعت با relay sync به ArvanCloud Object Storage (قابل دسترس از "
      "داخل ایران) همگام می‌شوند و سایت عمومی و این کاوشگر با هر پوش داده "
      "بازسازی می‌شوند، پس صفحات زنده همیشه با مخزن هماهنگ‌اند."),
 ]
