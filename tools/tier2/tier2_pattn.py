@@ -1,13 +1,13 @@
-"""Tier-2 owner-PC app: Realping-test configs from Iran and upload the results.
+"""Tier 2 owner-PC app: Realping-test configs from Iran and upload the results.
 
 A single Windows .exe (built by .github/workflows/build-tier2.yml with
 PyInstaller). It opens a small dashboard in the browser and drives the
 headless PattN WebAPI on this PC -- the same engine behind PattN.exe --
-so the test runs from Ryan's own connection in Iran, not a datacenter.
+so the test runs from John's own connection in Iran, not a datacenter.
 
 Modes:
-  * "Test tier-1 passers" (default): downloads subs/tested.txt and
-    tests the configs that passed tier 1 on GitHub.
+  * "Test Tier 1 passers" (default): downloads subs/tested.txt and
+    tests the configs that passed Tier 1 on GitHub.
   * "Test all configs": downloads subs/all.txt and tests everything,
     chunked and resumable (a full sweep is ~64k+ configs). This is the
     option that finds configs GitHub blocks but Iran reaches.
@@ -21,7 +21,7 @@ Test modes (what a "pass" means):
   * UDP: the WebAPI's Udptest action (UDP over SOCKS5, NTP-based).
     A UDP pass proves UDP forwarding works and tracks speed, but does
     NOT prove the proxy can do HTTPS/web traffic — only Realping does.
-  * UDP-then-Realping: UDP first, then Realping confirms the UDP
+  * UDP then Realping: UDP first, then Realping confirms the UDP
     passers, so the published set stays Realping-proven while the
     slow Realping step only runs on configs that already forward UDP.
   The P40 WebAPI accepts Action "Udptest" (verified live against the
@@ -523,7 +523,7 @@ class Tier2App:
                 self._log("Stopped by the user; progress is saved, resume any time.")
             else:
                 with self.lock:
-                    # All the work is done (including, for UDP-then-Realping,
+                    # All the work is done (including, for UDP then Realping,
                     # the confirm phase counted in the total): show 100%.
                     self.state["tested"] = self.state["total"]
                     self.state["status"] = "done"
@@ -542,7 +542,7 @@ class Tier2App:
         """Test ``todo`` in chunks with ``action``; returns (results, action
         actually used). A refused Udptest falls back to Realping for the
         whole run (a "speedtest_busy" refusal is transient and re-raised).
-        With commit=False (the UDP phase of UDP-then-Realping) results
+        With commit=False (the UDP phase of UDP then Realping) results
         are returned but not written into self.results: only the
         Realping confirmation decides what gets published.
         """
@@ -656,7 +656,7 @@ class Tier2App:
             raise PattnError("Nothing to upload yet: run a test first.")
         if not token:
             raise PattnError("No GitHub token saved: enter your PAT first.")
-        self._log("Downloading the feed files and tier-1 state...")
+        self._log("Downloading the feed files and Tier 1 state...")
         feed_uris: dict[str, list[str]] = {}
         for group in TIER_GROUPS:
             feed_uris[group] = _feed_uris(_raw(f"/subs/{group}.txt"))
@@ -693,10 +693,10 @@ class Tier2App:
                 node = parse_proxy_uri(uri, source)
                 if node is not None:
                     uri_to_fp[uri] = node.semantic_fingerprint()
-        # Tier-1 state (for the blocked list) and the existing blocked file.
+        # Tier 1 state (for the blocked list) and the existing blocked file.
         try:
             tier1_state = load_state_from_text(_raw("/data/tier1_state.json"))
-        except Exception:  # noqa: BLE001 - no tier-1 run yet: no blocked list
+        except Exception:  # noqa: BLE001 - no Tier 1 run yet: no blocked list
             tier1_state = {}
         try:
             blocked = load_blocked_from_text(_raw("/data/github_blocked.json"))
@@ -833,10 +833,10 @@ label{display:block;margin:.4em 0}</style></head>
 <h3>GitHub token</h3><p><input id="pat" type="password" placeholder="Fine-grained PAT (repo mani-moh/navaroute: contents + pull requests)">
 <button onclick="saveToken()">Save token (Windows Credential Manager)</button> <span id="tok"></span></p>
 <h3>Test</h3>
-<label>What to test <select id="source"><option value="tier1">Tier-1 passers (subs/tested.txt)</option><option value="all">All configs (subs/all.txt, full sweep)</option></select></label>
+<label>What to test <select id="source"><option value="tier1">Tier 1 passers (subs/tested.txt)</option><option value="all">All configs (subs/all.txt, full sweep)</option></select></label>
 <label>Scope <select id="scope"><option value="remaining">Remaining (untested + last run's failures)</option><option value="failed">Only last run's failures</option><option value="untested">Only untested</option><option value="all">Everything (retest all)</option></select></label>
 <label>Test mode <select id="testmode"><option value="realping">Realping (HTTPS — proves web traffic)</option><option value="udp">UDP (fast screen — does NOT prove web traffic)</option><option value="udp-realping">UDP then Realping (screen, then confirm)</option></select></label>
-<p class="warn">UDP delay proves UDP forwarding works and tracks speed, but does NOT prove the proxy can do HTTPS/web traffic — only Realping does. UDP-passed configs are labelled as such (mode: udp) in iran_results.json; prefer UDP-then-Realping for anything you publish as Iran-verified.</p>
+<p class="warn">UDP delay proves UDP forwarding works and tracks speed, but does NOT prove the proxy can do HTTPS/web traffic — only Realping does. UDP-passed configs are labelled as such (mode: udp) in iran_results.json; prefer UDP then Realping for anything you publish as Iran-verified.</p>
 <p class="warn" id="udpnote" style="display:none">This WebAPI refused Udptest, so UDP modes are unavailable here — Realping will be used instead.</p>
 <label>Configs at once (parallelism) <input id="pagesize" type="number" min="1" value="100"></label>
 <label>Max delay (ms, 0 = no cutoff) <input id="maxdelay" type="number" min="0" value="0"></label>
