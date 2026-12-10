@@ -1,4 +1,4 @@
-name: Public Site
+name: NavaRoute Public Site
 
 on:
   push:

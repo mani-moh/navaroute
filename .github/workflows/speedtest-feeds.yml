@@ -1,9 +1,9 @@
-# Speedtest Feeds: measure HTTPS download throughput (Mbps) every 4 hours
+# Speedtest Top 100 Feed: measure HTTPS download throughput (Mbps) every 4 hours
 # and publish subs/speed-100.txt (+ _base64.txt twin).
 #
 # Runs on ubuntu-latest using a pinned Xray-core binary, bounded concurrency,
 # per-test timeouts, and pruned incremental state in data/speed_state.json.
-name: Speedtest Top 100 Feeds
+name: Speedtest Top 100 Feed
 
 on:
   schedule:

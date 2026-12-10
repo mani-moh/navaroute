@@ -1,4 +1,4 @@
-# Build the tier-2 owner-PC app (NavaRouteTier2.exe) with PyInstaller.
+# Build the Tier 2 owner-PC app (NavaRouteTier2.exe) with PyInstaller.
 #
 # Produces a single-file Windows exe from tools/tier2/tier2_pattn.py
 # (stdlib only; src/ is bundled via the spec's pathex) and uploads it
