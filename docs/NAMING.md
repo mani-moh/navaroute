@@ -23,7 +23,7 @@ lands. See the audit that motivated this doc:
 |---|---|
 | Prose `Tier 1` / `Tier 2`, code `tier1` / `tier2`, files `tier1-*` / `tier2-*` | `tier-1`, `Tier-1`, `Tier-2` |
 | Tier 1 = GitHub Realping, Tier 2 = Iran Realping (owner PC) | — |
-| Tier 2 tool: `NavaRoute Tier 2 Tester` (exe file stays `NavaRouteTier2.exe`) | `Tier 2 App`, `NavaRoute Tier 2 — Iran Tester` |
+| Tier 2 tool: `NavaRoute Tier 2 Tester` (exe file stays `NavaRouteTier2.exe`; dashboard title stays `NavaRoute Tier 2 — Iran Tester`; workflow name stays `Build Tier 2 App`) | `NavaRouteTier2` as a display name |
 | Test modes `realping`, `udp`, `udp-realping`; label `UDP then Realping` | `UDP-then-Realping` |
 
 ## Feeds — canonical pattern `<group>-<variant>`
@@ -57,16 +57,17 @@ constants describing them. `speed-100` has no `-tested` variants.
 
 ### Alias policy (Phase 2/3)
 
-The short global forms `tested.txt` / `tested-iran.txt` are aliases
-for the canonical `all-tested` / `all-tested-iran` (which do not exist
-as files). Renaming a live feed filename breaks raw links, the public
-site, the mirror page and the tier-2 app, so Phase 1 adds **no alias
-copies**: if a future change adds `all-tested[.txt]` as a copy, it must
-be added in the same PR as the publisher change (`src/tier1.py`,
-`scripts/tier1_pattn.py`, `tools/tier2/tier2_pattn.py`), the public
-site, the mirror page and the tests that pin feed names
-(`tests/test_tier1.py` `OldFeedNamesTests`, `tests/test_rebrand.py`),
-and the old name must keep working until every consumer moves.
+The short global forms `tested.txt` / `tested-iran.txt` ARE the canonical
+global names (`all-tested` / `all-tested-iran` do not exist and must never
+be introduced as filenames — see the plan doc). Renaming a live feed
+filename breaks raw links, the public site, the mirror page and the
+Tier 2 app, so Phase 1 adds **no alias copies**: if a future change ever
+adds `all-tested[.txt]` as a copy, it must be added in the same PR as the
+publisher change (`src/tier1.py`, `scripts/tier1_pattn.py`,
+`tools/tier2/tier2_pattn.py`), the public site, the mirror page and the
+tests that pin feed names (`tests/test_tier1.py` `OldFeedNamesTests`,
+`tests/test_rebrand.py`), and the old name must keep working until every
+consumer moves.
 
 ## Iran schemes — three parallel schemes, one canonical
 
@@ -133,10 +134,12 @@ invented. Use the descriptive names in prose and docs only.
 - `docs/PUBLIC-SITE.md`: Pipeline Explorer is a single self-contained
   `index.html`, not a "Vite app".
 - `TIERED-TESTING.md`: "OS dashboard" (undefined) → the public site's
-  Feeds sort.
+  Feeds sort. (Completed by the follow-up patch on this branch, 2026-12-10 —
+  it was listed here before the fix landed.)
 - Mirror page (`scripts/build_mirror_page.py`): removed the
   `speed-100-tested[-iran]` rows — those files do not exist and no
-  workflow produces them.
+  workflow produces them. (Completed by the follow-up patch on this branch,
+  2026-12-10 — same note as above.)
 
 ## Deliberately left for Phase 2/3 (and why)
 

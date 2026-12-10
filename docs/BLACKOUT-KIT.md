@@ -2,7 +2,7 @@
 
 During an internet blackout in Iran, John still needs fresh ways to
 connect. The Blackout Kit publishes **special feeds** on the
-Iranian-hosted ArvanCloud mirror (bucket `repoget`, region
+Iranian-hosted Arvan mirror (bucket `repoget`, region
 `ir-central1`) that carry new connection methods, resolver lists,
 installer files and how-to notes — encrypted, so the content is not
 detectable in transit or storage.
@@ -15,7 +15,7 @@ Telegram mining (public channels/groups + Saved Messages)
         → dedupe (content hash, never publish twice)
         → encrypt (AES-256-GCM, BK1 envelope)
         → feed-data repo (kit-1..4_base64.txt)
-        → feed-data sync (GitHub Action) + relay sync (hourly, Soar server) → ArvanCloud mirror
+        → feed-data sync (GitHub Action) + relay sync (hourly, Soar server) → Arvan mirror
         → mirror page (neutral labels) + Telegram bot /key (owner-only)
 ```
 
