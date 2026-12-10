@@ -45,7 +45,7 @@ class TestPublicMigration(unittest.TestCase):
                 encoded = path.with_name(path.stem + "_base64.txt").read_text(encoding="utf-8")
                 if FULL_SNAPSHOT:
                     self.assertTrue(base64.b64decode(encoded, validate=True).decode() == "\n".join(rows), "plain/Base64 rows differ")
-                    # Tier-1 / tier-2 variant feeds are published by the
+                    # Tier 1 / Tier 2 variant feeds are published by the
                     # tier workflows, not the aggregator, so the README
                     # stats table has no row for them; their row counts
                     # are pinned against tier1_results.json instead
@@ -101,7 +101,7 @@ class TestPublicMigration(unittest.TestCase):
         self.assertTrue(all_nodes, "accepted public pool must not be empty")
         if FULL_SNAPSHOT:
             # Cross-file subset checks only hold on complete rows.
-            # Tier-1 / tier-2 variant feeds are a point-in-time test
+            # Tier 1 / Tier 2 variant feeds are a point-in-time test
             # snapshot: they legitimately lag the latest aggregation
             # (a feed refresh drops configs the last tier run passed),
             # so their identities may no longer be in all.txt.
