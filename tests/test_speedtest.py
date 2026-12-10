@@ -176,8 +176,6 @@ class TestSpeedtestStateAndRanking(unittest.TestCase):
         for path in (
             "subs/speed-100.txt",
             "subs/speed-100_base64.txt",
-            "subs/speed-100-tested.txt",
-            "subs/speed-100-tested-iran_base64.txt",
             "data/speed_state.json",
             "data/speed_results.json",
         ):
