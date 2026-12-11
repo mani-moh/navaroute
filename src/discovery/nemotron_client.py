@@ -526,6 +526,8 @@ class NemotronClient:
             # HTTP 503 BrokenPipe discovery failures.
             cur_payload["stream"] = True
             data = json.dumps(cur_payload).encode("utf-8")
+            transport_error = ""
+            long_transport_failure = False
             for attempt in range(1, max_retries + 1):
                 with self._lock:
                     wait_s = max(0, self.min_request_interval - (time.monotonic() - self._last_request_ts)) if self._last_request_ts is not None else 0
@@ -604,18 +606,33 @@ class NemotronClient:
                     transport_only = False
                 if status != 400:
                     fallback_worthy = True
-                logger.warning("Discovery API attempt failed (provider=%s, HTTP %d, response_bytes=%d, request_bytes=%d, duration_ms=%d, transport_error=%s)", provider, status, len(body), len(data), round((time.monotonic() - request_started) * 1000.0), transport_error or "-")
+                attempt_duration = time.monotonic() - request_started
+                logger.warning("Discovery API attempt failed (provider=%s, HTTP %d, response_bytes=%d, request_bytes=%d, duration_ms=%d, transport_error=%s)", provider, status, len(body), len(data), round(attempt_duration * 1000.0), transport_error or "-")
+                # A transport failure after a long silence is per-model,
+                # not per-host: run #54 (2026-12-11) MiniMax at the
+                # 65536 cap generated for ~450s with zero bytes flushed
+                # (NVIDIA buffers its reasoning instead of streaming
+                # it) until the edge killed the idle connection, three
+                # times, and the chain aborted before any fallback got
+                # a turn. Retrying the same model repeats the same
+                # ~450s burn, so stop this model and fall through to
+                # the next one, which may stream fine.
+                if transport_error and attempt_duration >= 60:
+                    long_transport_failure = True
+                    break
                 if status not in (429, 500, 502, 503, 504) or attempt == max_retries:
                     break
                 try:
                     self._wait(attempt * (6 if status == 429 else 2))
                 except DiscoveryBudgetExceeded:
                     raise DiscoveryAPIError("Discovery API attempts failed within budget") from None
-            # Transport failure (DNS, connect, TLS, broken pipe) is per-host,
-            # not per-model: trying the next model on the same dead host wastes
-            # budget and time. Stop this provider and let _call_api try the
-            # fallback host.
-            if transport_error:
+            # A fast transport failure (DNS, connect, TLS) is per-host,
+            # not per-model: trying the next model on the same dead host
+            # wastes budget and time. Stop this provider and let
+            # _call_api try the fallback host. A long-silence transport
+            # failure is per-model (see above): fall through to the
+            # next model on this provider instead.
+            if transport_error and not long_transport_failure:
                 break
         self._last_failure_transport_only = transport_only and attempted
         self._last_failure_fallback_worthy = fallback_worthy and attempted
