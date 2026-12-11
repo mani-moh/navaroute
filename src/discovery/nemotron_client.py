@@ -234,6 +234,84 @@ def _has_usable_text(res: Any) -> bool:
     return _extract_text_content(res) is not None
 
 
+def _parse_sse_completion(body: bytes) -> Optional[dict[str, Any]]:
+    """Assemble a chat-completions result dict from an SSE stream body.
+
+    Discovery requests stream (see _call_api_on_provider): NVIDIA's edge
+    proxy drops non-streaming reasoning requests that flush no bytes for
+    ~60s, and the old 45s client timeout killed the rest mid-generation,
+    surfacing as a synthetic HTTP 503 BrokenPipe. Streaming keeps bytes
+    flowing while the model reasons. Returns None when the body is not a
+    usable stream (no data chunks, or an error chunk).
+    """
+    try:
+        text = body.decode("utf-8")
+    except UnicodeError:
+        return None
+    content_parts: list[str] = []
+    finish_reason: Any = None
+    saw_chunk = False
+    for line in text.splitlines():
+        line = line.strip()
+        if not line.startswith("data:"):
+            continue
+        data = line[5:].strip()
+        if data == "[DONE]":
+            break
+        try:
+            chunk = json.loads(data)
+        except (ValueError, RecursionError):
+            continue
+        if not isinstance(chunk, dict):
+            continue
+        if chunk.get("error"):
+            return None
+        choices = chunk.get("choices")
+        if not isinstance(choices, list) or not choices:
+            continue
+        choice = choices[0]
+        if not isinstance(choice, dict):
+            continue
+        saw_chunk = True
+        if choice.get("finish_reason") is not None:
+            finish_reason = choice["finish_reason"]
+        delta = choice.get("delta")
+        if not isinstance(delta, dict):
+            delta = choice.get("message")
+        if not isinstance(delta, dict):
+            continue
+        content = delta.get("content")
+        if isinstance(content, str):
+            content_parts.append(content)
+        elif isinstance(content, list):
+            content_parts.extend(
+                part["text"] for part in content
+                if isinstance(part, dict) and part.get("type") == "text"
+                and isinstance(part.get("text"), str)
+            )
+    if not saw_chunk:
+        return None
+    content: Optional[str] = "".join(content_parts)
+    # Reasoning spent the whole token budget: mirror the non-streaming
+    # null-content reply so the attempt retries/falls back instead of
+    # returning an empty answer (Nov 13 empty-200 handling).
+    if not content and finish_reason == "length":
+        content = None
+    return {"choices": [{"message": {"content": content},
+                          "finish_reason": finish_reason}]}
+
+
+def _parse_completion_body(body: bytes) -> Optional[dict[str, Any]]:
+    """JSON completion dict, or an SSE stream assembled into one."""
+    try:
+        result = json.loads(body)
+    except (ValueError, UnicodeError, RecursionError):
+        result = None
+    if isinstance(result, dict) and isinstance(result.get("choices"), list):
+        return result
+    return _parse_sse_completion(body)
+
+
 class DiscoveryBudgetExceeded(RuntimeError):
     """Normal cycle stop; callers checkpoint unfinished work, not a failed source."""
 
@@ -263,7 +341,13 @@ class NemotronClient:
         api_key: Optional[str] = None,
         model: Optional[str] = None,
         base_url: Optional[str] = None,
-        timeout: int = 45,
+        # Per-request ceiling. Reasoning models on the free NVIDIA
+        # endpoint routinely generate for minutes; the old 45s cap
+        # killed every attempt mid-generation (deadline-timer shutdown
+        # -> BrokenPipe, logged as a synthetic HTTP 503) once the
+        # endpoint slowed past it in Dec 2026. The cycle deadline
+        # still bounds total discovery time.
+        timeout: int = 300,
         min_request_interval: float = 0.0,
         provider: Optional[str] = None,
     ) -> None:
@@ -357,6 +441,7 @@ class NemotronClient:
         headers = {
             "Authorization": f"Bearer {api_key}",
             "Content-Type": "application/json",
+            "Accept": "text/event-stream",
             "User-Agent": "NavaRoute-Discovery/1.0",
         }
         if provider == "openrouter":
@@ -411,6 +496,14 @@ class NemotronClient:
             # already parses. Reasoning stays: they all support it.
             if cur_model in _NVIDIA_FALLBACK_MODELS:
                 cur_payload.pop("response_format", None)
+            # Stream every attempt: NVIDIA's edge proxy drops
+            # non-streaming requests that flush no bytes while a
+            # reasoning model generates (~60s idle), and a long
+            # generation outlives any short client timeout. SSE chunks
+            # keep the connection alive; _parse_completion_body
+            # reassembles the reply. This is the Dec 2026 fix for the
+            # HTTP 503 BrokenPipe discovery failures.
+            cur_payload["stream"] = True
             data = json.dumps(cur_payload).encode("utf-8")
             for attempt in range(1, max_retries + 1):
                 with self._lock:
@@ -443,14 +536,8 @@ class NemotronClient:
                 result: Any = None
                 empty_reply = False
                 if 200 <= status < 300:
-                    try:
-                        result = json.loads(body)
-                        if isinstance(result, dict):
-                            status = 200
-                        else:
-                            status = 502
-                    except (ValueError, UnicodeError, RecursionError):
-                        status = 502
+                    result = _parse_completion_body(body)
+                    status = 200 if result is not None else 502
                     # A 200 with no usable assistant text is a failed
                     # attempt, not a successful call. Real Nov 13 log:
                     # run 43469835592 died at _response_text:456 because
@@ -496,7 +583,7 @@ class NemotronClient:
                     transport_only = False
                 if status != 400:
                     fallback_worthy = True
-                logger.warning("Discovery API attempt failed (provider=%s, HTTP %d, response_bytes=%d, transport_error=%s)", provider, status, len(body), transport_error or "-")
+                logger.warning("Discovery API attempt failed (provider=%s, HTTP %d, response_bytes=%d, request_bytes=%d, duration_ms=%d, transport_error=%s)", provider, status, len(body), len(data), round((time.monotonic() - request_started) * 1000.0), transport_error or "-")
                 if status not in (429, 500, 502, 503, 504) or attempt == max_retries:
                     break
                 try:
