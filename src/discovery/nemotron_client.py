@@ -154,12 +154,17 @@ def _map_models_to_nvidia_direct(models: list[str]) -> list[str]:
     """Map OpenRouter model IDs to NVIDIA-direct IDs, preserving order.
 
     Unmapped IDs (the free router, or an explicit model override with no
-    NVIDIA-direct twin) are dropped. Returns [] when nothing maps, in
-    which case the caller must not attempt a cross-provider fallback.
+    NVIDIA-direct twin) are dropped. IDs that are already NVIDIA-direct
+    pass through unchanged, so an already-mapped chain can be mapped
+    again safely. Returns [] when nothing maps, in which case the
+    caller must not attempt a cross-provider fallback.
     """
+    direct_ids = frozenset(OPENROUTER_TO_NVIDIA_DIRECT_MODELS.values())
     mapped: list[str] = []
     for model in models:
         nvidia_id = OPENROUTER_TO_NVIDIA_DIRECT_MODELS.get(model)
+        if nvidia_id is None and model in direct_ids:
+            nvidia_id = model
         if nvidia_id is not None and nvidia_id not in mapped:
             mapped.append(nvidia_id)
     return mapped
@@ -341,13 +346,13 @@ class NemotronClient:
         api_key: Optional[str] = None,
         model: Optional[str] = None,
         base_url: Optional[str] = None,
-        # Per-request ceiling. Reasoning models on the free NVIDIA
-        # endpoint routinely generate for minutes; the old 45s cap
-        # killed every attempt mid-generation (deadline-timer shutdown
-        # -> BrokenPipe, logged as a synthetic HTTP 503) once the
-        # endpoint slowed past it in Dec 2026. The cycle deadline
-        # still bounds total discovery time.
-        timeout: int = 300,
+        # Per-request ceiling, sized for the maximum token budget
+        # below: 65536 tokens at the ~117 tok/s MiniMax showed in
+        # run #53 is ~560s of generation, plus queueing. The old 45s
+        # cap killed attempts mid-generation (deadline-timer shutdown
+        # -> BrokenPipe, logged as a synthetic HTTP 503) in Dec 2026.
+        # The cycle deadline still bounds total discovery time.
+        timeout: int = 900,
         min_request_interval: float = 0.0,
         provider: Optional[str] = None,
     ) -> None:
@@ -449,6 +454,15 @@ class NemotronClient:
             headers["X-Title"] = "NavaRoute-Discovery"
 
         primary_model = payload.get("model", self.model)
+        if provider == "nvidia":
+            # The fallback lists are OpenRouter-shaped (openrouter/free,
+            # :free IDs). Sent to NVIDIA direct unmapped they 404 in
+            # ~85ms each (run #53, 2026-12-11: MiniMax primary emptied,
+            # then every fallback 404'd). Map them to NVIDIA-direct IDs
+            # here too, not only on the OpenRouter -> NVIDIA cross-over
+            # in _call_api; the free router has no twin and is skipped.
+            primary_model = OPENROUTER_TO_NVIDIA_DIRECT_MODELS.get(primary_model, primary_model)
+            fallback_models = _map_models_to_nvidia_direct(list(fallback_models or []))
         models_to_try = [primary_model]
         for fm in (fallback_models or []):
             if fm not in models_to_try:
@@ -494,8 +508,15 @@ class NemotronClient:
             # so a response_format request would 400 and burn the attempt;
             # they return plain JSON text instead, which complete_json
             # already parses. Reasoning stays: they all support it.
-            if cur_model in _NVIDIA_FALLBACK_MODELS:
+            if cur_model in _NVIDIA_FALLBACK_MODELS or (
+                provider == "nvidia"
+                and cur_model in OPENROUTER_TO_NVIDIA_DIRECT_MODELS.values()
+            ):
                 cur_payload.pop("response_format", None)
+                if provider == "nvidia":
+                    # OpenRouter-shaped reasoning object; NVIDIA direct
+                    # does not take it.
+                    cur_payload.pop("reasoning", None)
             # Stream every attempt: NVIDIA's edge proxy drops
             # non-streaming requests that flush no bytes while a
             # reasoning model generates (~60s idle), and a long
@@ -691,12 +712,18 @@ class NemotronClient:
         # model needs headroom for the answer itself. NVIDIA documents
         # for Nemotron 3.5 Super VL that it can spend more than 2,048
         # tokens reasoning and then return empty content (finish_reason
-        # "length"); 8192 is their recommended minimum. This was the
-        # Dec 4-5 Daily Extended Discovery failure: 3x empty 200s.
+        # "length"); 8192 was their recommended minimum and fixed the
+        # Dec 4-5 empty-200 failures, but MiniMax M3.1 Flash spent all
+        # 8192 reasoning with zero content in run #53 (2026-12-11).
+        # John's call: do not restrict the agent's thinking — use the
+        # maximum budget NVIDIA's API allows (65536 for MiniMax).
+        # Streaming + the 900s timeout make a long generation
+        # survivable; the cycle deadline bounds the total. A fallback
+        # model with a lower cap 400s and the chain moves on.
         if self.provider == "openrouter":
             max_tokens = max(max_tokens, 4096)
         if self.provider == "nvidia":
-            max_tokens = max(max_tokens, 8192)
+            max_tokens = max(max_tokens, 65536)
         payload = {
             "model": self.model,
             "messages": [
@@ -789,10 +816,9 @@ class NemotronClient:
         image_url: str,
         prompt: str = "Extract all proxy configs (vless, vmess, trojan, ss, hysteria2) or subscription URLs visible in this image.",
         system_prompt: str = "You are a high-accuracy vision analysis agent for network configurations and QR codes.",
-        # 8192: NVIDIA documents that Super VL can spend more than 2,048
-        # tokens reasoning about an image before writing the answer,
-        # ending with empty content; 8192 is their recommended minimum.
-        max_tokens: int = 8192,
+        # Maximum budget, same reasoning as complete(): do not
+        # restrict the agent's thinking (run #53, 2026-12-11).
+        max_tokens: int = 65536,
     ) -> str:
         """Sends an image (downloaded to base64 data URI when possible) to Nemotron 3.5 Super VL."""
         self.last_image_outcome = "retryable"
