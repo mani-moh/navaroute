@@ -346,6 +346,39 @@ class TestOpenRouterProvider(OfflineDiscoveryTestCase):
                 client.complete("public query")
 
     @patch("src.discovery.nemotron_client.time.monotonic", return_value=0)
+    @patch("src.discovery.nemotron_client.time.sleep")
+    @patch("src.discovery.nemotron_client.fetch_bytes")
+    def test_nvidia_primary_fallbacks_use_nvidia_direct_ids(self, transport, _sleep, _clock):
+        # Run #53 (2026-12-11): NVIDIA was the primary provider, the
+        # MiniMax primary spent all 8192 tokens reasoning and returned
+        # empty content three times, and then every fallback 404'd in
+        # ~85ms because the OpenRouter-shaped fallback list
+        # (openrouter/free, :free IDs) was sent to NVIDIA direct
+        # unmapped. The mapping must apply on the primary provider too.
+        transport.side_effect = [self._null_content()] * 3 + [completion("ultra result")]
+        with patch.dict(os.environ, {"NVIDIA_API_KEY": "nvapi-synthetic", "OPENROUTER_API_KEY": ""}):
+            client = NemotronClient(model="minimaxai/minimax-m3.1-flash", provider="nvidia")
+            client.configure_cycle(max_attempts=10, deadline=30)
+            self.assertEqual(client.complete("public query"), "ultra result")
+        models = [json.loads(call.kwargs["data"])["model"] for call in transport.call_args_list]
+        self.assertEqual(models, ["minimaxai/minimax-m3.1-flash"] * 3
+                         + ["nvidia/nemotron-3-ultra-550b-a55b"])
+        self.assertFalse(any(m == "openrouter/free" or m.endswith(":free") for m in models))
+
+    def test_mapping_passes_through_nvidia_direct_ids(self):
+        # An already-mapped chain (the OpenRouter -> NVIDIA cross-over
+        # passes mapped IDs back through _call_api_on_provider) must
+        # survive being mapped again.
+        self.assertEqual(_map_models_to_nvidia_direct([
+            "nvidia/nemotron-3-ultra-550b-a55b",
+            "nvidia/nemotron-3.5-lightning:free",
+            "openrouter/free",
+        ]), [
+            "nvidia/nemotron-3-ultra-550b-a55b",
+            "nvidia/nemotron-3.5-lightning-30b-a3b",
+        ])
+
+    @patch("src.discovery.nemotron_client.time.monotonic", return_value=0)
     @patch("src.discovery.nemotron_client.fetch_bytes")
     def test_content_parts_list_is_joined(self, transport, _clock):
         parts = (200, json.dumps({"choices": [{"message": {"role": "assistant", "content": [
