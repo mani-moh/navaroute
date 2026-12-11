@@ -355,14 +355,14 @@ class TestOpenRouterProvider(OfflineDiscoveryTestCase):
         # ~85ms because the OpenRouter-shaped fallback list
         # (openrouter/free, :free IDs) was sent to NVIDIA direct
         # unmapped. The mapping must apply on the primary provider too.
-        transport.side_effect = [self._null_content()] * 3 + [completion("ultra result")]
+        transport.side_effect = [self._null_content()] * 3 + [completion("super vl result")]
         with patch.dict(os.environ, {"NVIDIA_API_KEY": "nvapi-synthetic", "OPENROUTER_API_KEY": ""}):
             client = NemotronClient(model="minimaxai/minimax-m3.1-flash", provider="nvidia")
             client.configure_cycle(max_attempts=10, deadline=30)
-            self.assertEqual(client.complete("public query"), "ultra result")
+            self.assertEqual(client.complete("public query"), "super vl result")
         models = [json.loads(call.kwargs["data"])["model"] for call in transport.call_args_list]
         self.assertEqual(models, ["minimaxai/minimax-m3.1-flash"] * 3
-                         + ["nvidia/nemotron-3-ultra-550b-a55b"])
+                         + ["nvidia/nemotron-3.5-super-vl-120b-a12b"])
         self.assertFalse(any(m == "openrouter/free" or m.endswith(":free") for m in models))
 
     @patch("src.discovery.nemotron_client.time.sleep")
@@ -383,17 +383,17 @@ class TestOpenRouterProvider(OfflineDiscoveryTestCase):
             if calls["n"] == 1:
                 clock[0] = 450.0
                 raise NetworkError("BrokenPipeError")
-            return completion("ultra result")
+            return completion("super vl result")
 
         transport.side_effect = route
         with patch("src.discovery.nemotron_client.time.monotonic", side_effect=lambda: clock[0]), \
                 patch.dict(os.environ, {"NVIDIA_API_KEY": "nvapi-synthetic", "OPENROUTER_API_KEY": ""}):
             client = NemotronClient(model="minimaxai/minimax-m3.1-flash", provider="nvidia")
             client.configure_cycle(max_attempts=10, deadline=10000)
-            self.assertEqual(client.complete("public query"), "ultra result")
+            self.assertEqual(client.complete("public query"), "super vl result")
         models = [json.loads(call.kwargs["data"])["model"] for call in transport.call_args_list]
         self.assertEqual(models, ["minimaxai/minimax-m3.1-flash",
-                                  "nvidia/nemotron-3-ultra-550b-a55b"])
+                                  "nvidia/nemotron-3.5-super-vl-120b-a12b"])
 
     def test_mapping_passes_through_nvidia_direct_ids(self):
         # An already-mapped chain (the OpenRouter -> NVIDIA cross-over
