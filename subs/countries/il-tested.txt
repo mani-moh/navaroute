@@ -1,4 +1,8 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0lsLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-10T21:31:40.129483+00:00
+# snapshot-time: 2026-12-11T11:14:53.887942+00:00
 
+vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?security=reality&sni=www.apple.com&type=tcp&flow=xtls-rprx-vision&fp=random&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&sid=a3a578ab#%5B%F0%9F%87%AE%F0%9F%87%B1%20IL%5D%20VLESS-Reality%20%7C%20src%3Aau1rxx-v2ray-b64
+vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.12.18:8443?flow=xtls-rprx-vision&fp=firefox&pbk=6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg&security=reality&sid=583da7ff2ec7efa9&sni=betmenvpn.store&type=tcp&encryption=none#%5B%F0%9F%87%AE%F0%9F%87%B1%20IL%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
+vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.12.18:8443?security=reality&type=raw&packetEncoding=xudp&sni=betmenvpn.store&fp=firefox&flow=xtls-rprx-vision&sid=583da7ff2ec7efa9&pbk=6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg#%5B%F0%9F%87%AE%F0%9F%87%B1%20IL%5D%20VLESS-Reality%20%7C%20src%3Abarabama-merged
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@196.242.10.27:443?encryption=none&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&security=reality&sid=3c32e1d148f1b29c&sni=8d3887t.nl25.h1clayd.shop&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%B1%20IL%5D%20VLESS-Reality%20%7C%20src%3Asub-4437d1843b

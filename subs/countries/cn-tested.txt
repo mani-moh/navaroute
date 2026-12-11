@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0NuLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-10T21:31:40.129483+00:00
+# snapshot-time: 2026-12-11T11:14:53.887942+00:00
 
-vless://6860a77e-bade-46f9-a014-07a9d5403e1f@116.206.93.33:443?security=reality&encryption=none&sni=www.apple.com&fp=safari&pbk=QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI&sid=9b395e284c122848&flow=xtls-rprx-vision#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
+vless://77fe9ae4-4f51-407e-bfe5-26ea32988f98@103.112.70.144:33812?encryption=none&fp=firefox&mode=gun&pbk=rOxWgsFwWoacLYnbcetINZwHBWbsQmRNj-swMUaDY2c&security=reality&serviceName=2cc6475aba20&sid=6fb688b3edeccf54&sni=fr.jetstoreapp.ru&type=grpc#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
 vless://8344360f-0349-4784-a19f-33fd92e89389@104.16.183.101:443?encryption=none&host=sync.2ml.bid&insecure=0&mode=gun&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=safari#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20VLESS-grpc%20%7C%20src%3Asub-1ab4d0e74a
