@@ -189,12 +189,15 @@ class TestNemotronClient(OfflineDiscoveryTestCase):
     def test_image_persistent_null_content_is_retryable_empty(self, transport, _sleep, _clock):
         # Null-content 200s on all vision models: analyze_image returns ""
         # with the outcome left "retryable" instead of killing the run.
+        # NVIDIA primary: the vision chain is the primary plus Nano Omni
+        # mapped to its NVIDIA-direct ID (openrouter/free is skipped),
+        # so 2 models x 3 attempts = 6 requests.
         null = (200, json.dumps({"choices": [{"message": {"role": "assistant", "content": None}}]}).encode())
         client = self.client(limit=10)
-        transport.side_effect = [(200, IMAGE)] + [null] * 9
+        transport.side_effect = [(200, IMAGE)] + [null] * 6
         self.assertEqual(client.analyze_image("https://cdn.telegram.org/public.png"), "")
         self.assertEqual(client.last_image_outcome, "retryable")
-        self.assertEqual(client.api_requests_count, 9)
+        self.assertEqual(client.api_requests_count, 6)
 
     @patch("src.discovery.nemotron_client.fetch_bytes", create=True, return_value=(200, b"not an image"))
     def test_unknown_image_format_is_not_forwarded(self, transport):
