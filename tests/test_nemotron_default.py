@@ -14,19 +14,19 @@ class TestNemotronDefault(OfflineDiscoveryTestCase):
         cases = [
             # NVIDIA is the primary provider here, so the OpenRouter-
             # shaped fallback list is mapped to NVIDIA-direct IDs:
-            # openrouter/free is skipped, Ultra :free becomes its
+            # openrouter/free is skipped, Super VL :free becomes its
             # direct ID (run #53, 2026-12-11).
             ({}, None, [
                 "stepfun-ai/step-5-preview",
-                "nvidia/nemotron-3-ultra-550b-a55b",
+                "nvidia/nemotron-3.5-super-vl-120b-a12b",
             ]),
             ({"NVIDIA_MODEL": " moonshotai/kimi-k2.6 "}, None, [
                 "moonshotai/kimi-k2.6",
-                "nvidia/nemotron-3-ultra-550b-a55b",
+                "nvidia/nemotron-3.5-super-vl-120b-a12b",
             ]),
             ({"NVIDIA_MODEL": "moonshotai/kimi-k2.6"}, "mistralai/mistral-large-4-1t-a52b", [
                 "mistralai/mistral-large-4-1t-a52b",
-                "nvidia/nemotron-3-ultra-550b-a55b",
+                "nvidia/nemotron-3.5-super-vl-120b-a12b",
             ]),
         ]
         for environment, model, expected in cases:
@@ -69,7 +69,7 @@ class TestNemotronDefault(OfflineDiscoveryTestCase):
         self.assertEqual(client.complete("public query"), "public result")
         text_payloads = [json.loads(call.kwargs["data"]) for call in transport.call_args_list]
         self.assertEqual([p["model"] for p in text_payloads],
-                         ["stepfun-ai/step-5-preview", "nvidia/nemotron-3-ultra-550b-a55b"])
+                         ["stepfun-ai/step-5-preview", "nvidia/nemotron-3.5-super-vl-120b-a12b"])
         self.assertEqual(text_payloads[0]["reasoning_effort"], "high")
         self.assertNotIn("reasoning_effort", text_payloads[1])
 
@@ -79,7 +79,7 @@ class TestNemotronDefault(OfflineDiscoveryTestCase):
         image_payloads = [json.loads(call.kwargs["data"]) for call in transport.call_args_list[1:]]
         self.assertEqual([p["model"] for p in image_payloads],
                          ["stepfun-ai/step-5-preview",
-                          "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"])
+                          "nvidia/nemotron-3.5-super-vl-120b-a12b"])
         self.assertEqual(image_payloads[0]["reasoning_effort"], "high")
         self.assertNotIn("reasoning_effort", image_payloads[1])
 
