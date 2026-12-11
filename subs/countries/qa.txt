@@ -1,10 +1,10 @@
 #profile-title: base64:TmF2YVJvdXRlIFFBIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-10T13:33:32.429473+00:00
+# snapshot-time: 2026-12-11T09:02:49.035763+00:00
 
 vless://0033fda5-029e-4de3-acea-3bd45a1912e2@156.244.41.221:443?encryption=none&security=reality&flow=xtls-rprx-vision&type=tcp&sni=aws.amazon.com&pbk=K195x6sAmXL2K_9fSwMsPR8uqYF7UISl1ehaTjNhEz0&fp=chrome#%5B%F0%9F%87%B6%F0%9F%87%A6%20QA%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
 vless://bd82d5e7-4395-40e1-b34e-2974eb0c8555@34.18.31.5:443?security=reality&type=tcp&sni=www.cloudflare.com&fp=chrome&sid=9c8748aa3f7d4219&pbk=ZRWl48Ahw4vlnPSTMkNs6xcCEDd9Qq4AsChUp-mg7A4&encryption=none#%5B%F0%9F%87%B6%F0%9F%87%A6%20QA%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
-vless://8978817f-c04f-44d1-9fee-1215a9736091@edge1.sepporated.com:443?security=tls&type=ws&headerType=&path=%2Fws&host=doh.sepporated.com&sni=doh.sepporated.com&fp=firefox&alpn=http%2F1.1#%5B%F0%9F%87%B6%F0%9F%87%A6%20QA%5D%20VLESS-ws%20%7C%20src%3Asub-660b258b53
+vless://8978817f-c04f-44d1-9fee-1215a9736091@edge1.sepporated.com:443?security=tls&type=ws&headerType=&path=%2Fws&host=doh.sepporated.com&sni=doh.sepporated.com&fp=firefox&alpn=http%2F1.1#%5B%F0%9F%87%B6%F0%9F%87%A6%20QA%5D%20VLESS-ws%20%7C%20src%3Atg-ffreecoffee
 vless://bd82d5e7-4395-40e1-b34e-2974eb0c8555@34.18.222.19:443?security=reality&pbk=ZRWl48Ahw4vlnPSTMkNs6xcCEDd9Qq4AsChUp-mg7A4&sid=9c8748aa3f7d4219&fp=chrome&sni=www.cloudflare.com&type=tcp&headerType=none&host=www.cloudflare.com&path=%2F#%5B%F0%9F%87%B6%F0%9F%87%A6%20QA%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpCb2cwRUxtTU05RFN4RGRR@20.21.186.71:443#%5B%F0%9F%87%B6%F0%9F%87%A6%20QA%5D%20SS%20%7C%20src%3Asub-e3db3bf16c
 vless://b6f775c2-70fd-4247-8d12-82cac46fdd50@34.18.212.19:443?type=tcp&encryption=none&flow=&sni=www.cloudflare.com&fp=chrome&security=reality&pbk=tT6wEOh8ASizQYNRb51QdDlxAksSJbEaBnbQBajc6SQ&sid=c5426331173ca15c&path=%2F#%5B%F0%9F%87%B6%F0%9F%87%A6%20QA%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177

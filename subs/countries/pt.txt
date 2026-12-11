@@ -1,7 +1,8 @@
 #profile-title: base64:TmF2YVJvdXRlIFBUIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-10T13:33:32.429473+00:00
+# snapshot-time: 2026-12-11T09:02:49.035763+00:00
 
+vless://de02bfef-0033-45f7-88a9-80528bc3d826@177.3.211.18:7443?flow=xtls-rprx-vision&fp=firefox&pbk=kzhPwgKmXTIwn9kd3tMnqYnfUAVGmybuXgkRFktcrjE&security=reality&sid=2eed55aa231b90bd&sni=twitch.tv&type=raw#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20VLESS-Reality%20%7C%20src%3Aluxxuria-speed-tested%20%7C%20194ms
 ss://YWVzLTEyOC1nY206MzBlOWM3YWEtZDg2ZC00ZjBkLWEwZDYtOWQwZGRmM2Y1ZTQy@ruot.ayucloudservices.nl:35014#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20SS%20%7C%20src%3Agfpcom-ss
 vless://ba1fc4fe-c5a5-4ad3-b4e2-f02ecffd992e@141.227.176.48:10227?mode=gun&security=none&encryption=none&authority=&type=grpc&serviceName=ZEDMODEON-ZEDMODEON-ZEDMODEON-bia-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON-ZEDMODEON#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20VLESS-grpc%20%7C%20src%3Aelf2017spring-configshub
 ss://YWVzLTI1Ni1nY206c3V1Y1NlVkxtdDZQUUtBUDc3TnRHdzl4@91.250.240.148:49339#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20SS%20%7C%20src%3Afarid-karimi-mixed-iran
