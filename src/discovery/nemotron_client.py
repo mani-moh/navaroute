@@ -101,22 +101,27 @@ APPROVED_BASE_URLS = {
     "openrouter": DEFAULT_OPENROUTER_BASE_URL,
 }
 # NVIDIA :free fallbacks, tried after the free router, best to worst.
+# Super VL first per John's call (2026-12-11): it is the fallback when
+# the MiniMax primary drops. It is a vision-language model, so it
+# heads both chains. On OpenRouter it is also the default primary, so
+# the chain dedupe drops it there and those chains are unchanged.
 # Ranked 2026-11-14 with the deterministic daily selector's own scoring
 # (workspace scripts/select_openrouter_model.py) over the live OpenRouter
 # catalog + the independent tracker (all three answered 7/7 days):
 #   text jobs (no vision bonus): Ultra 550B 109.4 > Nano Omni 85.0 >
 #   Lightning 76.0 — Ultra first (reasoning_effort, 1M context), then
 #   Nano Omni (30B, fastest at 0.8s median), then Lightning (1M context).
-# Vision jobs: only Nano Omni takes image input among NVIDIA :free
-# models, so it is the only NVIDIA vision fallback. The router stays
-# first in both lists: it filters for the features the request needs
-# (e.g. image understanding, structured outputs).
+# Vision jobs: Super VL and Nano Omni take image input. The router
+# stays first in both lists: it filters for the features the request
+# needs (e.g. image understanding, structured outputs).
 NVIDIA_TEXT_FALLBACK_MODELS = [
+    "nvidia/nemotron-3.5-super-vl:free",
     "nvidia/nemotron-3-ultra-550b-a55b:free",
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
     "nvidia/nemotron-3.5-lightning:free",
 ]
 NVIDIA_VISION_FALLBACK_MODELS = [
+    "nvidia/nemotron-3.5-super-vl:free",
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
 ]
 VISION_FALLBACK_MODELS = [
