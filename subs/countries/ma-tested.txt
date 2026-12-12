@@ -1,4 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL01hLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-11T11:14:53.887942+00:00
+# snapshot-time: 2026-12-12T04:40:44.415580+00:00
 
+vless://619266a9-9278-4727-8608-e6927b3d4afc@66.81.247.6:2096?encryption=none&fp=chrome&host=Mp4HRxZWokFDt8e5z9.7GDi7bdlmm.WoRKerS.DEv&path=%2F&pcs=66885F844F3E1BB9211E0EF78D4DD3BE3BD295A78457CF88FB16A56AE3472981&security=tls&sni=Mp4HRxZWokFDt8e5z9.7GDi7bdlmm.WoRKerS.DEv&type=ws#%5B%F0%9F%87%B2%F0%9F%87%A6%20MA%5D%20VLESS-ws%20%7C%20src%3Asub-0f67e9280e

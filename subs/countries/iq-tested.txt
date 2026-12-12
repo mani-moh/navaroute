@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0lxLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-11T11:14:53.887942+00:00
+# snapshot-time: 2026-12-12T04:40:44.415580+00:00
 
 vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@81.90.25.216:443?flow=xtls-rprx-vision&security=reality&sni=gm2.cdnbeelinebp.space&fp=firefox&pbk=Zt0h6JXTBSsDwgl1duhGNc3q6tpE1IVYbJcThjTN9gY&sid=072e288e84e5dd58#%5B%F0%9F%87%AE%F0%9F%87%B6%20IQ%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran

@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1B0LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-11T11:14:53.887942+00:00
+# snapshot-time: 2026-12-12T04:40:44.415580+00:00
 
 vless://de02bfef-0033-45f7-88a9-80528bc3d826@177.3.211.18:7443?flow=xtls-rprx-vision&fp=firefox&pbk=kzhPwgKmXTIwn9kd3tMnqYnfUAVGmybuXgkRFktcrjE&security=reality&sid=2eed55aa231b90bd&sni=twitch.tv&type=raw#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20VLESS-Reality%20%7C%20src%3Aluxxuria-speed-tested%20%7C%20194ms

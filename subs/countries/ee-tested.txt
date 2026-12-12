@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0VlLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-11T11:14:53.887942+00:00
+# snapshot-time: 2026-12-12T04:40:44.415580+00:00
 
 vless://f7e79ddc-5bf0-4bc3-9506-0120bdca37a2@141.0.187.228:11443?security=reality&encryption=none&pbk=GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=141.0.187.228&sid=26ca0f0ba115925d#%5B%F0%9F%87%AA%F0%9F%87%AA%20EE%5D%20VLESS-Reality%20%7C%20src%3Alalatinahub-mineral
 vless://50414e45-4c5f-5a45-5553-02f655f579ee@172.67.177.146:8443?host=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F02f655f579ee&security=tls&sni=swzwi9e2ucjs.ofkqzf-g24wjgkhd31.workers.dev&type=ws&fp=edge#%5B%F0%9F%87%AA%F0%9F%87%AA%20EE%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs

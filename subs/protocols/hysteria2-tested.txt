@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgUHJvdG9jb2xzL0h5c3RlcmlhMi1UZXN0ZWQgKFBhdHRuIFJlYWxwaW5nKQ==
 #profile-update-interval: 2
-# snapshot-time: 2026-12-11T11:14:53.887942+00:00
+# snapshot-time: 2026-12-12T04:40:44.415580+00:00
 
 hysteria2://ed27e986-9002-4e0a-aa2a-4e278afa4ebc@84.32.54.215:443?sni=hy-us-102-154.w-mebel.pro&alpn=h3#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Asub-b7872b1678
 hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443?alpn=h3&fp=firefox&sni=img.chesslore.wiki#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
@@ -48,6 +48,7 @@ hysteria2://ad34d129-3ba6-4c2b-a3d4-b0c05a05bca7@150.251.142.35:8443?sni=speedte
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@48.102.202.77:443?sni=nl-reserv.alderfield.apruxdomain.xyz#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
 hysteria2://h_JYIv3UPQtWnndOyzshsUNJ@cn2.jp.fastline0927.com:443?sni=cn2.jp.fastline0927.com#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Abarabama-merged
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?sni=mother-earth.fyi&insecure=0#%5B%F0%9F%87%A6%F0%9F%87%AA%20AE%5D%20Hysteria2%20%7C%20src%3Alalatinahub-mineral
+hysteria2://FuxeHy2_2026Pass@38.207.136.9:443?sni=jp.fuxe-source.top#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Aigareck-ss-all
 hysteria2://Cqx5aT9Zux@185.200.199.179:54706?insecure=1#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Alalatinahub-mineral
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?insecure=0&sni=promo.betust.net#%5B%F0%9F%87%B8%F0%9F%87%AA%20SE%5D%20Hysteria2%20%7C%20src%3Aautomergepublicnodes-list
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?headerType=none&encryption=none&sni=dc1.evilnet.lat#%5Bsource-claimed%5D%20%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3A4n0nymou3-all
@@ -86,11 +87,14 @@ hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22
 hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.59:443?insecure=0&sni=proxy.oneokser.com#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Asub-1a13b863d6
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443?sni=dc1.evilnet.lat&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Aheliataromi-confighub-mixed
 hysteria2://%2FePbb0p3SYbaNNNHIaV%2Bf9jineCeAv0h@151.244.72.56:8444?obfs=salamander&obfs-password=sKt8jyHeuoAfPlYZqNqULtZAknPZatHF&sni=n-eu-kdcs.cedarloopsync.com&path=%2F#%5B%F0%9F%87%A9%F0%9F%87%AA%20DE%5D%20Hysteria2%20%7C%20src%3Abarry-far-all
+hysteria2://00e78e31-8898-4bb9-a772-98338e9721c5@153.52.144.32:443?sni=netherlands.b240i4.apruxdomain.site#%5B%F0%9F%87%B3%F0%9F%87%B1%20NL%5D%20Hysteria2%20%7C%20src%3Alalatinahub-mineral
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=se-reserv.alderfield.apruxdomain.xyz#%5Bsource-claimed%5D%20%5B%F0%9F%87%B8%F0%9F%87%AA%20SE%5D%20Hysteria2%20%7C%20src%3A4n0nymou3-all
 hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?insecure=1&sni=docs.blog-forme.ru#%5Bsource-claimed%5D%20%5B%F0%9F%87%B3%F0%9F%87%B1%20NL%5D%20Hysteria2%20%7C%20src%3A0xradikal-all
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Aautomergepublicnodes-list
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@132.243.167.204:443?insecure=1&sni=ch.alderfield.apruxdomain.xyz#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20Hysteria2%20%7C%20src%3Asub-1df06b94c6
 hysteria2://26a4d668-904e-4fe9-874c-66860c593549@pl-reserv.alderfield.apruxdomain.xyz:443?sni=pl-reserv.alderfield.apruxdomain.xyz&path=%2F#%5B%F0%9F%87%B5%F0%9F%87%B1%20PL%5D%20Hysteria2%20%7C%20src%3Asub-1df06b94c6
+hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?sni=fr3.umarketvpn.pro&fp=firefox&alpn=h3#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20Hysteria2%20%7C%20src%3Aigareck-ss-all
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?insecure=1&sni=mother-earth.fyi#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Abarabama-merged
 hysteria2://1028c3c4285a.ba256f2ad3bf32bb@201.24.112.77:500?alpn=h3&obfs=salamander&obfs-password=03746726cde807abcdd8a9ec7865afab&sni=hy2.milyvpn.com#%5B%F0%9F%87%A7%F0%9F%87%B7%20BR%5D%20Hysteria2%20%7C%20src%3Asub-1ab4d0e74a
 hysteria2://1028c3c4285a.ba256f2ad3bf32bb@201.24.112.77:500?obfs=salamander&obfs-password=03746726cde807abcdd8a9ec7865afab&sni=hy2.milyvpn.com#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
 hysteria2://psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY@49.12.106.247:8443?obfs=salamander&obfs-password=bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI&sni=49.12.106.247#%5B%F0%9F%87%A9%F0%9F%87%AA%20DE%5D%20Hysteria2%20%7C%20src%3Abarabama-merged
@@ -99,7 +103,11 @@ hysteria2://trial_8347589144.-2CLvTX2Bkp3nq9EchamMGqo@77.232.135.19:443?pinSHA25
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.190:13337?insecure=1&sni=mother-earth.fyi#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Asub-752ecfaa9c
 hysteria2://KeEPe6sQMHPMhcquOfu2x0nDArSinU2N@31.76.21.209:443?sni=pine60.gazette.help&alpn=h3#%5B%F0%9F%87%AB%F0%9F%87%AE%20FI%5D%20Hysteria2%20%7C%20src%3Asub-1924222fbd
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.57:13337?sni=mother-earth.fyi&insecure=0#%5B%F0%9F%87%A6%F0%9F%87%AA%20AE%5D%20Hysteria2%20%7C%20src%3Alalatinahub-mineral
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.146:13337?insecure=1&security=tls&sni=off&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Av2freehub-sub
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.146:13337?insecure=1&sni=mother-earth.fyi#%5B%F0%9F%87%A6%F0%9F%87%AA%20AE%5D%20Hysteria2%20%7C%20src%3Asub-752ecfaa9c
 hysteria2://a4b069f8-c87a-424a-a196-46743963f06c@89.40.70.197:443?sni=big2.cf-data-sync.ru&path=%2F#%5B%F0%9F%87%B3%F0%9F%87%B1%20NL%5D%20Hysteria2%20%7C%20src%3Asub-200586a70c
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?insecure=0&sni=app.streamru30.net#%5B%F0%9F%87%B8%F0%9F%87%AC%20SG%5D%20Hysteria2%20%7C%20src%3Asub-1a13b863d6
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?security=tls&sni=app.streamru30.net#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Av2freehub-sub
 hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@5.175.236.195:14443?sni=top8hs.online#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
 hysteria2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@48.102.130.17:443?sni=de2.substituteme.space&path=%2F#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Hysteria2%20%7C%20src%3Aheliataromi-confighub-mixed
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?security=tls&insecure=0&sni=mother-earth.fyi#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Anemotron-vision-ocr
@@ -124,11 +132,14 @@ hysteria2://7e3b4184-f063-4625-8686-9f7ff82818b5@168.113.142.28:443?sni=nl.chick
 hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@168.113.142.28:443?sni=nl.chick-chirik.com#%5B%F0%9F%87%AA%F0%9F%87%AA%20EE%5D%20Hysteria2%20%7C%20src%3Asub-0412351d9b
 hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@168.113.142.28:443?sni=nl.chick-chirik.com&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
 hysteria2://9f1c560b-441f-40a4-a5fd-14b81b53838e@72.5.43.195:443?insecure=0&sni=buch-3.turbo-tunnel.com#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
+hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124.21freedom.net&security=tls#%5B%F0%9F%87%B7%F0%9F%87%BA%20RU%5D%20Hysteria2%20%7C%20src%3Abarabama-merged
+hysteria2://41edb44c8e@103.88.243.142:11592?sni=103.88.243.142#%5B%F0%9F%87%B7%F0%9F%87%BA%20RU%5D%20Hysteria2%20%7C%20src%3Afree18-v
 hysteria2://d6e1207c-f41a-11ef-9495-f23c91cfbbc9@8175bce5-tmm5c0-tzzpok-1sllg.nw4.hyhuawei.com:443?insecure=1&sni=8175bce5-tmm5c0-tzzpok-1sllg.nw4.hyhuawei.com#%5B%F0%9F%87%AD%F0%9F%87%B0%20HK%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
 hysteria2://a4b069f8-c87a-424a-a196-46743963f06c@big2.cf-data-sync.ru:443?sni=big2.cf-data-sync.ru#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Asub-12241815ab
 hysteria2://8f25ca56-090e-4a74-b7cd-89222a0bdfb0@141.98.164.131:443?sni=media.embrofree.org#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
 hysteria2://trial_8347589144.-2CLvTX2Bkp3nq9EchamMGqo@5.35.127.110:443?pinSHA256=764e694309cb4d49686982e468956246df6c6b2ec99b4faa6f3750591ec169db&sni=www.samsung.com&alpn=h3&path=%2F#%5B%F0%9F%87%B7%F0%9F%87%BA%20RU%5D%20Hysteria2%20%7C%20src%3Asub-1ab4d0e74a
 hysteria2://trial_8347589144.-2CLvTX2Bkp3nq9EchamMGqo@5.35.127.110:443?sni=www.samsung.com&pinSHA256=764e694309cb4d49686982e468956246df6c6b2ec99b4faa6f3750591ec169db#%5B%F0%9F%87%B7%F0%9F%87%BA%20RU%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
+hysteria2://BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA@hy2.u-xo.ru:25443?insecure=0&sni=hy2.u-xo.ru#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Asub-1a13b863d6
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@48.102.142.245:443?insecure=1&sni=fi-reserv.alderfield.apruxdomain.xyz#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Hysteria2%20%7C%20src%3Asub-1df06b94c6
 hysteria2://d088405a-7e24-48c7-851d-5a4b48aa9e2e@asb.arlozhang.qzz.io:34473?insecure=1&sni=asb.arlozhang.qzz.io#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Alalatinahub-mineral
 hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@ee.chick-chirik.com:443?sni=nl.chick-chirik.com#%5B%F0%9F%87%B7%F0%9F%87%BA%20RU%5D%20Hysteria2%20%7C%20src%3A0xradikal-all
@@ -144,4 +155,5 @@ hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@fi3.nihaoschool.space:443?sni=f
 hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.52.178:443?sni=fi3.nihaoschool.space&fp=firefox#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Hysteria2%20%7C%20src%3Asub-1ab4d0e74a
 hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.52.178:443?sni=fi3.nihaoschool.space&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Aigareck-ss-all
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net#%5Bsource-claimed%5D%20%5B%F0%9F%87%B8%F0%9F%87%AC%20SG%5D%20Hysteria2%20%7C%20src%3A0xradikal-all
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?sni=www.godotengine.org&pinSHA256=70%3A11%3AD3%3AD0%3AD2%3AD1%3AF2%3A28%3A54%3A4F%3AFD%3A92%3AC1%3A4F%3A0D%3AC4%3AD0%3A11%3AA1%3AA3%3A68%3A2D%3A85%3AA7%3A1B%3A91%3A3D%3A16%3A1F%3AD4%3A1A%3A61#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3A0xradikal-all
 hysteria2://96c05d38-f509-4968-8970-4a11918983ec@201.58.182.202:443?sni=nl.alderfield.apruxdomain.xyz&alpn=h3#%5B%F0%9F%8C%90%20XX%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
