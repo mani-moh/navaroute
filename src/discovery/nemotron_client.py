@@ -513,10 +513,16 @@ class NemotronClient:
             # so a response_format request would 400 and burn the attempt;
             # they return plain JSON text instead, which complete_json
             # already parses. Reasoning stays: they all support it.
-            if cur_model in _NVIDIA_FALLBACK_MODELS or (
-                provider == "nvidia"
-                and cur_model in OPENROUTER_TO_NVIDIA_DIRECT_MODELS.values()
-            ):
+            # Super VL is both the OpenRouter primary and the first
+            # fallback; as primary it keeps response_format (the Dec 7
+            # passing behaviour), stripping applies to true fallbacks.
+            if (
+                cur_model in _NVIDIA_FALLBACK_MODELS
+                or (
+                    provider == "nvidia"
+                    and cur_model in OPENROUTER_TO_NVIDIA_DIRECT_MODELS.values()
+                )
+            ) and not (provider == "openrouter" and cur_model == primary_model):
                 cur_payload.pop("response_format", None)
                 if provider == "nvidia":
                     # OpenRouter-shaped reasoning object; NVIDIA direct
