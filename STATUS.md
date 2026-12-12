@@ -1,25 +1,25 @@
 # NavaRoute Upstream Sources Status
 
-Snapshot time: 2026-12-12T20:35:53.402891+00:00
-Socket healthcheck ran: true; reachable: 847 (not credential verified).
+Snapshot time: 2026-12-12T21:47:50.655861+00:00
+Socket healthcheck ran: true; reachable: 865 (not credential verified).
 
 | Metric | Count |
 |---|---:|
 | Configured Sources | 574 |
-| Fetch-successful Sources | 526 |
-| Sources Yielding Usable Nodes | 495 |
-| Raw Extracted Nodes | 944749 |
-| Accepted Public Nodes | 220194 |
-| Socket Reachable Nodes | 847 |
+| Fetch-successful Sources | 527 |
+| Sources Yielding Usable Nodes | 496 |
+| Raw Extracted Nodes | 975630 |
+| Accepted Public Nodes | 220274 |
+| Socket Reachable Nodes | 865 |
 
 | Source | Fetch | Raw | Unique | Error |
 |---|---|---:|---:|---|
-| 0xradikal-all | OK | 9667 | 9647 | - |
-| 0xradikal-top100 | OK | 88 | 88 | - |
-| 0xradikal-verified | OK | 823 | 823 | - |
-| 0xradikal-verified-b64 | OK | 823 | 823 | - |
-| 4n0nymou3-all | OK | 347 | 347 | - |
-| 4n0nymou3-tested | OK | 347 | 347 | - |
+| 0xradikal-all | OK | 9673 | 9654 | - |
+| 0xradikal-top100 | OK | 89 | 89 | - |
+| 0xradikal-verified | OK | 953 | 953 | - |
+| 0xradikal-verified-b64 | OK | 1020 | 1020 | - |
+| 4n0nymou3-all | OK | 371 | 371 | - |
+| 4n0nymou3-tested | OK | 371 | 371 | - |
 | alirewa-config | OK | 1405 | 1400 | - |
 | alirewa-sub1-b64 | OK | 100 | 100 | - |
 | alirzza9-configshub-all | OK | 50 | 49 | - |
@@ -27,7 +27,7 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | andrejewild-sub | OK | 20 | 18 | - |
 | argh73-sub475 | OK | 247 | 208 | - |
 | arshiacomplus-extractor | OK | 331 | 330 | - |
-| au1rxx-v2ray-b64 | OK | 1718 | 1463 | - |
+| au1rxx-v2ray-b64 | OK | 1710 | 1466 | - |
 | automergepublicnodes-list | OK | 301 | 301 | - |
 | awesome-vpn-all | OK | 13 | 13 | - |
 | barabama-merged | OK | 1120 | 1105 | - |
@@ -72,12 +72,12 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | lalatinahub-mineral | OK | 13690 | 13660 | - |
 | leon406-subcrawler-vless | OK | 20506 | 20506 | - |
 | lorenzazy7kenyon-v2ray-base64 | OK | 515 | 514 | - |
-| luxxuria-speed-tested | OK | 14 | 14 | - |
+| luxxuria-speed-tested | OK | 27 | 27 | - |
 | mahankenway-freedom | OK | 618 | 597 | - |
 | mahdi0024-proxycollector | OK | 0 | 0 | - |
 | mahdibland-eternity | OK | 151 | 151 | - |
 | mahsanet-frag-json | OK | 0 | 0 | - |
-| mahsanet-mci | OK | 30 | 30 | - |
+| mahsanet-mci | OK | 29 | 28 | - |
 | mahsanet-mtn | OK | 30 | 29 | - |
 | masir-sefid | OK | 2 | 1 | - |
 | matinghanbari-all | OK | 3083 | 3062 | - |
@@ -106,25 +106,25 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | pasimand-config | OK | 5910 | 5274 | - |
 | patterniha-free | OK | 537 | 537 | - |
 | patterniha-serverless | OK | 0 | 0 | - |
-| pawdroid-free-servers | OK | 6 | 6 | - |
-| pawdroid-sub-en | OK | 19 | 19 | - |
+| pawdroid-free-servers | OK | 8 | 8 | - |
+| pawdroid-sub-en | OK | 20 | 20 | - |
 | peasoft-nomorewalls | OK | 298 | 298 | - |
 | peweza-publicsub | OK | 75 | 68 | - |
 | prominbro-212 | OK | 50 | 28 | - |
 | pulseconfigs-top5-iran | OK | 5 | 5 | - |
 | pulseconfigs-verified-b64 | OK | 124 | 124 | - |
 | ripaojiedian-freenode | OK | 6 | 6 | - |
-| roosterkid-openproxylist | OK | 107 | 107 | - |
+| roosterkid-openproxylist | OK | 128 | 128 | - |
 | sbornik-trojan-001 | OK | 751 | 751 | - |
 | shabane-merged | OK | 24111 | 14062 | - |
 | shadowexception-vpn | OK | 141 | 134 | - |
 | shima800-alwaysconnected | OK | 68 | 66 | - |
 | snakem982-v2ray | OK | 51 | 51 | - |
 | snsub-best59-b64 | OK | 59 | 56 | - |
-| solispirit-all | OK | 12071 | 11732 | - |
-| sub-005a0e2b44 | OK | 6091 | 6085 | - |
+| solispirit-all | OK | 12081 | 11742 | - |
+| sub-005a0e2b44 | OK | 6074 | 6069 | - |
 | sub-0139ad59c4 | OK | 175 | 152 | - |
-| sub-01d2ed6974 | OK | 5078 | 5009 | - |
+| sub-01d2ed6974 | OK | 5085 | 5015 | - |
 | sub-02f36a4da7 | OK | 355 | 322 | - |
 | sub-034e94e168 | OK | 29930 | 15235 | - |
 | sub-03ca3c5fbd | OK | 0 | 0 | - |
@@ -144,9 +144,9 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-131ec00f84 | FAIL | 0 | 0 | Fetch failed |
 | sub-13862f4b4c | OK | 635 | 635 | - |
 | sub-1393bfcd5a | OK | 177 | 177 | - |
-| sub-13cfdad6fc | OK | 211 | 210 | - |
+| sub-13cfdad6fc | OK | 215 | 214 | - |
 | sub-14f200b3ed | OK | 121 | 121 | - |
-| sub-16270a9f54 | OK | 370 | 370 | - |
+| sub-16270a9f54 | OK | 456 | 456 | - |
 | sub-175d8dd145 | OK | 4436 | 4241 | - |
 | sub-178543dc36 | OK | 11 | 11 | - |
 | sub-17dd50c02c | OK | 114 | 96 | - |
@@ -160,7 +160,7 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-1ab4d0e74a | OK | 2975 | 2388 | - |
 | sub-1afe60a681 | OK | 515 | 458 | - |
 | sub-1b84f85b29 | OK | 22 | 22 | - |
-| sub-1bd0757be5 | OK | 370 | 370 | - |
+| sub-1bd0757be5 | OK | 456 | 456 | - |
 | sub-1c4e8c8bb3 | OK | 1021 | 1004 | - |
 | sub-1caff87ee5 | OK | 550 | 550 | - |
 | sub-1da795002d | OK | 772 | 722 | - |
@@ -181,13 +181,13 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-28d7b76455 | OK | 4 | 4 | - |
 | sub-29c458dfa6 | OK | 69 | 57 | - |
 | sub-2aaecd5c75 | OK | 99 | 98 | - |
-| sub-2bb498cd95 | OK | 6091 | 6085 | - |
+| sub-2bb498cd95 | OK | 6074 | 6069 | - |
 | sub-2be0ee54c2 | FAIL | 0 | 0 | Fetch failed |
 | sub-2d73dec8b5 | OK | 29 | 25 | - |
 | sub-2d96c803f2 | OK | 1 | 1 | - |
-| sub-2f656bdcfb | OK | 800 | 789 | - |
+| sub-2f656bdcfb | OK | 802 | 791 | - |
 | sub-30591d917e | OK | 21 | 21 | - |
-| sub-315c6ed664 | OK | 9667 | 9647 | - |
+| sub-315c6ed664 | OK | 9673 | 9654 | - |
 | sub-3214a1813d | OK | 6002 | 5412 | - |
 | sub-3407bb73b3 | OK | 109 | 104 | - |
 | sub-35bba1c389 | OK | 100 | 100 | - |
@@ -200,13 +200,13 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-3abd52de5c | OK | 100 | 100 | - |
 | sub-3af04e073f | OK | 122 | 94 | - |
 | sub-3c13adbffe | OK | 477 | 474 | - |
-| sub-3d14def1fc | OK | 1285 | 1082 | - |
+| sub-3d14def1fc | OK | 1158 | 1006 | - |
 | sub-3d548668ef | OK | 55 | 55 | - |
 | sub-3d91c6fd07 | OK | 248 | 248 | - |
 | sub-3d9f4dd5d5 | OK | 64 | 64 | - |
 | sub-3dd5c31320 | OK | 550 | 429 | - |
 | sub-3e1e4bf9c8 | OK | 20 | 11 | - |
-| sub-3fefad4765 | OK | 198 | 192 | - |
+| sub-3fefad4765 | OK | 193 | 188 | - |
 | sub-40e17e3ca9 | FAIL | 0 | 0 | Fetch failed |
 | sub-41258bc13d | OK | 10802 | 5340 | - |
 | sub-42245810b7 | OK | 1100 | 1088 | - |
@@ -214,17 +214,17 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-42f8f38c4c | OK | 20 | 17 | - |
 | sub-43725bb030 | OK | 5 | 5 | - |
 | sub-4437d1843b | OK | 191 | 183 | - |
-| sub-44501fb22e | OK | 197 | 197 | - |
+| sub-44501fb22e | OK | 198 | 198 | - |
 | sub-44b9f6e67e | FAIL | 0 | 0 | Fetch failed |
 | sub-4602e51dd5 | OK | 163 | 163 | - |
 | sub-46a194ca2a | OK | 4241 | 4053 | - |
 | sub-46ef5ea520 | FAIL | 0 | 0 | Fetch failed |
 | sub-4720dc9ee3 | FAIL | 0 | 0 | Fetch failed |
-| sub-497733babb | OK | 800 | 789 | - |
+| sub-497733babb | OK | 802 | 791 | - |
 | sub-49e5b8ae9b | OK | 11112 | 5444 | - |
 | sub-4afe05d07a | OK | 331 | 330 | - |
 | sub-4c90398a42 | FAIL | 0 | 0 | Fetch failed |
-| sub-4c9ca8c4cf | OK | 108 | 108 | - |
+| sub-4c9ca8c4cf | OK | 129 | 129 | - |
 | sub-4cb8b7a891 | FAIL | 0 | 0 | Fetch failed |
 | sub-4d273a79ba | FAIL | 0 | 0 | Fetch failed |
 | sub-4d79bab52e | OK | 32 | 32 | - |
@@ -232,7 +232,7 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-4e6407a342 | OK | 831 | 828 | - |
 | sub-4f51698c38 | FAIL | 0 | 0 | Fetch failed |
 | sub-50c4c93280 | OK | 4506 | 4490 | - |
-| sub-51b7406fd4 | OK | 71 | 71 | - |
+| sub-51b7406fd4 | OK | 84 | 84 | - |
 | sub-537582be5b | OK | 220 | 114 | - |
 | sub-5383469830 | OK | 46 | 46 | - |
 | sub-53ae369f81 | OK | 243 | 242 | - |
@@ -240,7 +240,7 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-5501188852 | OK | 600 | 600 | - |
 | sub-55025f9498 | OK | 550 | 550 | - |
 | sub-5576707323 | OK | 6 | 6 | - |
-| sub-55d02aa879 | OK | 3757 | 3755 | - |
+| sub-55d02aa879 | OK | 3739 | 3737 | - |
 | sub-564f773ce5 | OK | 8 | 8 | - |
 | sub-56c010bfa2 | FAIL | 0 | 0 | Fetch failed |
 | sub-56dfd72e36 | OK | 29 | 29 | - |
@@ -251,7 +251,7 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-5c4c418433 | OK | 987 | 707 | - |
 | sub-5c745345ce | OK | 204 | 198 | - |
 | sub-5f5a1a7bee | OK | 37 | 37 | - |
-| sub-5f6ef8bbe1 | OK | 8 | 8 | - |
+| sub-5f6ef8bbe1 | OK | 7 | 7 | - |
 | sub-6073cd1304 | OK | 6002 | 5412 | - |
 | sub-61159f253e | OK | 2975 | 2388 | - |
 | sub-62173500b9 | OK | 6 | 5 | - |
@@ -273,11 +273,11 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-73c86aa592 | OK | 100 | 100 | - |
 | sub-74066a7cd3 | OK | 191 | 191 | - |
 | sub-74666033c8 | OK | 191 | 183 | - |
-| sub-74e43e8906 | FAIL | 0 | 0 | Fetch failed |
+| sub-74e43e8906 | OK | 29930 | 15235 | - |
 | sub-752ecfaa9c | OK | 1347 | 1236 | - |
 | sub-753c3b08f7 | OK | 254 | 247 | - |
 | sub-757c8dc370 | OK | 1175 | 1008 | - |
-| sub-764a48f302 | OK | 8591 | 6288 | - |
+| sub-764a48f302 | OK | 8597 | 6287 | - |
 | sub-7a13c5ecd0 | OK | 967 | 956 | - |
 | sub-7c2ff93935 | OK | 75 | 75 | - |
 | sub-7c8d19f614 | FAIL | 0 | 0 | Fetch failed |
@@ -287,11 +287,11 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-7f0b888d45 | OK | 1276 | 1136 | - |
 | sub-7f453b43af | OK | 10802 | 5340 | - |
 | sub-801620185b | OK | 2 | 2 | - |
-| sub-8017b3fe61 | OK | 432 | 432 | - |
-| sub-808eb1e0bf | OK | 4700 | 4700 | - |
+| sub-8017b3fe61 | OK | 524 | 524 | - |
+| sub-808eb1e0bf | OK | 4702 | 4702 | - |
 | sub-80c74f590a | OK | 1 | 1 | - |
 | sub-80dca0ff23 | FAIL | 0 | 0 | Fetch failed |
-| sub-8128633604 | OK | 200 | 86 | - |
+| sub-8128633604 | OK | 165 | 69 | - |
 | sub-814c184f64 | OK | 901 | 901 | - |
 | sub-81557235fc | FAIL | 0 | 0 | Fetch failed |
 | sub-8173fa4a61 | OK | 600 | 600 | - |
@@ -301,7 +301,7 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-82f15e5ba0 | OK | 4506 | 4490 | - |
 | sub-830dac5285 | OK | 525 | 366 | - |
 | sub-84482b7a04 | OK | 1 | 1 | - |
-| sub-8625ca4be1 | OK | 3757 | 3755 | - |
+| sub-8625ca4be1 | OK | 3739 | 3737 | - |
 | sub-86397757c3 | OK | 5 | 5 | - |
 | sub-86a7363485 | OK | 28 | 23 | - |
 | sub-876a3f766a | OK | 199 | 199 | - |
@@ -315,10 +315,10 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-8e019d21f7 | FAIL | 0 | 0 | Fetch failed |
 | sub-8e06679604 | OK | 987 | 707 | - |
 | sub-8e82352d60 | OK | 196 | 196 | - |
-| sub-905c42f672 | OK | 2920 | 1837 | - |
+| sub-905c42f672 | OK | 3027 | 1880 | - |
 | sub-9098370bf1 | OK | 30 | 30 | - |
 | sub-913727e468 | OK | 5399 | 2759 | - |
-| sub-924e560a6b | OK | 211 | 210 | - |
+| sub-924e560a6b | OK | 215 | 214 | - |
 | sub-92764f9ee5 | OK | 442 | 442 | - |
 | sub-964a01e7c7 | OK | 433 | 416 | - |
 | sub-974e350c73 | FAIL | 0 | 0 | Fetch failed |
@@ -333,7 +333,7 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-9f2d1ce793 | OK | 7013 | 6103 | - |
 | sub-9f34afa44e | OK | 28 | 23 | - |
 | sub-9f3aee90c7 | OK | 196 | 185 | - |
-| sub-9ff576a5fb | OK | 2469 | 2465 | - |
+| sub-9ff576a5fb | OK | 2475 | 2471 | - |
 | sub-a05451667d | FAIL | 0 | 0 | Fetch failed |
 | sub-a0a8e8a156 | OK | 439 | 419 | - |
 | sub-a12577210a | FAIL | 0 | 0 | Fetch failed |
@@ -371,7 +371,7 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-b578457bcd | OK | 452 | 452 | - |
 | sub-b66073bcae | OK | 329 | 284 | - |
 | sub-b6a7f0a318 | OK | 198 | 198 | - |
-| sub-b7872b1678 | OK | 25384 | 22812 | - |
+| sub-b7872b1678 | OK | 25381 | 22817 | - |
 | sub-b7d7a978ff | OK | 74 | 73 | - |
 | sub-b7d9cee5e3 | OK | 103 | 103 | - |
 | sub-b89814e6b1 | OK | 38 | 38 | - |
@@ -380,7 +380,7 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-b9ef5da144 | OK | 901 | 901 | - |
 | sub-ba47441b83 | OK | 20 | 16 | - |
 | sub-ba92d3b710 | OK | 4436 | 4241 | - |
-| sub-baeb5ddf00 | OK | 71 | 71 | - |
+| sub-baeb5ddf00 | OK | 84 | 84 | - |
 | sub-bb2655a32a | OK | 798 | 798 | - |
 | sub-bbc35dce08 | OK | 97 | 97 | - |
 | sub-bbede78d8e | OK | 772 | 722 | - |
@@ -407,32 +407,32 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-cc19a9c5cd | OK | 50 | 50 | - |
 | sub-cc1aaf24f2 | OK | 197 | 75 | - |
 | sub-cc65a4f14a | OK | 19 | 19 | - |
-| sub-cd1827dedc | OK | 166 | 163 | - |
+| sub-cd1827dedc | OK | 141 | 139 | - |
 | sub-cf5384714d | OK | 20 | 20 | - |
 | sub-cf6ebed68f | OK | 55 | 55 | - |
 | sub-cf89b445ea | OK | 196 | 196 | - |
-| sub-d0291417e5 | OK | 198 | 192 | - |
+| sub-d0291417e5 | OK | 193 | 188 | - |
 | sub-d03340535f | OK | 1057 | 836 | - |
 | sub-d06231ebb9 | OK | 2 | 2 | - |
 | sub-d3f248979b | FAIL | 0 | 0 | Fetch failed |
 | sub-d5229dbce7 | OK | 2 | 2 | - |
 | sub-d83e21e814 | OK | 901 | 901 | - |
 | sub-d88be28431 | OK | 2 | 2 | - |
-| sub-d93d0938e0 | OK | 4700 | 4700 | - |
+| sub-d93d0938e0 | OK | 4702 | 4702 | - |
 | sub-dbb67746cf | OK | 772 | 722 | - |
 | sub-dbeb2a1ea4 | FAIL | 0 | 0 | Fetch failed |
 | sub-dbfab2b954 | OK | 12 | 12 | - |
 | sub-dd0985ecde | OK | 429 | 409 | - |
-| sub-dd870b91d2 | OK | 564 | 564 | - |
+| sub-dd870b91d2 | OK | 719 | 719 | - |
 | sub-df3e9480d1 | FAIL | 0 | 0 | Fetch failed |
 | sub-df72bf9aec | OK | 498 | 498 | - |
 | sub-df7d38ecf1 | OK | 0 | 0 | - |
-| sub-e1f0fade7d | OK | 564 | 564 | - |
+| sub-e1f0fade7d | OK | 661 | 661 | - |
 | sub-e24f47f9d4 | FAIL | 0 | 0 | Fetch failed |
-| sub-e360945b52 | OK | 432 | 432 | - |
+| sub-e360945b52 | OK | 524 | 524 | - |
 | sub-e3db3bf16c | OK | 9770 | 9751 | - |
 | sub-e5ac7ca80c | OK | 7613 | 7609 | - |
-| sub-e781867c83 | OK | 24904 | 22361 | - |
+| sub-e781867c83 | OK | 24923 | 22366 | - |
 | sub-e90709c20a | OK | 11 | 11 | - |
 | sub-e93ce8131a | OK | 105 | 105 | - |
 | sub-ea03b357c1 | OK | 240 | 223 | - |
@@ -457,7 +457,7 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | sub-f612f877e3 | OK | 5 | 5 | - |
 | sub-f66beda748 | OK | 10190 | 10185 | - |
 | sub-f6cc2c0692 | OK | 1188 | 1110 | - |
-| sub-f6fbb0c36c | OK | 998 | 997 | - |
+| sub-f6fbb0c36c | OK | 998 | 998 | - |
 | sub-f7b78d6671 | OK | 292 | 292 | - |
 | sub-f82c326751 | OK | 4 | 4 | - |
 | sub-f8cf64fbe7 | OK | 34574 | 34569 | - |
@@ -486,12 +486,12 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | tg-caa_proxy | OK | 0 | 0 | - |
 | tg-cntcafe | OK | 19 | 19 | - |
 | tg-configshub-2 | OK | 0 | 0 | - |
-| tg-configshub-main | OK | 26 | 19 | - |
+| tg-configshub-main | OK | 32 | 29 | - |
 | tg-configshub-plus | OK | 0 | 0 | - |
 | tg-configwireguard | OK | 0 | 0 | - |
 | tg-configx2ray | OK | 25 | 15 | - |
 | tg-configyab_free | OK | 0 | 0 | - |
-| tg-configyab_free2 | OK | 157 | 138 | - |
+| tg-configyab_free2 | OK | 163 | 139 | - |
 | tg-connectbash | OK | 1 | 1 | - |
 | tg-farazv2ray | OK | 196 | 147 | - |
 | tg-father_vpn | OK | 218 | 182 | - |
@@ -500,7 +500,7 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | tg-filtershekan_channel | OK | 56 | 40 | - |
 | tg-flyv2ray | OK | 163 | 112 | - |
 | tg-freakconfig | OK | 163 | 64 | - |
-| tg-free1_vpn | OK | 295 | 183 | - |
+| tg-free1_vpn | OK | 398 | 201 | - |
 | tg-free2config | OK | 0 | 0 | - |
 | tg-freeland8 | OK | 14 | 14 | - |
 | tg-freev2rays | OK | 40 | 21 | - |
@@ -524,7 +524,7 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | tg-meoow_vpn | OK | 17 | 17 | - |
 | tg-migmigvpnshop | OK | 188 | 122 | - |
 | tg-mtproxy22_v2ray | OK | 290 | 134 | - |
-| tg-namiraconfigs | OK | 6 | 6 | - |
+| tg-namiraconfigs | OK | 7 | 7 | - |
 | tg-netfreedom0 | OK | 77 | 74 | - |
 | tg-outlinereleasedkey | OK | 94 | 94 | - |
 | tg-persianvpnhub | OK | 38 | 38 | - |
@@ -551,7 +551,7 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | tg-v2cnf | OK | 291 | 283 | - |
 | tg-v2freehub | OK | 15 | 15 | - |
 | tg-v2lessir | OK | 5 | 4 | - |
-| tg-v2ray1_ng | OK | 295 | 183 | - |
+| tg-v2ray1_ng | OK | 334 | 188 | - |
 | tg-v2ray_collector | OK | 95 | 95 | - |
 | tg-v2ray_free0 | OK | 0 | 0 | - |
 | tg-v2ray_free_config | OK | 20 | 12 | - |
@@ -569,7 +569,7 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | tg-vpn_click | OK | 130 | 101 | - |
 | tg-vpn_m2s | OK | 11 | 10 | - |
 | tg-vpnbaz | OK | 30 | 20 | - |
-| tg-vpnine1 | OK | 241 | 241 | - |
+| tg-vpnine1 | OK | 205 | 204 | - |
 | tg-vpnmaan | OK | 16 | 16 | - |
 | tg-wolf_vpn00 | OK | 14 | 14 | - |
 | tg-xoox_vpn | OK | 0 | 0 | - |
@@ -583,8 +583,8 @@ Socket healthcheck ran: true; reachable: 847 (not credential verified).
 | v2raycollector-speed-cloudzy | OK | 250 | 250 | - |
 | v2raycollector-tcp-cloudzy | OK | 2704 | 2702 | - |
 | v2raycollector-url-shatel | OK | 104 | 104 | - |
-| vestranet-mix-b64 | OK | 5432 | 3970 | - |
+| vestranet-mix-b64 | OK | 5299 | 3841 | - |
 | whitedns-base64 | OK | 145 | 144 | - |
 | whitedns-cf | OK | 2 | 2 | - |
-| zieng2-wl | OK | 87 | 87 | - |
+| zieng2-wl | OK | 80 | 80 | - |
 | zikko-all | OK | 1500 | 1001 | - |

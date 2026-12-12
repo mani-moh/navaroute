@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIElFIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-12T20:35:53.402891+00:00
+# snapshot-time: 2026-12-12T21:47:50.655861+00:00
 
 trojan://telegram-id-privatevpns@52.48.4.221:22222?security=tls&sni=trj.rollingnext.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://telegram-id-directvpn@54.228.129.213:22222?security=tls&sni=trojan.burgerip.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
@@ -441,7 +441,6 @@ trojan://telegram-id-directvpn@3.254.28.97:22222?security=tls&sni=trj.rollingnex
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpVVWpwaGtRQWg1QmtPZGJm@20.223.172.81:443#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://UO36402987@54.216.124.178:443?type=tcp&security=tls&sni=warm-bass.rooster465.autos&path=%2F#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogImdycGMiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiaWxnZ2dpcXhlZy5lcnBtY2hyay5zYnMiLCAidGxzIjogInRscyIsICJzbmkiOiAiaWxnZ2dpcXhlZy5lcnBtY2hyay5zYnMiLCAiYWxwbiI6ICIiLCAicHMiOiAiW/Cfh67wn4eqIElFXSBWTWVzcy1ncnBjIHwgc3JjOnN1Yi1mNjZiZWRhNzQ4IiwgImFkZCI6ICI1LjE2MC4yMjAuNjUiLCAicG9ydCI6IDIwODcsICJpZCI6ICJkNzMyNTIzZi1mNDM5LTQyYTEtYjQ3Yi1mNzhhMGQ1ODcyZjYifQ==
-trojan://UX82473651@sacred-anemone.rooster465.autos:443?security=tls&sni=sacred-anemone.rooster465.autos#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan%20%7C%20src%3Asub-cd1827dedc
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGekdVWEl3REpCZExZaHFSY1hoNVlI@13.79.91.48:8480#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://telegram-id-privatevpns@99.81.163.185:22222?security=tls&sni=trojan.burgerip.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://telegram-id-directvpn@34.243.134.106:22222?security=tls&sni=trojan.miwan.co.uk&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
@@ -458,7 +457,6 @@ trojan://telegram-id-directvpn@52.18.134.55:22222?security=tls&sni=trojan.burger
 trojan://telegram-id-directvpn@34.253.51.120:22222?security=tls&sni=trojan.miwan.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBWDNkQkhGQ3lXc3J5Q096N1R0Wko2@52.169.6.50:26396#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://telegram-id-directvpn@176.34.247.41:22222?security=tls&sni=trojan.burgerip.co.uk&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-trojan://NQ26071394@108.131.117.154:443?fp=chrome&sni=funky-opossum.rooster465.autos#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan%20%7C%20src%3Asub-cd1827dedc
 trojan://telegram-id-privatevpns@34.248.19.45:22222?security=tls&sni=trojan.burgerip.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 vless://316ee42d-4ef7-49f0-a882-a5544b4b26bc@185.166.104.4:80?encryption=none&flow=xtls-rprx-vision&security=reality&sni=apps.azkivam.com&fp=edge&pbk=7KU9RAppo9b-I3CQdQhBqXQ8eaKPxgF0A67MA4OY7w4&sid=b57c9c13&spx=%2F&type=tcp&headerType=none#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Asub-f66beda748
 trojan://telegram-id-directvpn@54.229.169.110:22222?security=tls&sni=trojan.burgerip.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
@@ -538,7 +536,6 @@ trojan://telegram-id-privatevpns@54.194.125.242:22222?security=tls&sni=trj.rolli
 trojan://PQ05174892@34.244.253.42:443?sni=nice-elephant.rooster465.autos&type=tcp&fp=chrome#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Asub-654534efa6
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpoZGdEbmFXWmdNZGJZV05JQ1JweWdi@13.74.70.159:17643#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpNeVYzSmdNUGR1blBvU3QyU2NmMDlQ@52.178.179.155:47810#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20SS%20%7C%20src%3Agfpcom-ss
-trojan://OD90375861@fit-calf.rooster465.autos:443#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan%20%7C%20src%3Asub-cd1827dedc
 vless://8c0676ea-ac9f-4de5-9c6f-b0de31e38704@83.141.70.167:443?security=reality&encryption=none&pbk=rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=ch.primarymaster.online&sid=8b8dd8a1c0c468d3#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Abarabama-merged
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXc043R0pka2FuUEI0bHNNVGlxSVJx@13.79.22.98:33759#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20SS%20%7C%20src%3A0xradikal-all
 trojan://telegram-id-privatevpns@52.210.28.139:22222?security=tls&sni=trj.rollingnext.co.uk&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
@@ -583,7 +580,6 @@ trojan://FH72359861@34.245.159.68:443?sni=summary-firefly.rooster465.autos&type=
 vless://05519058-d2ac-4f28-9e4a-2b2a1386749e@18.202.66.244:22222?security=tls&sni=telegram-channel-vlessconfig.sohala.uk&type=ws&host=telegram-channel-vlessconfig.sohala.uk&path=%2Ftelegram-channel-vlessconfig-ws#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-ws%20%7C%20src%3Acoldwater-all
 trojan://UX82473651@3.253.106.233:443?security=tls&sni=loved-shark.rooster465.autos#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan%20%7C%20src%3Asub-654534efa6
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBN2c5WnlNRDlDdVNKc09VUkU2WUJL@13.69.154.3:43411#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20SS%20%7C%20src%3Agfpcom-ss
-trojan://ON38567014@witty-stallion.rooster465.autos:443?fp=chrome#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan%20%7C%20src%3Asub-cd1827dedc
 trojan://telegram-id-directvpn@54.195.145.204:22222?security=tls&sni=trj.rollingnext.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://telegram-id-privatevpns@3.252.224.71:22222?security=tls&sni=trj.rollingnext.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1MTZlOTY2NGM2NmE1NjY1@54.229.51.164:5924#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20SS%20%7C%20src%3Agfpcom-ss
@@ -606,7 +602,6 @@ ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEeP
 trojan://telegram-id-privatevpns@3.253.54.148:22222?security=tls&alpn=http%2F1.1&headerType=none&type=tcp&sni=trj.rollingnext.co.uk#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://telegram-id-directvpn@54.216.45.253:22222?security=tls&sni=trojan.miwan.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQRHJnbVZ6c2xYR0NJaGNGc3o5dGZF@52.178.195.251:2636#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20SS%20%7C%20src%3Agfpcom-ss
-ss://2022-blake3-chacha20-poly1305:0F8GhH%2FjD27Oi%2BfaV0xw4cNcv7VVSaXr5ZWdUxEePhE%3D@34.251.50.14:443#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20SS%20%7C%20src%3A0xradikal-all
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTeU92YzVmOUJCZ01aSEN2Nkg3RVVl@13.69.184.84:7900#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://telegram-id-privatevpns@52.214.208.44:22222?security=tls&sni=trojan.miwan.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://telegram-id-privatevpns@18.203.105.108:22222?security=tls&sni=trj.rollingnext.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
@@ -739,6 +734,7 @@ trojan://telegram-id-directvpn@54.228.6.170:22222?security=tls&sni=trj.rollingne
 trojan://telegram-id-directvpn@54.75.247.45:22222?security=tls&sni=trj.rollingnext.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://telegram-id-directvpn@54.170.79.234:22222?security=tls&sni=trj.rollingnext.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 vless://df194ac5-ecd9-4847-a6bf-6bf29a5fcf1f@zibanabz.jonsonvip.ir:3939?security=reality&flow=xtls-rprx-vision&path=%2F%40VPNine1&sni=ai.android&fp=firefox&pbk=dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA&sid=d9a2600fdecd7be2&spx=%2F16504cba99195d6#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Amhyrv-stash
+vless://d9aeb9e5-754b-45f4-a940-94fbfd255c29@18.65.40.49:443?alpn=http%2F1.1&fp=chrome&host=djb2br1cgydas.cloudfront.net&path=%2F&security=tls&sni=djb2br1cgydas.cloudfront.net&type=ws#%5Bsource-claimed%5D%20%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-ws%20%7C%20src%3A0xradikal-all
 vless://a23a70a8-560e-4a47-9b02-6ffe08663cd9@10.230.15.233:2096?encryption=none&flow=xtls-rprx-vision&security=reality&sni=digikala.com.htjmvg.com&fp=ios&pbk=7KU9RAppo9b-I3CQdQhBqXQ8eaKPxgF0A67MA4OY7w4&sid=b57c9c13&spx=%2F&type=tcp&headerType=none#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Asub-f66beda748
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2YmZJRW84WnlKeWNEUnhI@52.236.66.41:443#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20SS%20%7C%20src%3A0xradikal-all
 trojan://telegram-id-privatevpns@34.255.193.14:22222?security=tls&sni=trj.rollingnext.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
@@ -765,6 +761,7 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmMWlVZFU1QnNHY2xtR01zdVhnemRw@23.102.13.154:
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpaejV3Y1hpYzU4RmlxWW1Q@74.234.78.179:443#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5QVUxUlRqV0podTdnZlp2STk4dWxa@52.169.109.35:59208#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://telegram-id-privatevpns@3.252.69.131:22222?security=tls&sni=trj.rollingnext.co.uk#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan%20%7C%20src%3Agfpcom-trojan
+vless://df194ac5-ecd9-4847-a6bf-6bf29a5fcf1f@zibanabz.jonsonvip.ir:3939?security=reality&flow=xtls-rprx-vision&path=%2F%40zibanabz&sni=ai.android&fp=firefox&pbk=dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA&sid=d9a2600fdecd7be2&spx=%2F16504cba99195d6#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Aheliataromi-confighub-mixed
 trojan://AE62539071@54.170.38.205:443?sni=unbiased-garfish.rooster465.autos&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://telegram-id-privatevpns@63.33.80.83:22222?security=tls&sni=trojan.miwan.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://QojcrZKPaIrhf@94.182.177.67:2053?security=tls&alpn=http%2F1.1&headerType=none&type=tcp&sni=eshop.efixhost.com#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Asub-f66beda748

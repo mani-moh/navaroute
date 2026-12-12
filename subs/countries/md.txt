@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIE1EIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-12T20:35:53.402891+00:00
+# snapshot-time: 2026-12-12T21:47:50.655861+00:00
 
 vless://838f5273-5d2d-4630-a0f5-9cc8e4aef4d6@91.225.219.71:2198?security=&encryption=none&headerType=&type=tcp#%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20VLESS-tcp%20%7C%20src%3Acoldwater-all
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMSTRvYk9FSURMekRqZDd4WWxoaFRK@86.104.75.103:49264#%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20SS%20%7C%20src%3Acoldwater-all
@@ -34,7 +34,7 @@ ss://2022-blake3-aes-128-gcm:YTE1ZWU4ZTEyZjc3YmEzZA%3D%3D%3AZGYzOWJkMjMtMjk0YS00
 ss://YWVzLTI1Ni1nY206OG42cHdBY3JydjJwajZ0RlkycDNUYlE2@194.33.40.114:33992#%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20SS%20%7C%20src%3Afarid-karimi-mixed-iran
 vless://telegram-id-ArV2ray@185.234.65.122:443?mode=gun&security=reality&encryption=none&pbk=uXUe3HEy4MjZ2nqFa8eMxxB24AxQEbxGdEAbdjxEMgQ&fp=firefox&type=grpc&serviceName=telegram-ArV2ray%2Ctelegram-ArV2ray%2Ctelegram-ArV2ray%2Ctelegram-ArV2ray%2Ctelegram-ArV2ray%2Ctelegram-ArV2ray%2Ctelegram-ArV2ray%2Ctelegram-ArV2ray%2Ctelegram-ArV2ray%2Ctelegram-ArV2ray%2Ctelegram-ArV2rayy&sni=tgju.org&sid=7a0bea4731381dda#%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20VLESS-Reality%20%7C%20src%3Afarid-karimi-vless-iran
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@45.153.124.90:989#%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20SS%20%7C%20src%3Agfpcom-ss
-vless://cb04595a-ca2d-4414-a137-70c8d001c87a@fi3.yndx-game.com:443?flow=xtls-rprx-vision&security=tls&sni=fi3.yndx-game.com&type=tcp#%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20VLESS-tcp%20%7C%20src%3A0xradikal-all
+vless://cb04595a-ca2d-4414-a137-70c8d001c87a@fi3.yndx-game.com:443?flow=xtls-rprx-vision&security=tls&sni=fi3.yndx-game.com&type=tcp#%5Bsource-claimed%5D%20%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20VLESS-tcp%20%7C%20src%3A0xradikal-all
 vless://5f7d0b15-9e2d-4e55-843c-b768239f5749@143.246.200.104:443?security=tls&encryption=none&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fi3.yndx-game.com#%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20VLESS-tcp%20%7C%20src%3Alalatinahub-mineral
 vless://d18fd86d-4137-48de-a684-9105a3111f70@no.cnd.uk.1.mediasync-api.com:8443?encryption=none&security=reality&sni=tradingview.com&fp=qq&pbk=Mtxg55aMIl1CM0Loij4hL7SONtfB8nO-jSD0Z0H5Ilo&sid=f1e2d3c4b5a69788&type=xhttp&path=%2Fdownload&mode=stream-one#%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
 trojan://DdshthlezG@91.242.229.228:8443?allowInsecure=0&sni=us1.wxgqlfx.vip&ws=1&wspath=%2FTG%40wxgqlfx#%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20Trojan%20%7C%20src%3Asub-654534efa6
