@@ -539,6 +539,7 @@ class NemotronClient:
             data = json.dumps(cur_payload).encode("utf-8")
             transport_error = ""
             long_transport_failure = False
+            dns_rejected = False
             for attempt in range(1, max_retries + 1):
                 with self._lock:
                     wait_s = max(0, self.min_request_interval - (time.monotonic() - self._last_request_ts)) if self._last_request_ts is not None else 0
@@ -565,6 +566,21 @@ class NemotronClient:
                 except NetworkError as exc:
                     status, body = 503, b""
                     transport_error = _network_error_token(exc)
+                except ValueError as exc:
+                    # fetch_bytes raises ValueError when DNS answers
+                    # contain a non-public address (run #57, 2026-12-12:
+                    # the fallback attempt after MiniMax's 400s silence
+                    # re-resolved integrate.api.nvidia.com, got a
+                    # rejected answer, and the uncaught ValueError killed
+                    # the pipeline before any fallback model ran). The
+                    # origin here is the approved API host, not an
+                    # untrusted URL, so treat it as a transport failure
+                    # and fall through: the next model re-resolves (a
+                    # rejected answer is never cached), which may get a
+                    # clean answer. Never retry the same model in a loop.
+                    status, body = 503, b""
+                    transport_error = _network_error_token(exc)
+                    dns_rejected = True
                 else:
                     transport_error = ""
                 result: Any = None
@@ -628,7 +644,7 @@ class NemotronClient:
                 # a turn. Retrying the same model repeats the same
                 # ~450s burn, so stop this model and fall through to
                 # the next one, which may stream fine.
-                if transport_error and attempt_duration >= 60:
+                if transport_error and (attempt_duration >= 60 or dns_rejected):
                     long_transport_failure = True
                     break
                 if status not in (429, 500, 502, 503, 504) or attempt == max_retries:
