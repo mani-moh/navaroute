@@ -395,6 +395,39 @@ class TestOpenRouterProvider(OfflineDiscoveryTestCase):
         self.assertEqual(models, ["minimaxai/minimax-m3.1-flash",
                                   "nvidia/nemotron-3.5-super-vl-120b-a12b"])
 
+    @patch("src.discovery.nemotron_client.time.sleep")
+    @patch("src.discovery.nemotron_client.fetch_bytes")
+    def test_dns_rejection_on_fallback_falls_to_next_model(self, transport, _sleep):
+        # Run #57 (2026-12-12): MiniMax generated ~400s with zero bytes
+        # until the edge killed the connection; the Super VL fallback
+        # attempt then re-resolved the API host, DNS returned a
+        # non-public address, fetch_bytes raised ValueError, and the
+        # uncaught exception killed the pipeline. A DNS rejection on
+        # the approved API host is a transport failure: fall through
+        # to the next model, which re-resolves.
+        clock = [0.0]
+        calls = {"n": 0}
+
+        def route(url, **kwargs):
+            calls["n"] += 1
+            if calls["n"] == 1:
+                clock[0] = 400.0
+                raise NetworkError("BrokenPipeError")
+            if calls["n"] == 2:
+                raise ValueError("Non-public destination rejected")
+            return completion("ultra result")
+
+        transport.side_effect = route
+        with patch("src.discovery.nemotron_client.time.monotonic", side_effect=lambda: clock[0]), \
+                patch.dict(os.environ, {"NVIDIA_API_KEY": "nvapi-synthetic", "OPENROUTER_API_KEY": ""}):
+            client = NemotronClient(model="minimaxai/minimax-m3.1-flash", provider="nvidia")
+            client.configure_cycle(max_attempts=10, deadline=10000)
+            self.assertEqual(client.complete("public query"), "ultra result")
+        models = [json.loads(call.kwargs["data"])["model"] for call in transport.call_args_list]
+        self.assertEqual(models, ["minimaxai/minimax-m3.1-flash",
+                                  "nvidia/nemotron-3.5-super-vl-120b-a12b",
+                                  "nvidia/nemotron-3-ultra-550b-a55b"])
+
     def test_mapping_passes_through_nvidia_direct_ids(self):
         # An already-mapped chain (the OpenRouter -> NVIDIA cross-over
         # passes mapped IDs back through _call_api_on_provider) must
