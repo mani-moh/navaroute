@@ -1,8 +1,8 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JnLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-12T21:26:42.772194+00:00
+# snapshot-time: 2026-12-13T09:21:47.611196+00:00
 
-vless://6589c320-db68-43cd-a273-b46299bab355@leviko-bg1070.shopingggg.ir:443?flow=xtls-rprx-vision&fp=chrome&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&security=reality&sid=77bb0d07bddbc832&sni=gateway.icloud.com&type=tcp#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%A7%F0%9F%87%AC%20BG%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all%20%7C%20205ms
+vless://6589c320-db68-43cd-a273-b46299bab355@leviko-bg1070.shopingggg.ir:443?flow=xtls-rprx-vision&fp=chrome&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&security=reality&sid=77bb0d07bddbc832&sni=gateway.icloud.com&type=tcp#%5B%F0%9F%87%A7%F0%9F%87%AC%20BG%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
 vless://6589c320-db68-43cd-a273-b46299bab355@leviko-bg1070.shopingggg.ir:443?headerType=none&security=reality&sid=77bb0d07bddbc832&fp=chrome&encryption=none&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com#%5B%F0%9F%87%A7%F0%9F%87%AC%20BG%5D%20VLESS-Reality%20%7C%20src%3Amhyrv-stash
 vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.43.28:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA&security=reality&sid=c8ac2d3510a3907b&sni=betmenvpn.store&type=tcp#%5B%F0%9F%87%A7%F0%9F%87%AC%20BG%5D%20VLESS-Reality%20%7C%20src%3Abarry-far-all
 vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?flow=xtls-rprx-vision&fp=random&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&security=reality&sid=77bb0d07bddbc832&sni=gateway.icloud.com&type=tcp#%5B%F0%9F%87%A7%F0%9F%87%AC%20BG%5D%20VLESS-Reality%20%7C%20src%3Alalatinahub-mineral

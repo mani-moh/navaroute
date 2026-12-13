@@ -1,4 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0dlLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-12T21:26:42.772194+00:00
+# snapshot-time: 2026-12-13T09:21:47.611196+00:00
 
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@ge.eclipsecore.is:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cdn.external.exit78.eclipsecore.is&pbk=7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw&sid=f9fa6cd4cd545ba9&fp=firefox&type=tcp#%5B%F0%9F%87%AC%F0%9F%87%AA%20GE%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran

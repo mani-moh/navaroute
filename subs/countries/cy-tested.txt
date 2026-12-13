@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0N5LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-12T21:26:42.772194+00:00
+# snapshot-time: 2026-12-13T09:21:47.611196+00:00
 
 vless://bae774e3-6813-41d2-8946-6e708bfa0a47@194.76.147.247:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=fr-ufo.maxleshax.icu&fp=firefox&pbk=bpfkkYZz8a9UYFJbn_YXgBoJL9egwyxHiqznMpXyPT8&sid=71c5a02053cc07ed#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
 vless://254c0d38-c3b3-46cc-879b-b16191c1a7fb@45.15.186.177:23545?security=reality&encryption=none&pbk=IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fi-1.udpstream.shop&sid=4c9499e6fc251e0c#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Alalatinahub-mineral
