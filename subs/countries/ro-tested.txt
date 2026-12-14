@@ -1,6 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1JvLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-14T01:27:47.301055+00:00
+# snapshot-time: 2026-12-14T16:29:48.636929+00:00
 
-vless://7ee5caea-99d1-4789-b554-bd60eca242a3@cdn7.salamfox.ir:443?fp=chrome&host=cdn7.salamfox.ir&path=%2F7ee5caea-99d1-4789-b554-bd60eca242a3&security=tls&sni=cdn7.salamfox.ir&type=ws#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a
-hysteria2://9f1c560b-441f-40a4-a5fd-14b81b53838e@72.5.43.195:443?sni=buch-3.turbo-tunnel.com#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20Hysteria2%20%7C%20src%3Alalatinahub-mineral
+vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?flow=xtls-rprx-vision&fp=chrome&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&security=reality&sid=d06d78e974491b6e&sni=www.cloudflare.com&type=raw#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-Reality%20%7C%20src%3Asub-f4dfaba9eb
+vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?flow=xtls-rprx-vision&fp=chrome&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&security=reality&sid=d06d78e974491b6e&sni=www.cloudflare.com&type=tcp#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-Reality%20%7C%20src%3Asub-f4dfaba9eb
+vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?flow=xtls-rprx-vision&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&security=reality&sid=d06d78e974491b6e&sni=www.cloudflare.com&type=tcp#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-Reality%20%7C%20src%3Asub-f4dfaba9eb

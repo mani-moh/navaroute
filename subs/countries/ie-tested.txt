@@ -1,12 +1,12 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0llLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-14T01:27:47.301055+00:00
+# snapshot-time: 2026-12-14T16:29:48.636929+00:00
 
 trojan://telegram-id-directvpn@54.228.129.213:22222?security=tls&sni=trojan.burgerip.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 vless://5c9c01b2-91dd-44d9-90de-318e9c94308d@83.141.74.58:443?security=reality&amp%3Bencryption=none&amp%3Bpbk=OPqpiPHg4PwPwe4au_D_CtON_mhEbih5ccYcAjY-Zz4&amp%3BheaderType=none&amp%3Bfp=edge&amp%3Btype=tcp&amp%3Bflow=xtls-rprx-vision&amp%3Bsni=addons.mozilla.org&amp%3Bsid=c4e18b88#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Agfpcom-ss
 trojan://telegram-id-privatevpns@52.48.4.221:22222?security=tls&sni=trj.rollingnext.co.uk&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 vmess://eyJhaWQiOiAiMCIsICJob3N0IjogImxldmlrby1pZTYzNjQuc2hvcGluZ2dnZy5pciIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJzY3kiOiAiYXV0byIsICJ0bHMiOiAiIiwgInR5cGUiOiAiaHR0cCIsICJ2IjogIjIiLCAicHMiOiAiW/Cfh67wn4eqIElFXSBWTWVzcy10Y3AgfCBzcmM6MHhyYWRpa2FsLWFsbCIsICJhZGQiOiAibGV2aWtvLWllNjM2NC5zaG9waW5nZ2dnLmlyIiwgInBvcnQiOiA1OTIzNiwgImlkIjogIjIzODdiZmJjLTEwYTYtNGJkNy1kYzU1LTdjYmE5NTRjZTZlOCJ9
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@83.141.95.172:443?security=reality&encryption=none&pbk=kAfKLqqj_z-eC7IuDGnXxwnWTtYoGlgOEjuC7efcCnA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=da5d47t.ch5.h1clayd.click&sid=72e12fcf01e0bd79#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
+vless://7e5e965f-8268-4ec2-87a6-4387152e11c3@78.18.9.17:1001?encryption=none&type=tcp&security=reality&sni=app.stiga.com&fp=firefox&pbk=HJyqV1zGKZdejNpPvIy_3C3fB7OcVbynjk76p6tuNwg&sid=e7f0663d899bb67f&spx=%2F#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
 trojan://telegram-id-directvpn@52.50.105.142:22222?security=none&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 vless://02760a90-7bd9-428f-8232-e2f470a776e5@83.141.79.213:443?encryption=none&security=reality&sni=jitsi.cfdatasync.ru&pbk=mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c&sid=84049cca0dcba66b&fp=firefox&type=xhttp&path=%2Fxmpp-websocket%2F&host=jitsi.cfdatasync.ru&mode=packet-up#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
 vless://02760a90-7bd9-428f-8232-e2f470a776e5@83.141.79.213:443?type=xhttp&security=reality&encryption=none&sni=jitsi.cfdatasync.ru&path=%2Fxmpp-websocket%2F&host=jitsi.cfdatasync.ru&fp=firefox&pbk=mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c&sid=84049cca0dcba66b&mode=packet-up&extra=%7B%22xmux%22%3A#%5B%F0%9F%87%AE%F0%9F%87%AA%20IE%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a

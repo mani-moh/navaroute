@@ -1,7 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0NuLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-14T01:27:47.301055+00:00
+# snapshot-time: 2026-12-14T16:29:48.636929+00:00
 
-vless://77fe9ae4-4f51-407e-bfe5-26ea32988f98@103.112.70.144:42812?encryption=none&type=grpc&security=reality&serviceName=9d0812dacc59&sni=pl3.jetstoreapp.ru&fp=firefox&pbk=rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E&sid=d43a51d6b0196f97#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
 vless://6860a77e-bade-46f9-a014-07a9d5403e1f@116.206.93.33:443?security=reality&encryption=none&sni=www.apple.com&fp=safari&pbk=QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI&sid=9b395e284c122848&flow=xtls-rprx-vision#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
-vmess://eyJhaWQiOiAiMCIsICJob3N0IjogIiIsICJuZXQiOiAiaHR0cCIsICJwYXRoIjogIiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICJub25lIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAicHMiOiAiW/Cfh6jwn4ezIENOXSBWTWVzcy1odHRwIHwgc3JjOnN1Yi1hYjBjZWY1MmM4IiwgImFkZCI6ICIxMDYuMTUuMTA3LjIyNCIsICJwb3J0IjogNTQzMjEsICJpZCI6ICJmNDU4NzEwNC00MTVkLTQ2OGEtYjUwZi0zYjlkMjJkMzM4NmQifQ==
