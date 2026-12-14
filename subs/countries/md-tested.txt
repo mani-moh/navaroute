@@ -1,9 +1,8 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL01kLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-13T09:21:47.611196+00:00
+# snapshot-time: 2026-12-14T01:27:47.301055+00:00
 
-vless://cb04595a-ca2d-4414-a137-70c8d001c87a@fi3.yndx-game.com:443?flow=xtls-rprx-vision&security=tls&sni=fi3.yndx-game.com&type=tcp#%5Bsource-claimed%5D%20%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20VLESS-tcp%20%7C%20src%3A0xradikal-all
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?type=grpc&serviceName=mobile.api.Event&security=tls&sni=feeds-k8uw.sagereef.org&fp=firefox#%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20VLESS-grpc%20%7C%20src%3Asub-1ab4d0e74a
+vless://cb04595a-ca2d-4414-a137-70c8d001c87a@fi3.yndx-game.com:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=fi3.yndx-game.com#%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20VLESS-tcp%20%7C%20src%3Amohammadaz2-configs
 trojan://96589a7c-c83f-4b42-b31c-d714627857f3@45.67.229.110:2053?security=none&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?type=grpc&security=tls&fp=firefox&sni=feeds-k8uw.sagereef.org&serviceName=mobile.api.Event&encryption=none#%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20VLESS-grpc%20%7C%20src%3Alalatinahub-mineral
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?type=grpc&security=tls&fp=firefox&sni=feeds-k8uw.sagereef.org&serviceName=mobile.api.Event&encryption=none#%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20VLESS-grpc%20%7C%20src%3Afarid-karimi-vless-iran
 vless://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@143.246.219.3:8444?security=reality&encryption=none&pbk=kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.bt.com&sid=ae8011590fe847fa#%5B%F0%9F%87%B2%F0%9F%87%A9%20MD%5D%20VLESS-Reality%20%7C%20src%3Abarry-far-all

@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0FtLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-13T09:21:47.611196+00:00
+# snapshot-time: 2026-12-14T01:27:47.301055+00:00
 
-vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@88.218.92.157:8443?encryption=none&security=tls&sni=v2n4.11676767.xyz&fp=firefox&type=ws&host=v2n4.11676767.xyz&path=%2F#%5B%F0%9F%87%A6%F0%9F%87%B2%20AM%5D%20VLESS-ws%20%7C%20src%3Afree18-v
+vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@88.218.92.157:8443?encryption=none&security=tls&sni=v2n4.11676767.xyz&fp=firefox&type=ws&host=v2n4.11676767.xyz&path=%2F#%5B%F0%9F%87%A6%F0%9F%87%B2%20AM%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a

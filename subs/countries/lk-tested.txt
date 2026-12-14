@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0xrLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-13T09:21:47.611196+00:00
+# snapshot-time: 2026-12-14T01:27:47.301055+00:00
 
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.24.197.20:8080?encryption=none&security=none&type=ws&host=free.nadun.store&path=%2F#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-ws%20%7C%20src%3Asub-f8cf64fbe7

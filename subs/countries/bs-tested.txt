@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JzLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-13T09:21:47.611196+00:00
+# snapshot-time: 2026-12-14T01:27:47.301055+00:00
 
-vless://e82fb509-5254-438d-a724-cbc2c8e79adc@185.117.0.42:49449?encryption=mlkem768x25519plus.native.0rtt.O-TIwxkPQkMV1zt2_Hz9ilAvacsVWb_-p2rjU403YUg&fp=edge&host=firefox.com&path=%2F&pbk=kLg4V-IvFJp4XgUXhRPhivNLEmcluGLvO4qjWoGkvAs&security=reality&sid=72e9a40fc021f365&sni=firefox.com&type=xhttp#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177

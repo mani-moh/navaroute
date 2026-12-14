@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0lzLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-13T09:21:47.611196+00:00
+# snapshot-time: 2026-12-14T01:27:47.301055+00:00
 
-vless://a977ab8a-d9a9-44b1-b884-28abf6555f02@130.49.86.6:443?security=reality&fp=firefox&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&sni=www.yahoo.com#%5B%F0%9F%87%AE%F0%9F%87%B8%20IS%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177

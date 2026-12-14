@@ -1,7 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0J6LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-13T09:21:47.611196+00:00
+# snapshot-time: 2026-12-14T01:27:47.301055+00:00
 
-vless://4dd8d557-dbe3-4c6f-a3ee-168da9a03d1b@45.135.235.255:443?encryption=none&fp=chrome&host=worker3.paneger955.workers.dev&path=%2F&security=tls&sni=worker3.paneger955.workers.dev&type=ws#%5B%F0%9F%87%A7%F0%9F%87%BF%20BZ%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs
-vless://93cc7931-1c48-4377-a341-6f28e7e58d64@45.135.235.255:443?encryption=none&fp=firefox&host=worker3.coxiy35895.workers.dev&path=%2FNxEvrDKOG7eWhZ20&security=tls&sni=worker3.coxiy35895.workers.dev&type=ws#%5B%F0%9F%87%A7%F0%9F%87%BF%20BZ%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs
+vless://4dd8d557-dbe3-4c6f-a3ee-168da9a03d1b@45.135.235.255:443?encryption=none&fp=chrome&host=worker3.paneger955.workers.dev&path=%2F&security=tls&sni=worker3.paneger955.workers.dev&type=ws#%5B%F0%9F%87%A7%F0%9F%87%BF%20BZ%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
+vless://93cc7931-1c48-4377-a341-6f28e7e58d64@45.135.235.255:443?encryption=none&security=tls&sni=worker3.coxiy35895.workers.dev&fp=firefox&type=ws&path=%2FNxEvrDKOG7eWhZ20&host=worker3.coxiy35895.workers.dev#%5B%F0%9F%87%A7%F0%9F%87%BF%20BZ%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs
 vless://d9ce74bb-c0da-4865-80d3-32fedb7e2829@45.135.235.255:443?fp=firefox&host=worker3.mepepek404.workers.dev&path=%2FNxEvrDKOG7eWhZ20&security=tls&sni=worker3.mepepek404.workers.dev&type=ws#%5B%F0%9F%87%A7%F0%9F%87%BF%20BZ%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs
