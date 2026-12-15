@@ -1,4 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0huLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-11-26T03:50:57.219105+00:00
+# snapshot-time: 2026-12-15T13:35:02.763216+00:00
 
+vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@138.16.177.45:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=rumicro405.grizpliz.am&pbk=4PA0wvxYuvvtgAwAxHJlvudWqGexIqOr9Lcew-SFfAQ&sid=14f6b89ec5f6db02&fp=qq&type=tcp#%5B%F0%9F%87%AD%F0%9F%87%B3%20HN%5D%20VLESS-Reality%20%7C%20src%3Aewecrow78-whitelist1

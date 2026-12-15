@@ -1,5 +1,8 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JsLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-14T16:29:48.636929+00:00
+# snapshot-time: 2026-12-15T13:35:02.763216+00:00
 
-vless://6461860a-d367-4d47-8e82-7d8e1047a152@8.35.211.238:2053?fp=chrome&host=aier.eu.cc&path=%2F&security=tls&sni=aier.eu.cc&type=ws#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-ws%20%7C%20src%3Asub-ab0cef52c8
+vless://753c69a3-c2c5-42fc-b212-d65be44eff11@clash.zehh.de5.net:443?security=reality&flow=xtls-rprx-vision&pbk=MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0&sid=c5265be9bcd5c30c&fp=chrome&sni=gateway.icloud.com&type=tcp&headerType=none&host=gateway.icloud.com&path=%2F#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-Reality%20%7C%20src%3Asub-0412351d9b
+vless://06ec3898-f952-52a5-8547-51ae1e6f0a62@104.171.135.229:443?flow=xtls-rprx-vision&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&security=reality&sni=absolute-disaster.org&type=tcp&fp=ios#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-Reality%20%7C%20src%3Asub-0412351d9b
+vless://6461860a-d367-4d47-8e82-7d8e1047a152@8.35.211.238:2053?fp=chrome&host=aier.eu.cc&path=%2F&security=tls&sni=aier.eu.cc&type=ws#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-ws%20%7C%20src%3Asub-ea35dcb436
+vless://cdadc682-9df7-430e-98be-783e2ca69e1d@u3.000000801.kdns.fr:443?encryption=none&security=tls&sni=u3.000000801.kdns.fr&fp=chrome&alpn=h2&type=xhttp&host=u3.000000801.kdns.fr&path=%2FK7BtVUJNWOKZxAoPo&mode=auto&insecure=0#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-xhttp%20%7C%20src%3Aigareck-vless-full
