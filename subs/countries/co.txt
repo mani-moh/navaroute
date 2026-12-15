@@ -1,19 +1,18 @@
 #profile-title: base64:TmF2YVJvdXRlIENPIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-14T07:30:32.314389+00:00
+# snapshot-time: 2026-12-15T09:43:18.535986+00:00
 
 vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.226.194:62145?security=&encryption=none&headerType=none&type=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Afree1zona-keyfreetee
 vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.208.150:62145?security=&encryption=none&headerType=none&type=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Afree1zona-keyfreetee
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.189.173:62145?security=none&type=tcp&packetEncoding=xudp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-hysteria2://k1dom6dyqelryllv@assets.gateway-stream.com:52076?sni=assets.gateway-stream.com&obfs=salamander&obfs-password=zducqb7ro143x0t2#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20Hysteria2%20%7C%20src%3Avestranet-mix-b64
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.189.173:62145?security=none&type=tcp&packetEncoding=xudp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
 vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.209.179:62145?security=&encryption=none&headerType=none&type=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Afree1zona-keyfreetee
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.236.160:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.236.160:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
 vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.179.102:62145?security=&amp%3Bencryption=none&amp%3BheaderType=&amp%3Btype=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS%20%7C%20src%3Asub-4dea008b8e
 ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@156.244.32.9:7002#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20SS%20%7C%20src%3Agfpcom-ss
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@158.247.125.22:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.163.34:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@158.247.125.22:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.163.34:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
 vless://9542bb53-b895-4cda-85a2-511fe030f965@196.196.148.201:443?type=grpc&security=reality&fp=firefox&pbk=-JM-DQLyI1itRyistd_mEQ-7MCMovRetWWZEiuokpUE&sid=91194bb33ed513f9&sni=grpc-vega.gtunnel.co&serviceName=grpc-h1cloud#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.238.184:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.238.184:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
 vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.224.236:62145?security=false&fp=chrome&type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-4dea008b8e
 vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.235.147:62145?security=none&encryption=none&headerType=none&type=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Ashabane-merged
 vless://9542bb53-b895-4cda-85a2-511fe030f965@cdn-vega.gtunnel.co:443?type=grpc&security=reality&fp=firefox&pbk=-JM-DQLyI1itRyistd_mEQ-7MCMovRetWWZEiuokpUE&sid=91194bb33ed513f9&sni=grpc-vega.gtunnel.co&mode=gun&serviceName=grpc-h1cloud#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
@@ -23,18 +22,17 @@ vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.171.242:62145?security=fals
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmOGY3YUN6Y1BLYnNGOHAz@181.119.30.20:990#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20SS%20%7C%20src%3Aelf2017spring-configshub
 vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.238.218:62145?security=&amp%3Bencryption=none&amp%3BheaderType=&amp%3Btype=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS%20%7C%20src%3Asub-4dea008b8e
 vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.235.27:62145?security=false&fp=chrome&type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-4dea008b8e
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.190.130:62145?encryption=none&type=tcp&headerType=none&security=none#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.189.180:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.234.172:62145#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.182.124:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.190.130:62145?encryption=none&type=tcp&headerType=none&security=none#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.189.180:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.234.172:62145#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.182.124:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@190.120.231.45:989#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://sI0wl1bvYlSXu2RsMSAtAIMM@starlink-co.251313.xyz:14443?sni=www.cloudflare.com&type=tcp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.177.227:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@154.223.16.41:4444#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20SS%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.185.228:62145?security=none&type=tcp&encryption=none#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.221.79:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.239.173:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.176.140:62145?encryption=none&security=none&type=tcp&headerType=none#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-ab0cef52c8
-vless://78790a93-0651-4791-950d-11f9ced6b2c0@u0.iran.xyz.ci:443?encryption=none&security=tls&sni=u0.iran.xyz.ci&fp=chrome&alpn=h2&type=xhttp&host=u0.iran.xyz.ci&path=%2FXGPPTLPOB596aqYX66up&mode=auto&insecure=0#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-xhttp%20%7C%20src%3Aigareck-vless-full
-vless://64c05afc-ce81-4ba0-b697-afa04da1427e@195.72.166.251:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.lloydsbankinggroup.com&fp=firefox&flow=xtls-rprx-vision&sid=25349b36802f&pbk=RKDT6fVgcZS8Qfzhv5rbeHRIflA3UTKD_HNLJyOoUwk&encryption=none#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-Reality%20%7C%20src%3Alalatinahub-mineral
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.177.227:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@154.223.16.41:4444#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20SS%20%7C%20src%3Asub-e3db3bf16c
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.185.228:62145?security=none&type=tcp&encryption=none#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.221.79:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.239.173:62145?type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@149.130.176.140:62145?encryption=none&security=none&type=tcp&headerType=none#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-f8cf64fbe7
+vless://78790a93-0651-4791-950d-11f9ced6b2c0@u0.iran.xyz.ci:443?encryption=none&security=tls&sni=u0.iran.xyz.ci&fp=chrome&alpn=h2&type=xhttp&host=u0.iran.xyz.ci&path=%2FXGPPTLPOB596aqYX66up&mode=auto&insecure=0#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-xhttp%20%7C%20src%3Asub-1ab4d0e74a
 vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@158.247.123.142:62145?security=false&fp=chrome&type=tcp&headerType=none&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-tcp%20%7C%20src%3Asub-4dea008b8e
