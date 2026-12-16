@@ -1,8 +1,9 @@
 #profile-title: base64:TmF2YVJvdXRlIEtXIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-11-19T07:12:34.827535+00:00
+# snapshot-time: 2026-12-16T16:51:59.308076+00:00
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4NzdjM2IwNjljMzM1ZmZj@163.171.181.49:42934#%5B%F0%9F%87%B0%F0%9F%87%BC%20KW%5D%20SS%20%7C%20src%3Asub-07d2577deb
+vless://b9ec45d9-0e0e-41e7-9807-937eebe982fd@gr2.devmixa.ir:18139?security=reality&amp%3Bencryption=none&amp%3Bpbk=vyPK3J9-0mxe6Qk_SH--oJHR3r7Zzqzl3K9aQoVOo30&amp%3Bhost=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp%3BheaderType=none&amp%3Bfp=firefox&amp%3Bspx=%2F&amp%3Btype=tcp&amp%3Bflow=xtls-rprx-vision&amp%3Bsni=play.google.com&amp%3Bsid=3dc509d2bae69071#%5B%F0%9F%87%B0%F0%9F%87%BC%20KW%5D%20VLESS-Reality%20%7C%20src%3Asub-4dea008b8e
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiZGRkNzljNzM4NjY0NmQ2@163.171.181.29:11201#%5B%F0%9F%87%B0%F0%9F%87%BC%20KW%5D%20SS%20%7C%20src%3Asub-07d2577deb
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphYmM0ODRlZGNmMWJlNDNj@163.171.181.49:48852#%5B%F0%9F%87%B0%F0%9F%87%BC%20KW%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4NzdjM2IwNjljMzM1ZmZj@163.171.181.49:42936#%5B%F0%9F%87%B0%F0%9F%87%BC%20KW%5D%20SS%20%7C%20src%3Asub-07d2577deb
