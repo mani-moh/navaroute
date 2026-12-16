@@ -1,9 +1,0 @@
-#profile-title: base64:TmF2YVJvdXRlIFZJIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
-#profile-update-interval: 6
-# snapshot-time: 2026-12-16T16:51:59.308076+00:00
-
-vless://0fb2d42a-9e5b-4392-9c39-5e21a2566b84@5.189.239.201:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=de.ussr.party#%5B%F0%9F%87%BB%F0%9F%87%AE%20VI%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
-vless://63a6342a-5a13-45f1-b1e5-8077c599100e@15.dzen-fi-1.com:443?security=reality&encryption=none&pbk=9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=15.dzen-fi-1.com&sid=19aa22f681923dc8#%5B%F0%9F%87%BB%F0%9F%87%AE%20VI%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
-vless://1a8cc0eb-42e0-4ab1-a75a-1a94e387acb0@95.181.160.252:443?security=reality&encryption=none&pbk=hTAcx7yO0nlzv3eWkzqmhxvOFJiWh2WHaEjv37izyGc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=de-124-9bmd.onemoretry.ru&sid=9c9f0f84b0e9c332#%5B%F0%9F%87%BB%F0%9F%87%AE%20VI%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
-vless://b3e950f6-b446-4fe1-808b-29e10a1c2479@2.27.26.31:443?path=%2Fmedia%2Fws%2F&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=lanepromo.bezl-self.co.uk#%5B%F0%9F%87%BB%F0%9F%87%AE%20VI%5D%20VLESS-ws%20%7C%20src%3Asub-ab0cef52c8
-vless://5d7e56a8-ed43-4e79-bd91-3218166bd383@nlfastest.wickynode.com:443?security=reality&encryption=none&pbk=KGMQzFuQVumYUi_QHMtiYHSeIkWnyxH7YeeCobeInV0&headerType=none&fp=qq&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=nlfastest.wickynode.com&sid=55dac7b5814df4e0#%5B%F0%9F%87%BB%F0%9F%87%AE%20VI%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
