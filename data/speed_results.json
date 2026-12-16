@@ -1,11 +1,11 @@
 {
   "candidate_pool": 400,
-  "generated": "2026-12-15T19:49:48.851174+00:00",
+  "generated": "2026-12-16T09:20:45.010843+00:00",
   "measurement_location": "github-runner",
-  "median_speed_mbps": 303.77,
-  "passed": 14,
+  "median_speed_mbps": 44.46,
+  "passed": 44,
   "tested": 200,
-  "top_feed_count": 14,
-  "top_speed_mbps": 377.48,
+  "top_feed_count": 44,
+  "top_speed_mbps": 530.61,
   "version": 1
 }
