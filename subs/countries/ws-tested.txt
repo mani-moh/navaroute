@@ -1,5 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1dzLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-15T13:35:02.763216+00:00
+# snapshot-time: 2026-12-16T06:51:20.510886+00:00
 
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@23.144.68.90:8443?encryption=none&security=tls&type=ws&path=%2Ftyxyws&host=jp3.yohototo.top&sni=jp3.yohototo.top&fp=qq#%5B%F0%9F%87%BC%F0%9F%87%B8%20WS%5D%20VLESS-ws%20%7C%20src%3Asub-ea35dcb436
+vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?path=%2Fvless%2F&security=&encryption=none&host=ov-france1.09vpn.com&type=ws#%5B%F0%9F%87%BC%F0%9F%87%B8%20WS%5D%20VLESS-ws%20%7C%20src%3Abarry-far-all
+vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@leviko-de6039.shopingggg.ir:443?encryption=none&host=varzesh3.com&path=%2F&security=none&type=ws#%5B%F0%9F%87%BC%F0%9F%87%B8%20WS%5D%20VLESS-ws%20%7C%20src%3Afarid-karimi-vless-iran

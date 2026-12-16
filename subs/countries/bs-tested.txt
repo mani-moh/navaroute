@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JzLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-15T13:35:02.763216+00:00
+# snapshot-time: 2026-12-16T06:51:20.510886+00:00
 
-vless://3412b395-1f52-4762-bc52-95d6feef80b0@91.224.86.230:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=gHgaNAyoNAFQZwJak021k3JtZBduzHOH8MdMUNzlLxI&security=reality&sid=23fe9e1e312e4a1e&sni=brru.catneuro.su&type=tcp#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
