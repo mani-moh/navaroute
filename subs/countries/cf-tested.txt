@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0NmLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-16T06:51:20.510886+00:00
+# snapshot-time: 2026-12-16T18:30:20.329925+00:00
 
 vless://9e42c913-9d18-46ba-8017-93bcd6fce6c2@leviko-de4263.shopingggg.ir:8443?security=reality&encryption=none&pbk=KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.github.com&sid=10e6b484e4ec#%5B%F0%9F%87%A8%F0%9F%87%AB%20CF%5D%20VLESS-Reality%20%7C%20src%3Alalatinahub-mineral

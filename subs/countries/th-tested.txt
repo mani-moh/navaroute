@@ -1,12 +1,13 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1RoLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-16T06:51:20.510886+00:00
+# snapshot-time: 2026-12-16T18:30:20.329925+00:00
 
+vmess://eyJhaWQiOiAiMCIsICJuZXQiOiAidGNwIiwgInNjeSI6ICJhdXRvIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJwcyI6ICJb8J+HufCfh60gVEhdIFZNZXNzLXRjcCB8IHNyYzphdXRvbWVyZ2VwdWJsaWNub2Rlcy1saXN0IiwgImFkZCI6ICIxNTguMTczLjI0Ny4xMzAiLCAicG9ydCI6IDExMzcxLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1In0=
+vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIi8xMTEiLCAidGxzIjogIiIsICJzbmkiOiAiIiwgInBzIjogIlvwn4e58J+HrSBUSF0gVk1lc3Mtd3MgfCBzcmM6c3ViLTFhYjRkMGU3NGEiLCAiYWRkIjogIjguMjEzLjIxNS42OSIsICJwb3J0IjogNTM2MTIsICJpZCI6ICI3MTI4ZjZjOC03ODViLTRiNmUtZWExOS1jNTQzMzRlMzYzNDEifQ==
 vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?security=none&type=ws&path=%2Fzaya&host=d18hybc8il36ui.cloudfront.net&packetEncoding=xudp&sni=aisplay.ais.co.th#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-ws%20%7C%20src%3Abarabama-merged
 vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@99.86.77.60:80?security=none&type=ws&path=%2Fzaya&host=d18hybc8il36ui.cloudfront.net&packetEncoding=xudp#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-ws%20%7C%20src%3Abarabama-merged
 vless://12a4595e-70f1-4bbe-8ae8-eae3363c4891@aisplay.ais.co.th:80?security=none&type=ws&path=%2Fggf&host=dz1wsoabehhmc.cloudfront.net&packetEncoding=xudp#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-ws%20%7C%20src%3Abarabama-merged
 vless://12a4595e-70f1-4bbe-8ae8-eae3363c4891@aisplay.ais.co.th:80?type=ws&path=%2Fggf&host=dz1wsoabehhmc.cloudfront.net#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a
-vless://32fd1872-8ab2-44b8-ea16-183924347c12@aisplay.ais.co.th:80?security=none&type=ws&path=%2Fhag&host=dqui7e5fwurxg.cloudfront.net&packetEncoding=xudp&sni=aisplay.ais.co.th#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-ws%20%7C%20src%3Abarabama-merged
 vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?security=none&type=ws&path=%2Fyay&host=d37bawnvqx75hf.cloudfront.net&packetEncoding=none#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-ws%20%7C%20src%3Abarabama-merged
 vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?type=ws&path=%2Fyay&host=d37bawnvqx75hf.cloudfront.net#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a
 vmess://eyJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAibmV0IjogIm5vbmUiLCAicGF0aCI6ICIiLCAic2N5IjogImF1dG8iLCAic25pIjogIiIsICJ0bHMiOiAiIiwgInR5cGUiOiAiIiwgInYiOiAiMiIsICJwcyI6ICJb8J+HufCfh60gVEhdIFZNZXNzLW5vbmUgfCBzcmM6aGVsaWF0YXJvbWktY29uZmlnaHViLW1peGVkIiwgImFkZCI6ICIxMTkuNDYuNTEuNDUiLCAicG9ydCI6IDM3NTE1LCAiaWQiOiAiOWI3NmJjMzEtMTdhNS00NDU0LTkzNGEtOGQ1ZmI2MDJjZDcwIn0=
