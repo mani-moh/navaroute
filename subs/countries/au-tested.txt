@@ -1,8 +1,9 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0F1LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-17T14:43:48.393551+00:00
+# snapshot-time: 2026-12-17T20:07:15.408553+00:00
 
 vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.231:443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=yahoo.com&fp=chrome&security=reality&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&path=%2F#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-Reality%20%7C%20src%3Asub-7e49603060
+vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgInBzIjogIlvwn4em8J+HuiBBVV0gVk1lc3MtdGNwIHwgc3JjOmlnYXJlY2stc3MtYWxsIiwgImFkZCI6ICI4Ny44My4yMzUuOCIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSJ9
 trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan%20%7C%20src%3A0xradikal-all%20%7C%20186ms
 trojan://UX82473651@87.121.33.113:443?type=tcp&security=tls&sni=glad-mallard.otter826.click&allowInsecure=1#%5Bsource-claimed%5D%20%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3A0xradikal-all
 trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&type=tcp&fp=chrome#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3Abarabama-merged
@@ -15,14 +16,18 @@ trojan://UX82473651@87.121.33.113:443?sni=glad-mallard.otter826.click&type=tcp#%
 trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&type=tcp#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3Aau1rxx-v2ray-b64
 trojan://UX82473651@87.121.33.34:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan%20%7C%20src%3Asub-07d2577deb
 trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&allowInsecure=1#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan%20%7C%20src%3Asub-1df06b94c6
+trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&mux=1&security=tls&sni=inviting-serval.otter826.click#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan%20%7C%20src%3Amorpheus-best
 trojan://UX82473651@87.121.33.113:443?allowInsecure=1&security=tls&sni=glad-mallard.otter826.click#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan%20%7C%20src%3Asub-1ab4d0e74a
 trojan://UX82473651@87.121.33.113:443?allowInsecure=1&sni=glad-mallard.otter826.click&type=tcp#%5Bsource-claimed%5D%20%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3A0xradikal-all
 trojan://UX82473651@87.121.33.113:443?security=tls&sni=glad-mallard.otter826.click#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan%20%7C%20src%3Amorpheus-best
+trojan://UX82473651@87.121.33.206:443?fp=chrome&security=tls&sni=inviting-serval.otter826.click&type=tcp#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3Amorpheus-best
 trojan://UX82473651@glad-mallard.otter826.click:443?allowInsecure=1&mux=1&security=tls&sni=glad-mallard.otter826.click#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan%20%7C%20src%3Amorpheus-best
 trojan://UX82473651@inviting-serval.otter826.click:443?sni=inviting-serval.otter826.click&allowInsecure=1&type=tcp&fp=chrome#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3Abarabama-merged
 trojan://UX82473651@liked-doe.otter826.click:443?allowInsecure=1&mux=1&security=tls&sni=liked-doe.otter826.click#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan%20%7C%20src%3Amorpheus-best
 trojan://UX82473651@liked-doe.otter826.click:443?sni=liked-doe.otter826.click&type=tcp&fp=chrome#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3Abarabama-merged
 trojan://UX82473651@liked-doe.otter826.click:443?type=tcp#%5Bsource-claimed%5D%20%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3A0xradikal-all
+trojan://UX82473651@87.121.33.34:443?allowInsecure=1&sni=liked-doe.otter826.click#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan%20%7C%20src%3Asub-1c4e8c8bb3
+trojan://UX82473651@glad-mallard.otter826.click:443?type=tcp#%5Bsource-claimed%5D%20%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3A0xradikal-all
 trojan://UX82473651@87.121.33.34:443?allowInsecure=1&security=tls&sni=liked-doe.otter826.click#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan%20%7C%20src%3Asub-1ab4d0e74a
 trojan://UX82473651@87.121.33.34:443?allowInsecure=1&sni=liked-doe.otter826.click&type=tcp#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3Asub-1da795002d
 trojan://UX82473651@87.121.33.34:443?sni=liked-doe.otter826.click&type=tcp&fp=chrome#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3Abarabama-merged
@@ -32,6 +37,7 @@ trojan://UX82473651@87.121.33.206:443?security=tls&sni=inviting-serval.otter826.
 trojan://UX82473651@glad-mallard.otter826.click:443?sni=glad-mallard.otter826.click&allowInsecure=1&type=tcp&fp=chrome#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3Abarabama-merged
 trojan://UX82473651@liked-doe.otter826.click:443?sni=liked-doe.otter826.click&allowInsecure=1&type=tcp&fp=chrome#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3Abarabama-merged
 trojan://UX82473651@87.121.33.113:443?sni=glad-mallard.otter826.click&type=tcp&fp=chrome#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3Abarabama-merged
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@196.242.10.27:443?encryption=none&fp=chrome&headerType=none&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&security=reality&sid=3c32e1d148f1b29c&sni=8d3887t.nl25.h1clayd.shop&type=tcp#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-Reality%20%7C%20src%3Av2freehub-sub
 trojan://UX82473651@inviting-serval.otter826.click:443?allowInsecure=1&type=tcp#%5Bsource-claimed%5D%20%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20Trojan-tcp%20%7C%20src%3A0xradikal-all
 vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@196.242.10.27:443?encryption=none&fp=chrome&headerType=none&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&security=reality&sid=3c32e1d148f1b29c&sni=8d3887t.nl25.h1clayd.shop&type=tcp#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-Reality%20%7C%20src%3Abarabama-merged
 vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@196.242.10.27:443?encryption=none&fp=chrome&headerType=none&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&security=reality&sid=3c32e1d148f1b29c&sni=8d3887t.nl25.h1clayd.shop&type=tcp#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-Reality%20%7C%20src%3Av2freehub-sub

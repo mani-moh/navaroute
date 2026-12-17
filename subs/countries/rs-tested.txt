@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1JzLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-17T14:43:48.393551+00:00
+# snapshot-time: 2026-12-17T20:07:15.408553+00:00
 
 vmess://eyJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAicHMiOiAiW/Cfh7fwn4e4IFJTXSBWTWVzcy10Y3AgfCBzcmM6bW9oYW1tYWRhejItY29uZmlncyIsICJhZGQiOiAiODcuODYuMjEwLjE1IiwgInBvcnQiOiAxMTM3MSwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSJ9
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@store-s73x.sagereef.org:443?type=grpc&security=tls&fp=firefox&sni=store-s73x.sagereef.org&serviceName=mobile.api.Event#%5B%F0%9F%87%B7%F0%9F%87%B8%20RS%5D%20VLESS-grpc%20%7C%20src%3Alalatinahub-mineral

@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JnLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-17T14:43:48.393551+00:00
+# snapshot-time: 2026-12-17T20:07:15.408553+00:00
 
 vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@saas.sin.fan:443?fp=chrome&host=vp22.1145678.xyz&security=tls&sni=vp22.1145678.xyz&type=ws#%5B%F0%9F%87%A7%F0%9F%87%AC%20BG%5D%20VLESS-ws%20%7C%20src%3Aigareck-vless-full
 vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@saas.sin.fan:443?fp=chrome&host=vp5.1145678.xyz&path=%2Fservicefp%3Dchrome&security=tls&sni=vp5.1145678.xyz&type=ws#%5B%F0%9F%87%A7%F0%9F%87%AC%20BG%5D%20VLESS-ws%20%7C%20src%3Aigareck-vless-full
