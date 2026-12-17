@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRHIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-17T05:01:48.284848+00:00
+# snapshot-time: 2026-12-17T12:38:10.403060+00:00
 
 vless://d8ff41f9-a832-420e-8aca-b91e934e0c1c@79.174.95.135:5443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ads.x5.ru&fp=random&pbk=OtGux0Ty5TSzfIvlHVd4q_TdYbRUHKbS8WCxmpHJx18&sid=ccd99b11a8648b63&spx=%2F&type=tcp&headerType=none#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20VLESS-Reality%20%7C%20src%3Asub-3214a1813d
 vless://95abaefc-7861-417a-81b7-166cb788ce1a@217.16.16.160:47051?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api-maps.yandex.ru&fp=chrome&pbk=y8f0sznQFqvSOPFcFvPcQFfXbz0Ag10ySB4A88OXMy0&sid=effab4f3a0ed698e&type=tcp&headerType=none#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20VLESS-Reality%20%7C%20src%3Asub-1236bdffcd
@@ -455,7 +455,6 @@ vless://e928d85d-f223-0bb8-a1d2-a56e9fbd50e0@89.208.230.167:443?type=tcp&encrypt
 vless://54cc54b2-77ad-4541-b7b6-7ac2053b60d4@37.139.32.42:443?sni=max.ru&security=reality&sid=d78674aac58fe1f7&fp=chrome#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20VLESS-Reality%20%7C%20src%3Asub-1236bdffcd
 trojan://498e608a-7efa-4108-97f3-665c0f84f43b@jp.binguo.link:10814?security=tls&headerType=none&fp=chrome&type=tcp&sni=alibaba-node.cn#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://498e608a-7efa-4108-97f3-665c0f84f43b@us.binguo.link:10825?security=tls&headerType=none&fp=chrome&type=tcp&sni=alibaba-node.cn#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-trojan://b0c94dd5-0c4c-6e1e-7ecf-84c386f7c748@aged-silence-8d7d.tahaggs.workers.dev:443?type=ws&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan
 vless://a22f6494-f371-03e8-bad0-8df9594b8e45@5.188.142.9:443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=ads.x5.ru&fp=qq&security=reality&pbk=4CH3o5zOMcFNMbnwXnkAg0FFepmsc0QzhahXkUzb1ik&sid=d8c6b58bcbb0c323&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20VLESS-Reality%20%7C%20src%3Asub-1236bdffcd
 vless://2f7d7016-74e0-42d4-a0ac-6470322a4d33@51.250.44.57:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api-maps.yandex.ru&fp=chrome&pbk=gKP71Sngd6wzxOmzLdjsU-VW8BGKAS6AZSCrvUCASyk&sid=c5ae63ea7da57035&type=tcp&headerType=none#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20VLESS-Reality%20%7C%20src%3Asub-1236bdffcd
 vless://a22f6494-f371-03e8-bad0-8df9594b8e45@5.188.141.186:443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=ads.x5.ru&fp=chrome&security=reality&pbk=4CH3o5zOMcFNMbnwXnkAg0FFepmsc0QzhahXkUzb1ik&sid=d8c6b58bcbb0c323&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20VLESS-Reality%20%7C%20src%3Asub-1236bdffcd

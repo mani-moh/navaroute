@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIEJTIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-16T23:54:20.944024+00:00
+# snapshot-time: 2026-12-17T12:38:10.403060+00:00
 
 vless://4b96fef5-54c8-4d09-88e1-080e556f31e6@144.31.172.58:11443?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE&security=reality&sid=26ca0f0ba115925d&sni=141.0.187.4&type=tcp#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
 vless://e82fb509-5254-438d-a724-cbc2c8e79adc@185.117.0.42:49449?encryption=mlkem768x25519plus.native.0rtt.O-TIwxkPQkMV1zt2_Hz9ilAvacsVWb_-p2rjU403YUg&fp=edge&host=firefox.com&path=%2F&pbk=kLg4V-IvFJp4XgUXhRPhivNLEmcluGLvO4qjWoGkvAs&security=reality&sid=72e9a40fc021f365&sni=firefox.com&type=xhttp#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
@@ -24,7 +24,7 @@ trojan://1234567890@64.188.97.250:8443?security=tls&sni=kfm-bn0.pages.dev&insecu
 trojan://1234567890@144.31.213.59:8443?security=tls&sni=kfm-bn0.pages.dev&insecure=1&allowInsecure=1&type=ws&host=kfm-bn0.pages.dev&path=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20Trojan-ws%20%7C%20src%3Asub-1f52888eb1
 trojan://1234567890@89.169.9.177:2053?security=tls&sni=kfm-bn0.pages.dev&insecure=1&allowInsecure=1&type=ws&host=kfm-bn0.pages.dev&path=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20Trojan-ws%20%7C%20src%3Asub-1f52888eb1
 trojan://1234567890@194.28.226.153:8443?security=tls&sni=kfm-bn0.pages.dev&insecure=1&allowInsecure=1&type=ws&host=kfm-bn0.pages.dev&path=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20Trojan-ws%20%7C%20src%3Asub-1f52888eb1
-trojan://1234567890@103.27.157.111:8443?security=tls&sni=kfm-bn0.pages.dev&insecure=1&allowInsecure=1&type=ws&host=kfm-bn0.pages.dev&path=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20Trojan-ws%20%7C%20src%3Asub-1f52888eb1
+trojan://1234567890@103.27.157.111:8443?security=tls&sni=kfm-bn0.pages.dev&insecure=1&allowInsecure=1&type=ws&host=kfm-bn0.pages.dev&path=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan
 trojan://1234567890@178.236.243.101:8443?security=tls&sni=kfm-bn0.pages.dev&insecure=1&allowInsecure=1&type=ws&host=kfm-bn0.pages.dev&path=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20Trojan-ws%20%7C%20src%3Asub-1f52888eb1
 trojan://1234567890@202.61.226.121:2053?security=tls&sni=kfm-bn0.pages.dev&insecure=1&allowInsecure=1&type=ws&host=kfm-bn0.pages.dev&path=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20Trojan-ws%20%7C%20src%3Asub-1f52888eb1
 trojan://1234567890@194.87.227.66:8443?security=tls&sni=kfm-bn0.pages.dev&insecure=1&allowInsecure=1&type=ws&host=kfm-bn0.pages.dev&path=%2F%3Fed%3D2560%26https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20Trojan-ws%20%7C%20src%3Asub-1f52888eb1
