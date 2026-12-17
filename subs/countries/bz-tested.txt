@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0J6LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-17T07:53:00.975590+00:00
+# snapshot-time: 2026-12-17T14:43:48.393551+00:00
 
-vless://fc8c97f4-2864-4ded-9c16-c0393c49831a@45.135.235.255:443?encryption=none&fp=firefox&host=worker3.hefil40378.workers.dev&path=%2FFVY1GD1e5FxKmN08&security=tls&sni=worker3.hefil40378.workers.dev&type=ws#%5B%F0%9F%87%A7%F0%9F%87%BF%20BZ%5D%20VLESS-ws%20%7C%20src%3Asub-184e6c9568
