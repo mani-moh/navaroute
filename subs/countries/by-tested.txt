@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0J5LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-16T18:30:20.329925+00:00
+# snapshot-time: 2026-12-17T01:12:09.682582+00:00
 
 vless://b6e5dc56-836f-48c1-9163-b0b0b43b647d@178.172.227.228:14430?security=none&type=ws&path=%2Fvless&host=178.172.227.228&packetEncoding=xudp#%5B%F0%9F%87%A7%F0%9F%87%BE%20BY%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
 vless://8cef7621-c6f0-486e-b51d-59c30c5b0b25@95.128.71.79:10444?security=reality&type=tcp&packetEncoding=xudp&sni=ads.x5.ru&fp=safari&flow=xtls-rprx-vision&sid=8debcf36f1cc69ff&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&encryption=none#%5B%F0%9F%87%A7%F0%9F%87%BE%20BY%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
