@@ -1,4 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JzLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-17T20:07:15.408553+00:00
+# snapshot-time: 2026-12-18T01:05:36.848099+00:00
 
+vless://e21179eb-07f0-4ca9-85ad-85abb02f5275@179.236.128.138:443?encryption=none&flow=xtls-rprx-vision&pbk=iioJvLu4XsTJXZ0jolMA8nE-9OTeo0NFGaQlj-wHHwo&security=reality&sid=43b1f2475ca0f6ab&sni=cli3092.gb1-7gk.wcloud.su&type=tcp#%5B%F0%9F%87%A7%F0%9F%87%B8%20BS%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177

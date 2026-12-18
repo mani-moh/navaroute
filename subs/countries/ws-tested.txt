@@ -1,6 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1dzLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-17T20:07:15.408553+00:00
+# snapshot-time: 2026-12-18T01:05:36.848099+00:00
 
-vless://fa8bf33c-5684-499d-a793-83cadaa213c5@104.20.5.93:443?path=%2Fstream%2FNV_CORE%2F83cadaa213c5&security=tls&encryption=none&insecure=0&host=dkt9xnol9qmo.k67412042.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=dkt9xnol9qmo.k67412042.workers.dev#%5B%F0%9F%87%BC%F0%9F%87%B8%20WS%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs
-vless://18cf8db1-9f86-43f7-baa0-382efb7f2dfa@3h-unitedstates1.09vpn.com:80?security=none&type=ws&path=%2Fvless%2F&host=3h-unitedstates1.09vpn.com&packetEncoding=xudp&encryption=none#%5B%F0%9F%87%BC%F0%9F%87%B8%20WS%5D%20VLESS-ws%20%7C%20src%3Alalatinahub-mineral
+vless://d41c7039-c279-42f4-9d7f-f267a6bb8a76@48.102.219.181:443?path=%2Fshop%2Fcheckout%2Fmerge&security=tls&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=de132.tcpnet.fun#%5B%F0%9F%87%BC%F0%9F%87%B8%20WS%5D%20VLESS-ws%20%7C%20src%3Apasimand-config
