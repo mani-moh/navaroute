@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0NjLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-18T01:05:36.848099+00:00
+# snapshot-time: 2026-12-18T07:26:44.974463+00:00
 
 vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@d2.source-open.cc:443?mode=stream-up&path=%2Fqx7m2d&security=reality&encryption=none&extra=%7B%22mode%22%3A%22stream-up%22%2C%22extra%22%3A%7B%22noSSEHeader%22%3Atrue%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxBufferedPosts%22%3A30%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%7D%7D&pbk=x3hvcm2GsiqkNhYvWkqYSNU2e48z-FwE6DerH4N8qEA&host=d2.source-open.cc&fp=chrome&spx=%2F&type=xhttp&sni=d2.source-open.cc#%5B%F0%9F%87%A8%F0%9F%87%A8%20CC%5D%20VLESS-Reality%20%7C%20src%3Alalatinahub-mineral
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIndybWVsbXd4bGYuZ2t0ZXZscnF6bndwcW96eS5mYWJwZnM2Zmdpem1ub2poY3ZxeHdsLmt5dHJjZnpxbGE4N2d2Z3ZzNmM3a2pucnVidWguY2MiLCAicGF0aCI6ICIvdm1lc3MvIiwgInRscyI6ICIiLCAic25pIjogIndybWVsbXd4bGYuZ2t0ZXZscnF6bndwcW96eS5mYWJwZnM2Zmdpem1ub2poY3ZxeHdsLmt5dHJjZnpxbGE4N2d2Z3ZzNmM3a2pucnVidWguY2MiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImluc2VjdXJlIjogIjAiLCAidmNuIjogIiIsICJwY3MiOiAiIiwgInBzIjogIlvwn4eo8J+HqCBDQ10gVk1lc3Mtd3MgfCBzcmM6Ymx1ZWtuaWdodC1zdWIiLCAiYWRkIjogIjNoLWthemFraHN0YW4xLjA5dnBuLmNvbSIsICJwb3J0IjogODAsICJpZCI6ICI1NjdmNGJlNS0xMmFiLTQyZTEtYjhkOS1kYjZmZDFmZGQzMWMifQ==

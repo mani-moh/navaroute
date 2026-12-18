@@ -1,9 +1,10 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0RrLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-18T01:05:36.848099+00:00
+# snapshot-time: 2026-12-18T07:26:44.974463+00:00
 
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.198.7:52014?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%5B%F0%9F%87%A9%F0%9F%87%B0%20DK%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgInBzIjogIlvwn4ep8J+HsCBES10gVk1lc3MtdGNwIHwgc3JjOnN1Yi0wMTM5YWQ1OWM0IiwgImFkZCI6ICIxNDkuODguMTA5LjIiLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUifQ==
+vless://4001213f-540e-42b3-8b70-b812a6ae981f@9.205.153.93:443?security=reality&encryption=none&pbk=2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.msftconnecttest.com&sid=3e58f1cd0d95a553#%5B%F0%9F%87%A9%F0%9F%87%B0%20DK%5D%20VLESS-Reality%20%7C%20src%3Afarid-karimi-vless-iran
 vmess://eyJlbmNyeXB0aW9uIjogImF1dG8iLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAibmV0IjogInRjcCIsICJwcyI6ICJb8J+HqfCfh7AgREtdIFZNZXNzLXRjcCB8IHNyYzoweHJhZGlrYWwtYWxsIiwgImFkZCI6ICIxNDkuODguMTA5LjIiLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUifQ==
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.197.16:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&type=tcp#%5B%F0%9F%87%A9%F0%9F%87%B0%20DK%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
 vmess://eyJhaWQiOiAiMCIsICJob3N0IjogIiIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0ZXN0X25hbWUiOiAiMTM2IiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJuYW1lIjogInYyZ28gfCDwn4ep8J+HsCBESyB8IFZNRVNTIHwgNDgwIiwgInBzIjogIltzb3VyY2UtY2xhaW1lZF0gW/Cfh6nwn4ewIERLXSBWTWVzcy10Y3AgfCBzcmM6NG4wbnltb3UzLWFsbCIsICJhZGQiOiAiMTQ5Ljg4LjEwOS4yIiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1In0=

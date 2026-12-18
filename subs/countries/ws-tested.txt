@@ -1,5 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1dzLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-18T01:05:36.848099+00:00
+# snapshot-time: 2026-12-18T07:26:44.974463+00:00
 
 vless://d41c7039-c279-42f4-9d7f-f267a6bb8a76@48.102.219.181:443?path=%2Fshop%2Fcheckout%2Fmerge&security=tls&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=de132.tcpnet.fun#%5B%F0%9F%87%BC%F0%9F%87%B8%20WS%5D%20VLESS-ws%20%7C%20src%3Apasimand-config
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?host=site.check-looks.space&security=tls&sni=site.check-looks.space&type=ws&fp=qq#%5B%F0%9F%87%BC%F0%9F%87%B8%20WS%5D%20VLESS-ws%20%7C%20src%3Apasimand-config
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?fp=edge&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws#%5B%F0%9F%87%BC%F0%9F%87%B8%20WS%5D%20VLESS-ws%20%7C%20src%3Aigareck-vless-full
