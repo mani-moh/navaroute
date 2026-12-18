@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIENEIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-18T04:27:16.268451+00:00
+# snapshot-time: 2026-12-18T12:13:08.112286+00:00
 
 vless://130add98-f232-406d-8bab-a6b61293db07@104.18.38.104:8443?security=tls&fp=chrome&sni=magic2vpn.cc.cd&type=ws&headerType=none&host=magic2vpn.cc.cd&path=%2Fproxyip%3DProxyIP.JP.CMLiussss.net#%5B%F0%9F%87%A8%F0%9F%87%A9%20CD%5D%20VLESS-ws%20%7C%20src%3Aleon406-subcrawler-vless
 vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@104.24.95.193:443?security=tls&type=ws&path=%2F&host=snip.edgeoneai.cc.cd&packetEncoding=xudp&sni=snip.edgeoneai.cc.cd&fp=chrome&encryption=none#%5B%F0%9F%87%A8%F0%9F%87%A9%20CD%5D%20VLESS-ws%20%7C%20src%3Aleon406-subcrawler-vless
@@ -37,7 +37,7 @@ vless://428e3a9c-7ba6-4268-ae43-91c0e5b8d677@172.67.108.140:443?security=tls&fp=
 vless://428e3a9c-7ba6-4268-ae43-91c0e5b8d677@172.64.229.104:443?security=tls&fp=chrome&sni=cfnew.zxs1202.cc.cd&type=ws&headerType=none&host=cfnew.zxs1202.cc.cd&path=%2F%3Fed%3D2048#%5B%F0%9F%87%A8%F0%9F%87%A9%20CD%5D%20VLESS-ws%20%7C%20src%3Aleon406-subcrawler-vless
 vless://3c6fdda8-b5ae-4666-abd6-4e76449ea769@104.21.70.184:443?path=%2Fid-dnva&security=tls&encryption=none&insecure=0&host=somersby.pt.vf670.cc.cd&type=ws&allowInsecure=0&sni=somersby.pt.vf670.cc.cd#%5B%F0%9F%87%A8%F0%9F%87%A9%20CD%5D%20VLESS-ws%20%7C%20src%3Aleon406-subcrawler-vless
 vless://0970324b-8c61-4ae7-8c3f-385a6f1e17e4@209.38.46.202:8443?type=ws&encryption=none&host=vpn47.cc.cd&path=%2F&security=tls&sni=vpn47.cc.cd&fp=chrome#%5B%F0%9F%87%A8%F0%9F%87%A9%20CD%5D%20VLESS-ws%20%7C%20src%3Alalatinahub-mineral
-vless://b4adc526-acc0-4347-a836-0e179451c82d@107.174.181.241:9443?path=%2Fray&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=1&host=chunantong.cc.cd&fp=chrome&type=ws&allowInsecure=1&sni=chunantong.cc.cd#%5B%F0%9F%87%A8%F0%9F%87%A9%20CD%5D%20VLESS-ws%20%7C%20src%3Afarid-karimi-vless-iran
+vless://b4adc526-acc0-4347-a836-0e179451c82d@107.174.181.241:9443?path=%2Fray&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=1&host=chunantong.cc.cd&fp=chrome&type=ws&allowInsecure=1&sni=chunantong.cc.cd#%5B%F0%9F%87%A8%F0%9F%87%A9%20CD%5D%20VLESS-ws%20%7C%20src%3Asub-ab0cef52c8
 vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@104.19.53.46:443?sni=snip.edgeoneai.cc.cd&type=ws&host=snip.edgeoneai.cc.cd&path=%2Ffp%3Dchrome&security=tls#%5B%F0%9F%87%A8%F0%9F%87%A9%20CD%5D%20VLESS-ws%20%7C%20src%3Aleon406-subcrawler-vless
 vless://7b102311-43fd-4e8f-877e-8090623c101d@172.67.70.3:443?encryption=none&security=tls&type=ws&host=vp58.cc.cd&path=%2FTelegram%F0%9F%87%A8%F0%9F%87%B3+fp%3Dchrome&sni=vp58.cc.cd&fp=chrome#%5B%F0%9F%87%A8%F0%9F%87%A9%20CD%5D%20VLESS-ws%20%7C%20src%3Aleon406-subcrawler-vless
 vless://495c7195-85b8-498a-bf20-2ea9ce9175b5@172.64.152.10:443?sni=snip.edgeoneai.cc.cd&type=ws&host=snip.edgeoneai.cc.cd&path=%2Ffdip%3Dsstp%3A%2F%2Fvpn%3Avpn%40public-vpn-200.opengw.net%3A443fp%3Dchrome&security=tls#%5B%F0%9F%87%A8%F0%9F%87%A9%20CD%5D%20VLESS-ws%20%7C%20src%3Aleon406-subcrawler-vless

@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIENGIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-18T04:27:16.268451+00:00
+# snapshot-time: 2026-12-18T12:13:08.112286+00:00
 
 vless://7bd89378-1683-4103-96e1-fe5604d2cd62@185.166.104.3:443?encryption=none&security=tls&sni=HhWEWPPmQBSU.tkuy.ddns.net&alpn=h2%2Chttp%2F1.1&fp=firefox&type=grpc&serviceName=HhWEWPPmQBSU.tkuy.ddns.net&mode=gun#%5B%F0%9F%87%A8%F0%9F%87%AB%20CF%5D%20VLESS-grpc%20%7C%20src%3Asub-f66beda748
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogImdycGMiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAibWFpbC4xNTQ0LmlyIiwgInRscyI6ICJ0bHMiLCAic25pIjogIm1haWwuMTU0NC5pciIsICJhbHBuIjogIiIsICJwcyI6ICJb8J+HqPCfh6sgQ0ZdIFZNZXNzLWdycGMgfCBzcmM6c3ViLWY2NmJlZGE3NDgiLCAiYWRkIjogIjE4NS45OC4xMTMuMTYyIiwgInBvcnQiOiA4MDgwLCAiaWQiOiAiMDEyYWU1ODgtZTE2My00YjI0LWE0ZDAtNWVmMTBkZmIzZDg0In0=
@@ -8,7 +8,7 @@ vless://90a08010-1b6f-4589-a96a-e81b3f683e9b@15.197.140.28:2096?encryption=none&
 ss://YWVzLTI1Ni1nY206Rm9PaUdsa0FBOXlQRUdQ@38.75.136.108:7306#%5B%F0%9F%87%A8%F0%9F%87%AB%20CF%5D%20SS%20%7C%20src%3Agfpcom-ss
 vless://b0899eea-1090-48d3-84fb-4ac71b963b1f@95.156.252.110:80?encryption=none&security=reality&sni=csx.RpfHF.tk&fp=edge&pbk=r9xqYf3TXGXiuUiWewGsA2uMGgqC_WVZOn9WLojL10Q&sid=9d307375&spx=%2F&type=grpc&serviceName=slxyfscms&mode=gun#%5B%F0%9F%87%A8%F0%9F%87%AB%20CF%5D%20VLESS-Reality%20%7C%20src%3Asub-f66beda748
 vless://30f2d443-af46-4dd6-83c9-b5e17299ebd2@104.18.36.24:443?path=%2Fproxyip%3Dzani.yaemiko.ggff.net%2F%3F%2FShadowProxy66&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&host=carlotta.shoorekeeper.cloudns.org&fp=chrome&type=ws&sni=carlotta.shoorekeeper.cloudns.org#%5B%F0%9F%87%A8%F0%9F%87%AB%20CF%5D%20VLESS-ws%20%7C%20src%3Aelf2017spring-configshub
-vless://d342d11e-d424-4583-b36e-524ab1f0afa4@www.gov.se:2053?encryption=none&security=tls&sni=aryoovpn.commen-esoteric-0q.workers.dev&type=ws&host=aryoovpn.commen-esoteric-0q.workers.dev&path=%2F%3Fed%3D2560#%5B%F0%9F%87%A8%F0%9F%87%AB%20CF%5D%20VLESS-ws%20%7C%20src%3Asub-ea35dcb436
+vless://d342d11e-d424-4583-b36e-524ab1f0afa4@www.gov.se:2053?encryption=none&security=tls&sni=aryoovpn.commen-esoteric-0q.workers.dev&type=ws&host=aryoovpn.commen-esoteric-0q.workers.dev&path=%2F%3Fed%3D2560#%5B%F0%9F%87%A8%F0%9F%87%AB%20CF%5D%20VLESS-ws%20%7C%20src%3Asub-ab0cef52c8
 vless://3c215692-2d93-40a8-8b72-e5247bea27d1@172.67.182.157:2053?encryption=none&security=tls&sni=www.sarvdata.com&alpn=h2%2Chttp%2F1.1&fp=safari&type=grpc&serviceName=www.sarvdata.com&mode=gun#%5B%F0%9F%87%A8%F0%9F%87%AB%20CF%5D%20VLESS-grpc%20%7C%20src%3Asub-f66beda748
 ss://YWVzLTI1Ni1nY206UENubkg2U1FTbmZvUzI3@38.75.136.108:8091#%5B%F0%9F%87%A8%F0%9F%87%AB%20CF%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsUW5IRkFBcU1QdEhDTE1PZXdp@217.218.11.77:2083#%5B%F0%9F%87%A8%F0%9F%87%AB%20CF%5D%20SS%20%7C%20src%3Asub-f66beda748

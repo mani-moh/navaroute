@@ -1,8 +1,8 @@
 #profile-title: base64:TmF2YVJvdXRlIE1PIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-17T12:38:10.403060+00:00
+# snapshot-time: 2026-12-18T12:13:08.112286+00:00
 
-trojan://f2117e99-9b6e-47fd-b0a9-634a0b15b998@45.64.22.41:443?security=tls&sni=jgw2.gaox.ml#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20Trojan%20%7C%20src%3Aalirewa-config
+trojan://f2117e99-9b6e-47fd-b0a9-634a0b15b998@45.64.22.41:443?security=tls&sni=jgw2.gaox.ml#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20Trojan%20%7C%20src%3Ashabane-merged
 trojan://Z3YS0KxB8u5jgp736e834y3DaXwSOYzxlFDFqpNCaalDA9CEIRceZOCAnR2yTS@45.64.22.55:443?security=tls&sni=reooec.freetrade.link#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20Trojan%20%7C%20src%3Aargh73-sub475
 trojan://Z3YS0KxB8u5jgp736e834y3DaXwSOYzxlFDFqpNCaalDA9CEIRceZOCAnR2yTS@45.64.22.22:443?security=tls&sni=practice.meijireform.com&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://F3CSSRxD8uljgF73IAn34C3aE9wSqAzZDp5ZOCpxDBRacNYelOYayKTe826Xy0@45.64.22.55:443?security=tls&sni=stutter.freetrade.link#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20Trojan%20%7C%20src%3Aalirewa-config
