@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1NjLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-18T14:30:35.637462+00:00
+# snapshot-time: 2026-12-18T20:14:39.437398+00:00
 
 vless://5b20b66b-5e7e-4c00-a3b0-ce5de8611c4d@154.197.64.252:443?fp=firefox&host=worker3.simax49258.workers.dev&path=%2F6q9UJmS2CckAEFb1&security=tls&sni=worker3.simax49258.workers.dev&type=ws#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs
 vless://4af89b09-ce0c-4dab-b798-629d8b900af0@45.195.111.223:443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=storage.yandex.net&fp=chrome&security=reality&pbk=7zd9mJilgjOrg_ohtw23Vmio-pdnYqeP_r-kiWt87Cg&sid=f4b4a6365558ea2e&path=%2F#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
