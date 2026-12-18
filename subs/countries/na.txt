@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIE5BIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-17T21:55:34.908282+00:00
+# snapshot-time: 2026-12-18T04:27:16.268451+00:00
 
 trojan://2Telegram-id-DarkVPNpro@104.16.58.135:8443?security=tls&sni=nipeream6ioon-deadrengpartone-lmpossibl33.arshaproplus.cf&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=grpc&serviceName=Telegram-id-DarkVPNpro-Telegram-id-DarkVPNpro-Telegram-id-DarkVPNpro#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://IRnRhGfXmw@162.159.128.233:2087?security=tls&sni=trLtRLju26.pouriya.cf&allowInsecure=1&fp=chrome&type=grpc&serviceName=Amsterdam#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
@@ -16,7 +16,6 @@ trojan://74811f39-8f69-4334-9e0f-a8a25d7413c1@[2606:4700:3035::6815:111e]:993?se
 trojan://BO7e2KO_KlAjuJY-HYoabQ@104.21.3.201:443?security=tls&sni=n37-at.netzrun.com&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://YWVzLTEyOC1nY206VGVsZWdyYW06QFpFRE1PREVPTg@104.21.72.166:25365#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://8380da47-5632-4b0a-8047-b0939f797112@172.66.213.38:2087?security=tls&sni=hamrah.havafaza.shop&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-ss://YWVzLTEyOC1nY206MUQyb2g4JHMzYkJw@104.16.196.41:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://15c2491a-01d2-4d36-b4c4-7095682368cd@162.159.129.67:443?security=tls&sni=sublinkhiddifyc1.makingirangreatagain.com&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=ypSUmDMymGhCQONXdAX1q#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 ss://YWVzLTEyOC1nY206ZTRlNjBhMGUtMmQ4OS00ZjVkLTgwZTctYjhmNmEyZDViMjU3@[2a06:98c1:3120::1]:51304#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://656bcdfe-ae09-4170-a36e-1685ee10b26f@104.26.3.186:2083?security=tls&sni=freeinternetforeveryone.segaro.tech&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
@@ -48,7 +47,6 @@ ss://YWVzLTEyOC1nY206ZTRlNjBhMGUtMmQ4OS00ZjVkLTgwZTctYjhmNmEyZDViMjU3@188.114.97
 trojan://42d16502-7c48-469f-b646-5dc493081837@172.67.186.42:8443?security=tls&sni=cdn.boveiry.cloud&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=d9l6T1bI7fvRfbZJjb#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://15c2491a-01d2-4d36-b4c4-7095682368cd@172.64.145.237:443?security=tls&sni=sublinkhiddifyc1.makingirangreatagain.com&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=ypSUmDMymGhCQONXdAX1q#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://1cb996c8-e5bf-40d2-9a3c-149b3b721c5f@188.114.97.1:49487?security=none&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-ss://YWVzLTEyOC1nY206NU03eG5sXnY5U0xM@104.16.77.52:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://24f10d2e-5c81-4606-b124-6aa830a55dbf@[2a06:98c1:3121::1]:2096?security=tls&sni=channel.v2bamdad.tech&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=lK1wclmJRbMxj4FxIzvwxUDoX#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNzRYRkFMTEx1dzZtNUlB@104.17.42.10:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://NEgvuB7rfA@[::ffff]:108?security=tls&sni=thrn.piyazjafari.cfd&allowInsecure=1&fp=chrome&type=grpc&serviceName=id-telegram-tehron98#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
@@ -73,13 +71,11 @@ trojan://id-chanel-tehron98-tehron98-tehron98-tehron98-tehron98-tehron98-tehron9
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNzRYRkFMTEx1dzZtNUlB@162.159.128.233:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0akI4M3J0M2kwakd6M3BtQUc3cw@[2606:4700:20::ac43:49a3]:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://50e10abd-3920-42a6-ad0c-6ec731d8c826@104.16.133.220:443?security=tls&sni=golinkwuxian.top&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpheERpRkc3MkRZNXE5TC8zbm8zN0xoOVpiMU1TMFZ1UWZzVm1WN1F1OXBVPQ@173.245.58.100:8080#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://15c2491a-01d2-4d36-b4c4-7095682368cd@104.18.42.19:443?security=tls&sni=sublinkhiddifyc1.makingirangreatagain.com&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=ypSUmDMymGhCQONXdAX1q#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://pHM6lQGOG7@[2606:4700:4400::ac40:961c]:443?security=tls&sni=de.melov2ray.shop&alpn=http%2F1.1%2Ch2&allowInsecure=1&fp=chrome&type=grpc#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://TJCfE7Mx2YcA8kX8zg@172.67.145.83:4003?security=tls&sni=uk1.chuqiangtou.net&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://24f10d2e-5c81-4606-b124-6aa830a55dbf@188.114.96.1:2096?security=tls&sni=channel.v2bamdad.tech&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=lK1wclmJRbMxj4FxIzvwxUDoX#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 ss://YWVzLTI1Ni1nY206Y2RjNzRhN2NjZGU4@43.243.102.6:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
-trojan://29ea82cf-f956-42b2-a5dc-35feea39e7ff@104.21.39.134:443?security=tls&sni=glc-hkt1.windowsupdatea.com&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://mainssh-Gftgfvy@172.66.128.32:443?security=tls&sni=catws.mainssh.xyz&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://8380da47-5632-4b0a-8047-b0939f797112@104.16.4.103:2087?security=tls&sni=mokhaber.havafaza.shop&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://YWVzLTEyOC1nY206ZTRlNjBhMGUtMmQ4OS00ZjVkLTgwZTctYjhmNmEyZDViMjU3@188.114.97.1:24942#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
@@ -136,7 +132,6 @@ trojan://6DU5YtGPiOYc8DvCY3w8Pw@172.67.193.36:2053?security=tls&sni=xp.foxitm.sb
 trojan://b549cca9-95f1-46cd-a910-6d7d7d59fad3@104.19.255.51:2053?security=tls&sni=Mc3PGEydsUVj.ashorayiha.xyz&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=cBisfcNRsDx7NNdFMcOSTd6DE#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://e16e9768-240f-4ff2-8c29-36d220ed2aa4@172.66.43.139:443?security=tls&sni=msnghdfy4c1.iraniancpi.uk&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=4xLDSO3FrWl2DhrWGqHh74mj#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://WwO6VNfw7v@[2606:4700::6812:1c07]:2086?security=none&allowInsecure=1&fp=chrome&type=httpupgrade&path=%2FAsuS.CoM%3Fed%3D32846&host=google.com.telewebion.com.bmi.ir.fast.com.asus.com-icg738.lavazemkhoshina.ir.#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-httpupgrade%20%7C%20src%3Agfpcom-trojan
-trojan://f2191442-1436-3d79-801e-80d8de896c73@172.67.164.181:443?security=tls&sni=jp2-july.88888802.xyz&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprc2pmdXchc29wIw@104.24.177.7:9098#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://your_password@[2606:4700:3032::6815:7f1]:443?security=tls&sni=aws-ar-buenosaires-1.f1cflineb.com&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://pHM6lQGOG7@[2606:4700:4400::6812:25e4]:443?security=tls&sni=de.melov2ray.shop&alpn=http%2F1.1%2Ch2&allowInsecure=1&fp=chrome&type=grpc#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
@@ -154,7 +149,6 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkak9QTEptTFlCTUtFSGV5bnZ3SDJEUDYra05QMk9VdEY
 trojan://TJCfE7Mx2YcA8kX8zg@[2606:4700:3030::6815:477e]:4003?security=tls&sni=uk1.chuqiangtou.net&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5RmJMRVo2SHBwQjgzT3BFb2MrbW8zYThqdEFYdGRwSDVqZ1BhSUVpbWlVPQ@[::ffff]:37#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://42d16502-7c48-469f-b646-5dc493081837@104.19.54.50:8443?security=tls&sni=cdn.boveiry.cloud&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=d9l6T1bI7fvRfbZJjb#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
-ss://YWVzLTEyOC1nY206OUIyb2g4XnNfYkJw@104.16.88.141:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://42d16502-7c48-469f-b646-5dc493081837@104.21.19.124:8443?security=tls&sni=cdn.boveiry.cloud&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=d9l6T1bI7fvRfbZJjb#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://1cb996c8-e5bf-40d2-9a3c-149b3b721c5f@[2a06:98c1:3121::1]:49487?security=none&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptcHMzRndtRGpMcldhT1Zn@[2a06:98c1:3121::1]:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
@@ -175,15 +169,12 @@ trojan://b549cca9-95f1-46cd-a910-6d7d7d59fad3@104.21.19.124:2053?security=tls&sn
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1ZXZsd1g5UXVad2hvSmJvUWpPUTlZcGQxcVp2WEZQSlB2dThBMTdvU0xJPQ@[::ffff]:13#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://15c2491a-01d2-4d36-b4c4-7095682368cd@[2606:4700::6812:b950]:443?security=tls&sni=sublinkhiddifyc1.makingirangreatagain.com&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=ypSUmDMymGhCQONXdAX1q#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 ss://YWVzLTI1Ni1nY206ZTRlNjBhMGUtMmQ4OS00ZjVkLTgwZTctYjhmNmEyZDViMjU3@188.114.97.1:48322#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
-trojan://91d7b973-630c-492f-9600-719f6a70f01e@104.16.132.167:443?security=tls&sni=e1.777655.xyz&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://0efdcf2f-e274-4305-ac82-b489162ec929@[2a06:98c1:3120::1]:30010?security=tls&sni=www.download.windowsupdate1.com&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNzRYRkFMTEx1dzZtNUlB@104.16.219.230:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2VjVYMTNKNVltUzlIV0Z0eGZCV2cxQ1NId0I4TFZaVGZPVkdXWUdIV0NJPQ@172.67.172.115:8880#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpqYXZkY08xa3ZtY0pSV0RlUGRqTTBBVVlkem14ZG1HUXRTS2Y5TWdyUlhNPQ@[::ffff]:344#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://pHM6lQGOG7@[2606:4700:4400::6812:202f]:443?security=tls&sni=de.melov2ray.shop&alpn=http%2F1.1%2Ch2&allowInsecure=1&fp=chrome&type=grpc#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
-trojan://5041df4c-b3ae-481d-adf9-79b39f4810f2@104.26.14.85:2083?security=tls&sni=taqboostan.zagros.top&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://YWVzLTI1Ni1nY206ZTRlNjBhMGUtMmQ4OS00ZjVkLTgwZTctYjhmNmEyZDViMjU3@188.114.96.1:37213#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
-trojan://5041df4c-b3ae-481d-adf9-79b39f4810f2@172.67.148.211:2083?security=tls&sni=taqboostan.zagros.top&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=OVmkPBATL0FOwZU9iYzyeZwbq#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2VjVYMTNKNVltUzlIV0Z0eGZCV2cxQ1NId0I4TFZaVGZPVkdXWUdIV0NJPQ@104.21.47.202:8880#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://1cb996c8-e5bf-40d2-9a3c-149b3b721c5f@188.114.96.1:49487?security=none&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://r8CTEc4F7K@172.67.196.170:2083?security=tls&sni=speedtestneternanewsggffnetemailcloudflarecomexpresstvsoft98ir.expresstv.ggff.net&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
@@ -217,11 +208,9 @@ ss://YWVzLTI1Ni1nY206ZTRlNjBhMGUtMmQ4OS00ZjVkLTgwZTctYjhmNmEyZDViMjU3@188.114.96
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMWFhNTlhNi1kMzc1LTQzMTktYjk0OC0xNGY1MTVkYjJlNTA@172.67.145.153:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://24f10d2e-5c81-4606-b124-6aa830a55dbf@[2a06:98c1:3120::1]:2096?security=tls&sni=channel.v2bamdad.tech&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=lK1wclmJRbMxj4FxIzvwxUDoX#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://253c57b0-fe58-4c17-86bf-ba60b3612cc7@104.21.43.93:443?security=tls&sni=rack.lovanjok.mom&allowInsecure=1&fp=chrome&type=grpc&serviceName=GVkY5t9l8eo6FUtxEo9pRQp7hi#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0akI4M3J0M2kwakd6M3BtQUc3cw@172.67.73.163:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://15c2491a-01d2-4d36-b4c4-7095682368cd@[2606:4700::6812:79e8]:443?security=tls&sni=sublinkhiddifyc1.makingirangreatagain.com&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=ypSUmDMymGhCQONXdAX1q#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://f91f38bb-72d5-4f3e-8311-1788986293f5@104.21.43.13:443?security=tls&sni=iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpnc.iran-mehr14.ir&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=2pxF1YL0obWgOVYsTfLJX3ihXJUp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://1ZTbMoSRnm@104.17.239.159:2083?security=tls&sni=mIkAsa.mEgAfAiR.sToRe&alpn=h3%2Ch2%2Chttp%2F1.1&allowInsecure=1&fp=chrome&type=grpc&serviceName=%2FTelegram%3A%40MikasaVPN#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
-ss://YWVzLTEyOC1nY206U3dQZmMyMkc4M19z@104.16.96.41:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://5528de7e9efc37a45714fe24d7c2d7a5d19dc55a1ad162a7372d7595a14e998f@172.67.143.221:443?security=tls&sni=m1.ifixripper.link&allowInsecure=1&fp=chrome&type=grpc&serviceName=a47af5e1-0ae6-4e98-85b5-0e3c32dda445___bf4e49304c8193d16c7551b1f84aee3a#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://Wt8RvkTUX4@172.67.173.148:34607?security=tls&sni=qwe.rizaylink.lol&alpn=h2%252%D8%AA%D9%85%D9%88%D9%85%D8%B4%D8%AF%D9%87&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://Wt8RvkTUX4@[2606:4700:3034::6815:1ec8]:34607?security=tls&sni=qwe.rizaylink.lol&alpn=h2%252%D8%AA%D9%85%D9%88%D9%85%D8%B4%D8%AF%D9%87&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
@@ -288,7 +277,6 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNzRYRkFMTEx1dzZtNUlB@104.17.88.212:443#%5B%
 trojan://saMgiangGt@141.101.114.98:443?security=tls&sni=teo.history-paint.art&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=grpc17224#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://7884d564-5873-4321-9fad-b5f82236d79e@173.245.58.170:443?security=tls&sni=1.digikala.sbs&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=grpc&serviceName=dxgVtBfHcBj8UXo#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNzRYRkFMTEx1dzZtNUlB@162.159.135.232:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU@1.1.1.1:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://7397ca10-3fa4-459c-9f58-330800df292b@162.159.1.94:443?security=tls&sni=LMhaB78l0tTw.lowerpingservise.ir&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=kg1gATzuCPEFTHvPRBHib3OF#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 ss://YWVzLTEyOC1nY206ZTRlNjBhMGUtMmQ4OS00ZjVkLTgwZTctYjhmNmEyZDViMjU3@[2a06:98c1:3120::1]:64378#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://tehron98-id-telegram-tehron98-id-telegram-tehron98-id-telegram-tehron98-id-telegram@[::ffff]:140?security=tls&sni=thrn.piyazjafari.cfd&allowInsecure=1&fp=chrome&type=grpc&serviceName=id-telegram-tehron98#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
