@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0h1LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-19T18:00:30.296543+00:00
+# snapshot-time: 2026-12-19T20:48:26.732324+00:00
 
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJwcyI6ICJb8J+HrfCfh7ogSFVdIFZNZXNzLXRjcCB8IHNyYzpzdWItMDEzOWFkNTljNCIsICJhZGQiOiAiMjEyLjExLjI5LjM1IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1In0=
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.229.35.16:52014?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%5B%F0%9F%87%AD%F0%9F%87%BA%20HU%5D%20VLESS-Reality%20%7C%20src%3Asub-42245810b7
