@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0F6LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-19T13:42:05.554566+00:00
+# snapshot-time: 2026-12-19T18:00:30.296543+00:00
 
 vless://b02d9904-6116-4060-85d8-1cf2028f9ea8@180.149.45.176:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=180.149.45.176&fp=firefox&pbk=VmrxtOco0UgMWpcmMdy55El4RoeC8lTI_xrB-5ijuG0&sid=aef43f6a64b069ee#%5B%F0%9F%87%A6%F0%9F%87%BF%20AZ%5D%20VLESS-Reality%20%7C%20src%3Atg-ffreecoffee
