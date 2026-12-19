@@ -1,5 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0NuLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-18T20:14:39.437398+00:00
+# snapshot-time: 2026-12-19T00:58:31.185076+00:00
 
 vless://6860a77e-bade-46f9-a014-07a9d5403e1f@116.206.93.33:443?security=reality&encryption=none&sni=www.apple.com&fp=safari&pbk=QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI&sid=9b395e284c122848&flow=xtls-rprx-vision#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
+vless://45e66283-51ea-4184-8104-bef27b73b989@82.24.145.129:443?type=grpc&security=reality&fp=firefox&pbk=Yqs9edYPQf-n9aL3XUk89Bi-1LmOb12n_xEKds6WXUY&sid=88c86fe6c5ac2b31&sni=ffde8dg.es21.yarrowly.pics&mode=gun&serviceName=f281e9617e16#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
+trojan://05bf7037-a3d0-3d4a-96ea-fc4787f798e0@scloud42.jafiyun.world:22042?security=tls&sni=scloud42.jafiyun.world#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20Trojan%20%7C%20src%3Asub-654534efa6
