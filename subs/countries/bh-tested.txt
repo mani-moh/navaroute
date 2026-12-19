@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JoLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-19T07:08:45.889714+00:00
+# snapshot-time: 2026-12-19T13:42:05.554566+00:00
 
-vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@212.2.39.52:443?security=reality&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&sid=3c32e1d148f1b29c&fp=chrome&sni=8d3887t.nl25.h1clayd.shop&type=tcp&headerType=none&host=8d3887t.nl25.h1clayd.shop&path=%2F#%5B%F0%9F%87%A7%F0%9F%87%AD%20BH%5D%20VLESS-Reality%20%7C%20src%3Asub-3d14def1fc

@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JsLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-19T07:08:45.889714+00:00
+# snapshot-time: 2026-12-19T13:42:05.554566+00:00
 
-trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@1.165.9.27:443?security=tls&sni=zephyr-tw2.bpca2026.top&type=ws&host=zephyr-tw2.bpca2026.top&path=%2Fimages#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20Trojan-ws%20%7C%20src%3Aigareck-ss-all
+vless://9f0ae76a-6afb-4ac4-b545-1a25f01d594e@u3.000000805.kdns.fr:443?type=xhttp&security=tls&fp=chrome&sni=u3.000000805.kdns.fr&path=%2F46asRZ6504vrn9Qs0vTgoOjjtzZc&host=u3.000000805.kdns.fr&mode=auto#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-xhttp%20%7C%20src%3Aigareck-vless-full
 vless://6461860a-d367-4d47-8e82-7d8e1047a152@8.35.211.238:2053?fp=chrome&host=aier.eu.cc&path=%2F&security=tls&sni=aier.eu.cc&type=ws#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-ws%20%7C%20src%3Asub-ab0cef52c8
