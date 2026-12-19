@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0xrLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-19T00:58:31.185076+00:00
+# snapshot-time: 2026-12-19T07:08:45.889714+00:00
 
 vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.24.196.20:8080?type=ws&path=%2F&host=free.nadun.store#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@8.6.112.86:8080?security=none&type=ws&host=free.nadun.store&path=%2F&sni=free.nadun.store#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-ws%20%7C%20src%3Asub-8d286d311a
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@170.114.45.6:8080?security=false&type=ws&host=free.nadun.store&path=%2F&fp=chrome#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-ws%20%7C%20src%3Asub-0139ad59c4
