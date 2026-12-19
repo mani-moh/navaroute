@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIE5BIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-18T21:44:37.159742+00:00
+# snapshot-time: 2026-12-19T04:20:50.309200+00:00
 
 trojan://2Telegram-id-DarkVPNpro@104.16.58.135:8443?security=tls&sni=nipeream6ioon-deadrengpartone-lmpossibl33.arshaproplus.cf&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=grpc&serviceName=Telegram-id-DarkVPNpro-Telegram-id-DarkVPNpro-Telegram-id-DarkVPNpro#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://IRnRhGfXmw@162.159.128.233:2087?security=tls&sni=trLtRLju26.pouriya.cf&allowInsecure=1&fp=chrome&type=grpc&serviceName=Amsterdam#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
@@ -278,7 +278,6 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNzRYRkFMTEx1dzZtNUlB@104.17.88.212:443#%5B%
 trojan://saMgiangGt@141.101.114.98:443?security=tls&sni=teo.history-paint.art&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=grpc17224#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://7884d564-5873-4321-9fad-b5f82236d79e@173.245.58.170:443?security=tls&sni=1.digikala.sbs&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=grpc&serviceName=dxgVtBfHcBj8UXo#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpXNzRYRkFMTEx1dzZtNUlB@162.159.135.232:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
-trojan://7397ca10-3fa4-459c-9f58-330800df292b@162.159.1.94:443?security=tls&sni=LMhaB78l0tTw.lowerpingservise.ir&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=kg1gATzuCPEFTHvPRBHib3OF#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 ss://YWVzLTEyOC1nY206ZTRlNjBhMGUtMmQ4OS00ZjVkLTgwZTctYjhmNmEyZDViMjU3@[2a06:98c1:3120::1]:64378#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://tehron98-id-telegram-tehron98-id-telegram-tehron98-id-telegram-tehron98-id-telegram@[::ffff]:140?security=tls&sni=thrn.piyazjafari.cfd&allowInsecure=1&fp=chrome&type=grpc&serviceName=id-telegram-tehron98#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://2dbd2a10-9512-4b60-84e6-5d9926a9fe5b@104.18.203.232:2083?security=tls&sni=laenatbar.seyedalikhameneibinamous.site&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan

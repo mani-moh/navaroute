@@ -1,18 +1,17 @@
 #profile-title: base64:TmF2YVJvdXRlIE1PIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-18T21:44:37.159742+00:00
+# snapshot-time: 2026-12-19T04:20:50.309200+00:00
 
-trojan://f2117e99-9b6e-47fd-b0a9-634a0b15b998@45.64.22.41:443?security=tls&sni=jgw2.gaox.ml#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20Trojan%20%7C%20src%3Ashabane-merged
 trojan://Z3YS0KxB8u5jgp736e834y3DaXwSOYzxlFDFqpNCaalDA9CEIRceZOCAnR2yTS@45.64.22.55:443?security=tls&sni=reooec.freetrade.link#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20Trojan%20%7C%20src%3Aargh73-sub475
 trojan://Z3YS0KxB8u5jgp736e834y3DaXwSOYzxlFDFqpNCaalDA9CEIRceZOCAnR2yTS@45.64.22.22:443?security=tls&sni=practice.meijireform.com&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-vless://b0651b2b-9e49-490e-9581-14d0ae09fe1e@mo001.dw.sh-cloudflare.sbs:16607?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cdn-dynmedia-1.microsoft.com&fp=chrome&pbk=n-9ICY3eHfejTce069yLve4IC-7HHrr47kg7mMvdPh4&sid=b98f6f3a#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20VLESS-Reality%20%7C%20src%3Aigareck-vless-full
+vless://b0651b2b-9e49-490e-9581-14d0ae09fe1e@mo001.dw.sh-cloudflare.sbs:16607?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cdn-dynmedia-1.microsoft.com&fp=chrome&pbk=n-9ICY3eHfejTce069yLve4IC-7HHrr47kg7mMvdPh4&sid=b98f6f3a#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20VLESS-Reality%20%7C%20src%3Asub-42245810b7
 trojan://F3CSSRxD8uljgF73IAn34C3aE9wSqAzZDp5ZOCpxDBRacNYelOYayKTe826Xy0@45.64.22.55:443?security=tls&sni=stutter.freetrade.link#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20Trojan%20%7C%20src%3Aalirewa-config
-vmess://eyJ2IjogIjIiLCAidHlwZSI6ICJhdXRvIiwgImFpZCI6ICIwIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIiIsICJob3N0IjogIiIsICJ0bHMiOiAidGxzIiwgInBzIjogIlvwn4ey8J+HtCBNT10gVk1lc3Mtd3MgfCBzcmM6c3ViLWU1YWM3Y2E4MGMiLCAiYWRkIjogIjQ1LjY0LjIyLjYiLCAicG9ydCI6IDQ0MywgImlkIjogImZmZmZmZmZmLWZmZmYtZmZmZi1mZmZmLWZmZmZmZmZmZmZmZiJ9
+vmess://eyJ2IjogIjIiLCAidHlwZSI6ICJhdXRvIiwgImFpZCI6ICIwIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIiIsICJob3N0IjogIiIsICJ0bHMiOiAidGxzIiwgInBzIjogIlvwn4ey8J+HtCBNT10gVk1lc3Mtd3MgfCBzcmM6c3ViLWFiMGNlZjUyYzgiLCAiYWRkIjogIjQ1LjY0LjIyLjYiLCAicG9ydCI6IDQ0MywgImlkIjogImZmZmZmZmZmLWZmZmYtZmZmZi1mZmZmLWZmZmZmZmZmZmZmZiJ9
 vless://b0651b2b-9e49-490e-9581-14d0ae09fe1e@mo001.dw.sh-cloudflare.sbs:16607?type=tcp%5Cu0026security%3Dreality%5Cu0026flow%3Dxtls-rprx-vision%5Cu0026sni%3Dcdn-dynmedia-1.microsoft.com%5Cu0026fp%3Dchrome%5Cu0026pbk%3Dn-9ICY3eHfejTce069yLve4IC-7HHrr47kg7mMvdPh4%5Cu0026sid%3Db98f6f3a#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20VLESS-tcp%5Cu0026security%3Dreality%5Cu0026flow%3Dxtls-rprx-vision%5Cu0026sni%3Dcdn-dynmedia-1.microsoft.com%5Cu0026fp%3Dchrome%5Cu0026pbk%3Dn-9ICY3eHfejTce069yLve4IC-7HHrr47kg7mMvdPh4%5Cu0026sid%3Db98f6f3a%20%7C%20src%3Amorpheus-iran
 trojan://49687a13-99f0-4772-a1f8-af100f4687de@122.100.151.50:10443?security=tls&sni=macau.hapchung.com&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo5d3M5RjRNS05zTHhwTWpiVFYzag@45.64.22.55:443#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://Z3YS0KxB8u5jgp736e834y3DaXwSOYzxlFDFqpNCaalDA9CEIRceZOCAnR2yTS@45.64.22.37:443?security=tls&sni=corporal.meijireform.com&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://xSYy8KOpEyOjgaNFCeC3a72DS6wBAcz90pDZRRSXnxquIFZlT5433ClYD38aeA@45.64.22.55:443?security=tls&sni=yokoha.freetrade.link#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20Trojan%20%7C%20src%3Aalirewa-config
 trojan://Z3YS0KxB8u5jgp736e834y3DaXwSOYzxlFDFqpNCaalDA9CEIRceZOCAnR2yTS@45.64.22.23:443?security=tls&sni=reooec.freetrade.link#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20Trojan%20%7C%20src%3Aalirewa-config
-trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33028?security=tls&sni=bing.com&allowInsecure=1#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20Trojan%20%7C%20src%3Asub-1ab4d0e74a
+trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33028?security=tls&sni=bing.com&allowInsecure=1#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20Trojan%20%7C%20src%3Agfpcom-trojan
 trojan://Z3YS0KxB8u5jgp736e834y3DaXwSOYzxlFDFqpNCaalDA9CEIRceZOCAnR2yTS@45.64.22.5:443?security=tls&sni=motivate.meijireform.com&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B2%F0%9F%87%B4%20MO%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
