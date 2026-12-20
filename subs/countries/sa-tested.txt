@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1NhLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-19T20:48:26.732324+00:00
+# snapshot-time: 2026-12-20T00:14:30.016451+00:00
 
-vless://bc91db10-1fa1-4af2-8210-19f289214eb1@fin2.nfnpx.online:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=fin2.nfnpx.online&fp=firefox&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&sid=c47eebaddf019503&spx=%2F&type=tcp&headerType=none#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6

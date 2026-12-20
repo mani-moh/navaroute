@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgUHJvdG9jb2xzL1R1aWMtVGVzdGVkIChQYXR0biBSZWFscGluZyk=
 #profile-update-interval: 2
-# snapshot-time: 2026-12-19T20:48:26.732324+00:00
+# snapshot-time: 2026-12-20T00:14:30.016451+00:00
 
 tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.70.193:33556?sni=quick2.634570.xyz&congestion_control=bbr&udp_relay_mode=native&alpn=h3#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20TUIC%20%7C%20src%3A0xradikal-all
 tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.124.153:33556?alpn=h3&congestion_control=cubic&sni=quick2.634570.xyz&sub_tag=B004-260618&udp=true&udp_relay_mode=native#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20TUIC%20%7C%20src%3Abarabama-merged

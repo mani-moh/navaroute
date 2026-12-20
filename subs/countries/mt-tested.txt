@@ -1,5 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL010LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-19T20:48:26.732324+00:00
+# snapshot-time: 2026-12-20T00:14:30.016451+00:00
 
+vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJob3N0IjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgInR5cGUiOiAibm9uZSIsICJwYXRoIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAicHMiOiAiW/Cfh7Lwn4e5IE1UXSBWTWVzcy10Y3AgfCBzcmM6aWdhcmVjay1zcy1hbGwiLCAiYWRkIjogIjQ1LjQzLjIwNi42IiwgInBvcnQiOiAxMTM3MSwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSJ9
 vless://7967bf59-57e3-4cde-9898-527b0fe60022@193.227.99.7:8443?security=tls&type=ws&path=%2Fdula%3FTelegram-WangCai2&host=speed.dulacloud.store&ed=2560&sni=speed.dulacloud.store&fp=chrome&encryption=none#%5B%F0%9F%87%B2%F0%9F%87%B9%20MT%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
