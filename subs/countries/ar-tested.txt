@@ -1,10 +1,9 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0FyLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-20T00:14:30.016451+00:00
+# snapshot-time: 2026-12-20T07:16:21.691793+00:00
 
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgInBzIjogIlvwn4em8J+HtyBBUl0gVk1lc3MtdGNwIHwgc3JjOmlnYXJlY2stc3MtYWxsIiwgImFkZCI6ICI2OC42Ny4xOTkuMjMzIiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1In0=
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.16:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%5B%F0%9F%87%A6%F0%9F%87%B7%20AR%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiZnAiOiAiZmlyZWZveCIsICJwcyI6ICJb8J+HpvCfh7cgQVJdIFZNZXNzLXRjcCB8IHNyYzpzdWItMWFiNGQwZTc0YSIsICJhZGQiOiAiMTQ5LjIyLjgzLjEyOSIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSJ9
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.16:52014?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%5B%F0%9F%87%A6%F0%9F%87%B7%20AR%5D%20VLESS-Reality%20%7C%20src%3Asub-51b7406fd4
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.7:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%5B%F0%9F%87%A6%F0%9F%87%B7%20AR%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.7:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%5B%F0%9F%87%A6%F0%9F%87%B7%20AR%5D%20VLESS-Reality%20%7C%20src%3Aheliataromi-confighub-mixed
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.7:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#%5B%F0%9F%87%A6%F0%9F%87%B7%20AR%5D%20VLESS%20%7C%20src%3Aautomergepublicnodes-list

@@ -1,5 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JsLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-20T00:14:30.016451+00:00
+# snapshot-time: 2026-12-20T07:16:21.691793+00:00
 
-vless://93cc7931-1c48-4377-a341-6f28e7e58d64@45.135.235.255:443?type=ws&security=tls&fp=firefox&host=worker3.coxiy35895.workers.dev#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-ws%20%7C%20src%3Asub-ab0cef52c8
+vless://93cc7931-1c48-4377-a341-6f28e7e58d64@45.135.235.255:443?type=ws&security=tls&fp=firefox&host=worker3.coxiy35895.workers.dev#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-ws%20%7C%20src%3Aigareck-vless-full
+vless://78790a93-0651-4791-950d-11f9ced6b2c0@b2.000097x.kdns.fr:443?type=xhttp&security=tls&fp=chrome&sni=b2.000097x.kdns.fr&path=%2FWIQuoV2iC50vSKIWnCdl4OuN&host=b2.000097x.kdns.fr&mode=auto#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-xhttp%20%7C%20src%3Aigareck-vless-full
