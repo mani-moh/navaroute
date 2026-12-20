@@ -1,9 +1,10 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1NjLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-20T13:54:36.286764+00:00
+# snapshot-time: 2026-12-20T18:02:36.087597+00:00
 
 vless://55bd4521-3f45-4749-9855-6f37d0140984@33999at.de22.hopnode.icu:443?security=reality&fp=chrome&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
 vless://55bd4521-3f45-4749-9855-6f37d0140984@33999at.de22.hopnode.icu:443?security=reality&sni=33999at.de22.hopnode.icu&fp=chrome&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
+vless://55bd4521-3f45-4749-9855-6f37d0140984@33999at.de22.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=33999at.de22.hopnode.icu&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&fp=chrome&type=tcp#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-grpc%20%7C%20src%3Afarid-karimi-vless-iran
 vless://08a64dd6-44ed-4b95-ab1f-bce3618b7730@196.240.4.31:443?mode=auto&path=%2F&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=08a64dd6.ferrin.uk#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-xhttp%20%7C%20src%3Ashabane-merged
 vless://7bfb47d6-6f0a-4f9a-a20c-06e0b13f891a@196.240.4.31:443?mode=auto&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=7bfb47d6.ferrin.uk#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-xhttp%20%7C%20src%3Alalatinahub-mineral
