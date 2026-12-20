@@ -1,9 +1,8 @@
 #profile-title: base64:TmF2YVJvdXRlIExLIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-20T17:02:12.273056+00:00
+# snapshot-time: 2026-12-20T21:16:51.588350+00:00
 
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@172.67.68.157:8080?security=tls&type=ws&path=%2F&host=free.nadun.store#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-ws%20%7C%20src%3Alorenzazy7kenyon-v2ray-base64
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.24.196.20:8080?type=ws&path=%2F&host=free.nadun.store#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@172.67.66.177:8080?type=ws&host=free.nadun.store#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a
 vless://35066ccf-e303-4b0e-993b-aa2c2cef9c87@87.120.196.190:2443?security=reality&type=grpc&mode=gun&serviceName=grpc&packetEncoding=xudp&sni=ya.ru&fp=edge&sid=ef567890&pbk=rRg3JiP2006ldJYh2TDPAn7dtlXLcSHdgHgkGI_HZTE#%5B%F0%9F%87%B1%F0%9F%87%B0%20LK%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
 vmess://eyJhaWQiOiAiMCIsICJob3N0IjogIiIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAicHMiOiAiW/Cfh7Hwn4ewIExLXSBWTWVzcy10Y3AgfCBzcmM6YXUxcnh4LXYycmF5LWI2NCIsICJhZGQiOiAiMTU4LjE3My4yNDYuOTgiLCAicG9ydCI6IDExMzcxLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1In0=
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAicHMiOiAiW/Cfh7Hwn4ewIExLXSBWTWVzcy10Y3AgfCBzcmM6c3ViLTFhYjRkMGU3NGEiLCAiYWRkIjogIjE1OC4xNzMuMjQ2Ljk4IiwgInBvcnQiOiAxMTM3MSwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSJ9
