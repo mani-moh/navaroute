@@ -1,9 +1,9 @@
 #profile-title: base64:TmF2YVJvdXRlIEhSIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-20T11:50:39.662121+00:00
+# snapshot-time: 2026-12-20T17:02:12.273056+00:00
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%AD%F0%9F%87%B7%20HR%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all%20%7C%20110ms
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%AD%F0%9F%87%B7%20HR%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all%20%7C%20111ms
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%AD%F0%9F%87%B7%20HR%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all%20%7C%20126ms
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%AD%F0%9F%87%B7%20HR%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all%20%7C%20134ms
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnWE9YazJGSndzejlQNm5YSUlDdUROT3FGOWdXWDFkbg@185.156.110.92:443#%5B%F0%9F%87%AD%F0%9F%87%B7%20HR%5D%20SS%20%7C%20src%3Agfpcom-ss
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.7:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%5B%F0%9F%87%AD%F0%9F%87%B7%20HR%5D%20VLESS-Reality%20%7C%20src%3Abarabama-merged
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.142.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%5B%F0%9F%87%AD%F0%9F%87%B7%20HR%5D%20VLESS-Reality%20%7C%20src%3Abarry-far-all
