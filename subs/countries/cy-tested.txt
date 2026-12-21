@@ -1,4 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0N5LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-20T22:56:41.153695+00:00
+# snapshot-time: 2026-12-21T02:52:01.146388+00:00
 
+vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@213.111.177.107:443?encryption=none&fp=firefox&host=vlso5.1d.mom&path=%2F&security=tls&sni=vlso5.1d.mom&type=ws#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-ws%20%7C%20src%3Asub-ea35dcb436
