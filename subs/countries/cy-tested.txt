@@ -1,11 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0N5LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-21T11:18:52.349615+00:00
+# snapshot-time: 2026-12-21T20:32:32.803375+00:00
 
-vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@static.media.blog.systemd.stream:443?type=ws&security=tls&sni=static.media.blog.systemd.stream&alpn=http%2F1.1&path=%2Fstream%2Fvideo%2Fffmpeg&fp=chrome#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-ws%20%7C%20src%3Aewecrow78-whitelist1
-vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@static.stream.play.rounted.cc:443?type=ws&security=tls&sni=static.stream.play.rounted.cc&alpn=http%2F1.1&path=%2Fedge%2Fnode8%2Fpush&fp=android#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-ws%20%7C%20src%3Aewecrow78-whitelist1
-vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@static.stream.play.rounted.cc:443?type=ws&security=tls&sni=static.stream.play.rounted.cc&alpn=http%2F1.1&path=%2Fedge%2Fnode8%2Fpush&fp=safari#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-ws%20%7C%20src%3Aewecrow78-whitelist1
 vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@watch.vr.nehtar.ru:443?type=ws&security=tls&sni=watch.vr.nehtar.ru&alpn=http%2F1.1&path=%2Fapi%2Fv4%2Fmedia%2Fsession&fp=chrome#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-ws%20%7C%20src%3Aewecrow78-whitelist1
-vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@watch.vr.nehtar.ru:443?type=ws&security=tls&sni=watch.vr.nehtar.ru&alpn=http%2F1.1&path=%2Fapi%2Fv4%2Fmedia%2Fsession&fp=qq#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-ws%20%7C%20src%3Aewecrow78-whitelist1
-vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@watch.vr.nehtar.ru:443?type=ws&security=tls&sni=watch.vr.nehtar.ru&alpn=http%2F1.1&path=%2Fapi%2Fv4%2Fmedia%2Fsession&fp=safari#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-ws%20%7C%20src%3Aewecrow78-whitelist1
-vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@213.111.177.107:443?encryption=none&fp=firefox&host=vlso5.1d.mom&path=%2F&security=tls&sni=vlso5.1d.mom&type=ws#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-ws%20%7C%20src%3Asub-ab0cef52c8
+vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@213.111.177.107:443?encryption=none&fp=firefox&host=vlso5.1d.mom&path=%2F&security=tls&sni=vlso5.1d.mom&type=ws#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-ws%20%7C%20src%3Asub-ea35dcb436
