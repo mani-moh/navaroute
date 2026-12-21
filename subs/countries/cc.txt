@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIENDIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-20T21:16:51.588350+00:00
+# snapshot-time: 2026-12-21T14:35:23.862135+00:00
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0dW5uZWwtYXN0cm92cG5fb2ZmaWNpYWxfY2E@ca-1.stunnel.cc:8444#%5B%F0%9F%87%A8%F0%9F%87%A8%20CC%5D%20SS%20%7C%20src%3Aelf2017spring-configshub
 vless://afa0b6da-c2a7-4938-8de4-671f16fed06e@qqg.bsbb.cc:443?encryption=none&security=tls&sni=qqg.bsbb.cc&type=ws&path=%2Fvless#%5B%F0%9F%87%A8%F0%9F%87%A8%20CC%5D%20VLESS-ws%20%7C%20src%3Ablueknight-sub
@@ -22,7 +22,7 @@ trojan://tunnel-astrovpn_official_pl@pl-1.stunnel.cc:8441?security=tls&alpn=http
 hysteria2://c8aa4ba6a243ddfdeb67515aa849624b@www.ddsos.cc:7788?insecure=1&sni=www.ddsos.cc#%5B%F0%9F%87%A8%F0%9F%87%A8%20CC%5D%20Hysteria2%20%7C%20src%3Alalatinahub-mineral
 vless://a5848112-56cc-432b-83b5-9f00e2064c4b@api.videobereg.cc:443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=api.videobereg.cc&fp=firefox&security=reality&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&path=%2F#%5B%F0%9F%87%A8%F0%9F%87%A8%20CC%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
 vless://2614a96d-e39f-4cca-a9c7-467a178c2c0a@191.217.245.227:443?security=reality&encryption=none&pbk=OFmJtVi6OB9E6KIc5QV5YmoouimRFc-Se9hICjtV8hQ&host=%2F&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl.lenvex.cc#%5B%F0%9F%87%A8%F0%9F%87%A8%20CC%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
-vless://2614a96d-e39f-4cca-a9c7-467a178c2c0a@147.90.235.177:443?security=reality&encryption=none&pbk=OFmJtVi6OB9E6KIc5QV5YmoouimRFc-Se9hICjtV8hQ&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=usa.lenvex.cc#%5B%F0%9F%87%A8%F0%9F%87%A8%20CC%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
+vless://2614a96d-e39f-4cca-a9c7-467a178c2c0a@147.90.235.177:443?security=reality&encryption=none&pbk=OFmJtVi6OB9E6KIc5QV5YmoouimRFc-Se9hICjtV8hQ&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=usa.lenvex.cc#%5B%F0%9F%87%A8%F0%9F%87%A8%20CC%5D%20VLESS-Reality%20%7C%20src%3Afarid-karimi-vless-iran
 trojan://tunnel-astrovpn_official_ae@ae-1.stunnel.cc:8441?security=tls&sni=zula.ir.AstroVPN-official.AstroVPN-official.workers.dev&alpn=http%2F1.1&allowInsecure=1&type=tcp&headerType=none&host=ae-1.stunnel.cc#%5B%F0%9F%87%A8%F0%9F%87%A8%20CC%5D%20Trojan-tcp%20%7C%20src%3Acollector-ui-configs
 vless://77777777-8a3e-6666-b6d1-a9c5f0e8b3a2@104.16.150.7:2087?path=%2F&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=faxf32gkfzoxqv.fx6hsv0.ccwu.cc#%5B%F0%9F%87%A8%F0%9F%87%A8%20CC%5D%20VLESS-ws%20%7C%20src%3Afree1zona-keyfreetee
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0dW5uZWwtYXN0cm92cG5fb2ZmaWNpYWxfcGw@pl-1.stunnel.cc:8444#%5B%F0%9F%87%A8%F0%9F%87%A8%20CC%5D%20SS%20%7C%20src%3Aelf2017spring-configshub
