@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1RnLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-20T18:02:36.087597+00:00
+# snapshot-time: 2026-12-20T22:56:41.153695+00:00
 
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@45.129.228.124:20003?security=tls&sni=hk.catxstar.com&fp=&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%AC%20TG%5D%20Trojan-tcp%20%7C%20src%3Asub-175d8dd145

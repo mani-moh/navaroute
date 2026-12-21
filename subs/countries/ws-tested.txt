@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1dzLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-20T18:02:36.087597+00:00
+# snapshot-time: 2026-12-20T22:56:41.153695+00:00
 
 trojan://Aimer@172.64.35.127:443?security=tls&sni=agepu.ambercc.filegear-sg.me&type=ws&host=agepu.ambercc.filegear-sg.me&path=%2F%3Fed%3D2560&alpn=http%2F1.1#%5B%F0%9F%87%BC%F0%9F%87%B8%20WS%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan
