@@ -1,4 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL01rLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-21T20:32:32.803375+00:00
+# snapshot-time: 2026-12-22T02:58:30.386189+00:00
 
+vless://611f7695-ade0-48e5-89ff-ba60e8c6f164@116.206.95.179:2093?encryption=none&type=grpc&security=reality&sni=archive.copperfield-notes.uk&pbk=hax4xqilnSWr_YIRSRm5xpmHogZRqirT9DYcZkSbxnk&sid=08aa19e2&fp=firefox&serviceName=cas-mk&mode=multi#%5B%F0%9F%87%B2%F0%9F%87%B0%20MK%5D%20VLESS-Reality%20%7C%20src%3Asub-757c8dc370
