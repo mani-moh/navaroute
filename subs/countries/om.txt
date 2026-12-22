@@ -1,9 +1,8 @@
 #profile-title: base64:TmF2YVJvdXRlIE9NIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-22T13:43:55.334503+00:00
+# snapshot-time: 2026-12-22T22:54:40.221125+00:00
 
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkMGZhM2E5Yi0yMTE1LTRjYzAtYThmNS03ZjRmN2NhZjZlYzE@154.205.147.24:8080#%5B%F0%9F%87%B4%F0%9F%87%B2%20OM%5D%20SS%20%7C%20src%3Agfpcom-ss
-vless://16e55e1a-6152-4d92-a422-31490e8ef563@38.54.116.73:443?mode=stream-one&path=%2Fad&security=none&encryption=none&type=xhttp#%5B%F0%9F%87%B4%F0%9F%87%B2%20OM%5D%20VLESS-xhttp%20%7C%20src%3Asub-f8cf64fbe7
 vless://4925d57f-1fd6-4cf3-9640-c4cad64d604f@piki.speediihub.ir:2053?security=reality&encryption=none&pbk=80gx4VJQMhIOfst4X6MdcBqDSubKt5rPD9dB9LBTgwg&headerType=none&fp=chrome&type=tcp&sni=www.speedtest.net&sid=7b9af11c1921713b#%5B%F0%9F%87%B4%F0%9F%87%B2%20OM%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQb2hYQVJ5OE1WSWtzd21qMDE0Szdx@154.205.147.68:8443#%5B%F0%9F%87%B4%F0%9F%87%B2%20OM%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyMjcyZGU0OGM1M2UwYTU3@154.205.147.237:11201#%5B%F0%9F%87%B4%F0%9F%87%B2%20OM%5D%20SS%20%7C%20src%3Agfpcom-ss
