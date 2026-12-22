@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JsLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-22T02:58:30.386189+00:00
+# snapshot-time: 2026-12-22T10:54:42.776475+00:00
 
 vless://78790a93-0651-4791-950d-11f9ced6b2c0@x6.000016.kdns.fr:443?type=xhttp&security=tls&fp=chrome&sni=x6.000016.kdns.fr&path=%2FWIQuoV2iC50vSKIWnCdl4OuN&host=x6.000016.kdns.fr&mode=auto#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-xhttp%20%7C%20src%3Aigareck-vless-full
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICJoMixodHRwLzEuMSIsICJmcCI6ICIiLCAicHMiOiAiW/Cfh6fwn4exIEJMXSBWTWVzcy10Y3AgfCBzcmM6aWdhcmVjay1zcy1hbGwiLCAiYWRkIjogIjIxMi42MC4xNTQuOCIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSJ9
