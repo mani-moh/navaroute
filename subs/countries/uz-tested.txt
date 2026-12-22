@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1V6LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-22T10:54:42.776475+00:00
+# snapshot-time: 2026-12-22T18:25:54.891474+00:00
 
 hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.214.165:443?sni=hy-lt-443.w-mebel.pro&path=%2F#%5B%F0%9F%87%BA%F0%9F%87%BF%20UZ%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2

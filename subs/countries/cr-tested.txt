@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0NyLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-22T10:54:42.776475+00:00
+# snapshot-time: 2026-12-22T18:25:54.891474+00:00
 
-vless://b2853d19-fada-44dc-8d44-967d1af122e0@190.93.244.166:2096?encryption=none&security=tls&sni=wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev&type=ws&path=%2FeyJqdW5rIjoiWmFzVk5rd2siLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyYTAyOjg5ODoxNDY6NjQ6Ol0iXX0%3D&host=wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev&fp=chrome#%5B%F0%9F%87%A8%F0%9F%87%B7%20CR%5D%20VLESS-ws%20%7C%20src%3Asub-12f4940810
