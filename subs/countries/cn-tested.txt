@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0NuLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-23T00:02:09.096170+00:00
+# snapshot-time: 2026-12-23T04:52:17.607468+00:00
 
 vless://32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac@87191.sdwan.digitaldashcloud.com:50175?security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=v1uQwWk-IO_5A4jLeLv1wTEFjxtq8UVZc2uRj58To3U&sid=39f91686f6377b&sni=api.adidas.com&type=tcp#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20VLESS-Reality%20%7C%20src%3Alorenzazy7kenyon-v2ray-base64
