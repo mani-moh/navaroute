@@ -1,4 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JsLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-23T12:48:33.034744+00:00
+# snapshot-time: 2026-12-23T19:46:30.290253+00:00
 
+vless://45e66283-51ea-4184-8104-bef27b73b989@9a7c6ct.msk5.hopnode.icu:443?flow=xtls-rprx-vision&fp=random&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&security=reality&sid=2c88f347d4db6b6c&sni=9a7c6ct.msk5.hopnode.icu&type=tcp#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-Reality%20%7C%20src%3Aigareck-vless-full

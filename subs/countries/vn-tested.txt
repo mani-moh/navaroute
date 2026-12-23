@@ -1,8 +1,10 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1ZuLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-23T12:48:33.034744+00:00
+# snapshot-time: 2026-12-23T19:46:30.290253+00:00
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@171.244.3.2:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%5B%F0%9F%87%BB%F0%9F%87%B3%20VN%5D%20VLESS-Reality%20%7C%20src%3Asub-1da795002d
+vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJob3N0IjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgInR5cGUiOiAibm9uZSIsICJwYXRoIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAicHMiOiAiW/Cfh7vwn4ezIFZOXSBWTWVzcy10Y3AgfCBzcmM6c3ViLTFhYjRkMGU3NGEiLCAiYWRkIjogIjQ1LjQzLjIwNi45OCIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSJ9
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@171.244.3.2:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%5B%F0%9F%87%BB%F0%9F%87%B3%20VN%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
-vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086#%5Bsource-claimed%5D%20%5B%F0%9F%87%BB%F0%9F%87%B3%20VN%5D%20VLESS%20%7C%20src%3A0xradikal-all
-vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?security=none&type=tcp&sni=150.95.109.109#%5B%F0%9F%87%BB%F0%9F%87%B3%20VN%5D%20VLESS-tcp%20%7C%20src%3Asub-22d9beac9d
+vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086#%5B%F0%9F%87%BB%F0%9F%87%B3%20VN%5D%20VLESS%20%7C%20src%3Aautomergepublicnodes-list
+vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?encryption=none&security=none&type=tcp&packetEncoding=xudp#%5B%F0%9F%87%BB%F0%9F%87%B3%20VN%5D%20VLESS-tcp%20%7C%20src%3Apasimand-config
+vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?security=none&type=tcp&encryption=none#%5B%F0%9F%87%BB%F0%9F%87%B3%20VN%5D%20VLESS-tcp%20%7C%20src%3A0xradikal-all
+vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?type=tcp#%5B%F0%9F%87%BB%F0%9F%87%B3%20VN%5D%20VLESS-tcp%20%7C%20src%3Asub-3d14def1fc

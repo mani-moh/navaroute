@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1dzLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-23T12:48:33.034744+00:00
+# snapshot-time: 2026-12-23T19:46:30.290253+00:00
 
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?fp=edge&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws#%5B%F0%9F%87%BC%F0%9F%87%B8%20WS%5D%20VLESS-ws%20%7C%20src%3Asub-3d14def1fc

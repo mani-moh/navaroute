@@ -1,10 +1,10 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1NjLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-23T12:48:33.034744+00:00
+# snapshot-time: 2026-12-23T19:46:30.290253+00:00
 
-vless://3a90bf69-1ffe-4ebb-b9a7-ad9ba8e9f66f@165.231.177.60:443?encryption=none&extra=%7B#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS%20%7C%20src%3Asub-f8cf64fbe7
+vless://3a90bf69-1ffe-4ebb-b9a7-ad9ba8e9f66f@165.231.177.60:443?encryption=none&extra=%7B#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS%20%7C%20src%3Asub-ab0cef52c8
+vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?mode=auto&amp%3Bpath=%2F&amp%3Bsecurity=tls&amp%3Balpn=h2&amp%3Bencryption=none&amp%3Binsecure=0&amp%3Bfp=chrome&amp%3Btype=xhttp&amp%3BallowInsecure=0&amp%3Bsni=0a6d793d.ferrin.uk#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS%20%7C%20src%3Asub-1df06b94c6
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http%2F1.1&encryption=none&type=grpc&sni=45.145.56.78#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-grpc%20%7C%20src%3Afarid-karimi-mixed-iran
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?type=grpc&mode=gun&security=tls&sni=45.145.56.78&alpn=http%2F1.1&fp=chrome#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-grpc%20%7C%20src%3Abarry-far-all
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?type=grpc&security=tls&sni=45.145.56.78&alpn=http%2F1.1&fp=edge#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-grpc%20%7C%20src%3Asub-1ab4d0e74a
 vless://f75814f6-8f81-4847-b792-168c41f2dc85@45.196.201.45:443?security=reality&encryption=none&pbk=zii4nGNapnFKL6SN8GzWNqFlElBvUCUFUThEP0kFH04&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=storage.yandex.net&sid=c6ef72e4635d15a5#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@169.40.37.218:25330?security=reality&pbk=-F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8&sid=d5ecb7f638c7d229&fp=chrome&sni=35752dr.es1.hopnode.icu&flow=xtls-rprx-vision#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
