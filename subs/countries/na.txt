@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIE5BIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-22T22:54:40.221125+00:00
+# snapshot-time: 2026-12-23T05:33:58.668382+00:00
 
 trojan://2Telegram-id-DarkVPNpro@104.16.58.135:8443?security=tls&sni=nipeream6ioon-deadrengpartone-lmpossibl33.arshaproplus.cf&alpn=http%2F1.1&allowInsecure=1&fp=chrome&type=grpc&serviceName=Telegram-id-DarkVPNpro-Telegram-id-DarkVPNpro-Telegram-id-DarkVPNpro#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://IRnRhGfXmw@162.159.128.233:2087?security=tls&sni=trLtRLju26.pouriya.cf&allowInsecure=1&fp=chrome&type=grpc&serviceName=Amsterdam#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
@@ -75,6 +75,7 @@ trojan://50e10abd-3920-42a6-ad0c-6ec731d8c826@104.16.133.220:443?security=tls&sn
 trojan://15c2491a-01d2-4d36-b4c4-7095682368cd@104.18.42.19:443?security=tls&sni=sublinkhiddifyc1.makingirangreatagain.com&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=ypSUmDMymGhCQONXdAX1q#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://pHM6lQGOG7@[2606:4700:4400::ac40:961c]:443?security=tls&sni=de.melov2ray.shop&alpn=http%2F1.1%2Ch2&allowInsecure=1&fp=chrome&type=grpc#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 trojan://TJCfE7Mx2YcA8kX8zg@172.67.145.83:4003?security=tls&sni=uk1.chuqiangtou.net&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
+trojan://24f10d2e-5c81-4606-b124-6aa830a55dbf@188.114.96.1:2096?security=tls&sni=channel.v2bamdad.tech&alpn=h2&allowInsecure=1&fp=chrome&type=grpc&serviceName=lK1wclmJRbMxj4FxIzvwxUDoX#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 ss://YWVzLTI1Ni1nY206Y2RjNzRhN2NjZGU4@43.243.102.6:443#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://mainssh-Gftgfvy@172.66.128.32:443?security=tls&sni=catws.mainssh.xyz&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://8380da47-5632-4b0a-8047-b0939f797112@104.16.4.103:2087?security=tls&sni=mokhaber.havafaza.shop&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B3%F0%9F%87%A6%20NA%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
