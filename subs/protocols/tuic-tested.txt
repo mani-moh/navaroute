@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgUHJvdG9jb2xzL1R1aWMtVGVzdGVkIChQYXR0biBSZWFscGluZyk=
 #profile-update-interval: 2
-# snapshot-time: 2026-12-24T03:52:05.464816+00:00
+# snapshot-time: 2026-12-24T11:02:38.724229+00:00
 
-tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?alpn=h3&amp%3Bcongestion_control=cubic&amp%3Bsni=quick2.634570.xyz&amp%3Bsub_tag=M003-260806&amp%3Budp=true&amp%3Budp_relay_mode=native#%5B%F0%9F%8C%90%20XX%5D%20TUIC%20%7C%20src%3Asub-73369dc86b

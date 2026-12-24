@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1NjLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-24T03:52:05.464816+00:00
+# snapshot-time: 2026-12-24T11:02:38.724229+00:00
 
-vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?mode=auto&amp%3Bpath=%2F&amp%3Bsecurity=tls&amp%3Balpn=h2&amp%3Bencryption=none&amp%3Binsecure=0&amp%3Bfp=chrome&amp%3Btype=xhttp&amp%3BallowInsecure=0&amp%3Bsni=0a6d793d.ferrin.uk#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS%20%7C%20src%3Asub-1df06b94c6

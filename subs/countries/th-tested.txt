@@ -1,10 +1,11 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1RoLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-24T03:52:05.464816+00:00
+# snapshot-time: 2026-12-24T11:02:38.724229+00:00
 
-vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.104:443?security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&sni=anytype.io&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-Reality%20%7C%20src%3Alorenzazy7kenyon-v2ray-base64
-vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.104:443?security=tls&flow=xtls-rprx-vision&fp=chrome&sni=anytype.io&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-tcp%20%7C%20src%3Alorenzazy7kenyon-v2ray-base64
+vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.102:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&sni=anytype.io&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-Reality%20%7C%20src%3Alorenzazy7kenyon-v2ray-base64
+vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.102:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=anytype.io&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-tcp%20%7C%20src%3Alorenzazy7kenyon-v2ray-base64
 vmess://eyJhaWQiOiAiMCIsICJob3N0IjogIiIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAicHMiOiAiW/Cfh7nwn4etIFRIXSBWTWVzcy10Y3AgfCBzcmM6c2hhYmFuZS1tZXJnZWQiLCAiYWRkIjogIjgyLjExMC40OS4xNyIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSJ9
+vless://4859c235-2530-4062-9a0b-ea859cbbf861@103.224.84.7:443?encryption=none&security=tls&sni=1.proxy2.us.ci.&fp=ios&alpn=h3%2Ch2%2Chttp%2F1.1&type=ws&host=1.proxy2.us.ci.&path=%2F%3Fed%3D2560#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-ws%20%7C%20src%3Aleon406-subcrawler-vless
 vless://12a4595e-70f1-4bbe-8ae8-eae3363c4891@aisplay.ais.co.th:80?security=none&type=ws&path=%2Fggf&host=dz1wsoabehhmc.cloudfront.net&packetEncoding=xudp#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-ws%20%7C%20src%3Aleon406-subcrawler-vless
 vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?host=d37bawnvqx75hf.cloudfront.net&path=%2Fyay&security=none&type=ws#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-ws%20%7C%20src%3Asub-4dea008b8e
 vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?security=none&type=ws&path=%2Fyay&host=d37bawnvqx75hf.cloudfront.net&packetEncoding=none#%5B%F0%9F%87%B9%F0%9F%87%AD%20TH%5D%20VLESS-ws%20%7C%20src%3Aleon406-subcrawler-vless
