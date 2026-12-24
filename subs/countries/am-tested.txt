@@ -1,4 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0FtLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-23T19:46:30.290253+00:00
+# snapshot-time: 2026-12-23T23:55:38.629930+00:00
 
+vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@157.228.69.149:443?mode=stream-one&path=%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3&security=tls&encryption=none&insecure=1&host=es1.efv.me&fp=chrome&type=xhttp&allowInsecure=1&sni=es1.efv.me#%5B%F0%9F%87%A6%F0%9F%87%B2%20AM%5D%20VLESS-xhttp%20%7C%20src%3Asub-1df06b94c6
+vless://a1cc21fe-9103-4cd4-b224-114282901583@178.160.229.116:443?flow=xtls-rprx-vision&security=reality&sni=page.reservps.online&fp=firefox&pbk=wxBAhNgGKmjVGUOAZZidsASnO8KswK2M5Zf_-r5GviU&sid=22e0ad446650ba37#%5B%F0%9F%87%A6%F0%9F%87%B2%20AM%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
+vless://8800cf1c-6a70-42e2-98e3-bf8308bacfbe@178.160.229.121:443?security=reality&sni=base.reservps.live&fp=firefox&pbk=1DFPjPAr5meUaXBdTX2WMZu9BWV39TXV5N36Ske6_A0&sid=a7df9e0cde3e1d79&type=xhttp&path=%2Fapi%2Fv1%2Ftiles&mode=packet-up#%5B%F0%9F%87%A6%F0%9F%87%B2%20AM%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
