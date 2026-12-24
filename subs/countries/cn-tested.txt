@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0NuLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-23T23:55:38.629930+00:00
+# snapshot-time: 2026-12-24T03:52:05.464816+00:00
 
 vless://d482e657-ef11-45d1-8fc9-1533a26ae35a@156.226.168.118:56045?type=tcp&security=tls&fp=chrome#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20VLESS-tcp%20%7C%20src%3Asub-ea35dcb436
