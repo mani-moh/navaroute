@@ -1,6 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JhLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-24T11:02:38.724229+00:00
+# snapshot-time: 2026-12-24T18:01:34.966271+00:00
 
-vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiZnAiOiAiZmlyZWZveCIsICJhbHBuIjogIiIsICJwcyI6ICJb8J+Hp/Cfh6YgQkFdIFZNZXNzLXRjcCB8IHNyYzpzdWItMWFiNGQwZTc0YSIsICJhZGQiOiAiNjguNjcuMTk5LjI0IiwgInBvcnQiOiAxMTM3MSwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSJ9
-wireguard://cIq%2B3tcHVT7gRMl4kIv0WE68ERiTmDtA7rhyHhLJ%2Fmg%3D@185.99.3.25:80?address=100.80.234.177%2F32&presharedkey=N%2FgfMZSjvP8mbXfVP2hnD5CX8BkGvOyheJ67mCpD%2BQQ%3D&reserved=0%2C0%2C0&publickey=6oMHpHHL3pq6Pdr2HoDRYuyjcyQGxfQaSRQR%2BHPyvgc%3D&mtu=1280#%5B%F0%9F%87%A7%F0%9F%87%A6%20BA%5D%20WireGuard%20%7C%20src%3Avestranet-mix-b64

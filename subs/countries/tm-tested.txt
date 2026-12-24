@@ -1,9 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1RtLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-24T11:02:38.724229+00:00
+# snapshot-time: 2026-12-24T18:01:34.966271+00:00
 
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@212.60.154.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---vpnv2r4y---vpnv2r4y---vpnv2r4y---vpnv2r4y&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%5B%F0%9F%87%B9%F0%9F%87%B2%20TM%5D%20VLESS-Reality%20%7C%20src%3Amahankenway-freedom
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@212.60.154.7:52014?security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&flow=xtls-rprx-vision#%5B%F0%9F%87%B9%F0%9F%87%B2%20TM%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@212.60.154.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#%5Bsource-claimed%5D%20%5B%F0%9F%87%B9%F0%9F%87%B2%20TM%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@212.60.154.7:52014?encryption=none&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%B2%20TM%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
-vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJwcyI6ICJbc291cmNlLWNsYWltZWRdIFvwn4e58J+HsiBUTV0gVk1lc3MtdGNwIHwgc3JjOjB4cmFkaWthbC1hbGwiLCAiYWRkIjogIjIxMi42MC4xNTQuMTciLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@212.60.154.7:52014?security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=&sni=cloudflare.com&flow=xtls-rprx-vision#%5B%F0%9F%87%B9%F0%9F%87%B2%20TM%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
+vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJwcyI6ICJb8J+HufCfh7IgVE1dIFZNZXNzLXRjcCB8IHNyYzpoZWxpYXRhcm9taS1jb25maWdodWItbWl4ZWQiLCAiYWRkIjogIjIxMi42MC4xNTQuMTciLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUifQ==
