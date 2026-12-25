@@ -1,7 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0lyLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-25T03:36:19.045558+00:00
+# snapshot-time: 2026-12-25T11:14:52.103923+00:00
 
-vless://d3ef4b75-1bd6-4e0f-9c85-f30acd846006@194.77.69.247:443?security=tls&encryption=none&insecure=0&host=%2F%3F&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=de11.hagrid-connected.com#%5B%F0%9F%87%AE%F0%9F%87%B7%20IR%5D%20VLESS-tcp%20%7C%20src%3Abarry-far-all
-vless://d3ef4b75-1bd6-4e0f-9c85-f30acd846006@194.77.69.247:443?security=tls&encryption=none&insecure=0&host=%2F%3F&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=de11.hagrid-connected.com#%5B%F0%9F%87%AE%F0%9F%87%B7%20IR%5D%20VLESS-tcp%20%7C%20src%3Aalirewa-config
-vless://4b0f681b-16c7-449e-a9f3-e2fda6690633@45.92.161.22:2053?security=reality&encryption=none&pbk=ubx6jQMHBeLwEtWjyhliptI9tXMGppiYE2yKO0QqIwo&headerType=none&fp=chrome&spx=%2F%3F&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=4761ff99#%5B%F0%9F%87%AE%F0%9F%87%B7%20IR%5D%20VLESS-Reality%20%7C%20src%3Abarry-far-all
+vless://4b0f681b-16c7-449e-a9f3-e2fda6690633@162.208.127.102:443?security=reality&amp%3Bencryption=none&amp%3Bpbk=7yQK1JaLgbVQN0SK9RsE_nlawfYE3L3NPjGqJMTZBRQ&amp%3BheaderType=none&amp%3Bfp=firefox&amp%3Btype=tcp&amp%3Bflow=xtls-rprx-vision&amp%3Bsni=addons.mozilla.org&amp%3Bsid=f8f4b284#%5B%F0%9F%87%AE%F0%9F%87%B7%20IR%5D%20VLESS-Reality%20%7C%20src%3Asub-4dea008b8e
