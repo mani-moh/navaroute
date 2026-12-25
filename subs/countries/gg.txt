@@ -1,0 +1,9 @@
+#profile-title: base64:TmF2YVJvdXRlIEdHIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
+#profile-update-interval: 6
+# snapshot-time: 2026-12-25T00:10:38.371014+00:00
+
+ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4%3D@3.8.176.62:443#%5B%F0%9F%87%AC%F0%9F%87%AC%20GG%5D%20SS%20%7C%20src%3Agfpcom-ss
+ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4%3D@13.40.178.225:443#%5B%F0%9F%87%AC%F0%9F%87%AC%20GG%5D%20SS%20%7C%20src%3Agfpcom-ss
+ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4%3D@13.40.106.17:443#%5B%F0%9F%87%AC%F0%9F%87%AC%20GG%5D%20SS%20%7C%20src%3Agfpcom-ss
+ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4%3D@13.40.2.102:443#%5B%F0%9F%87%AC%F0%9F%87%AC%20GG%5D%20SS%20%7C%20src%3Agfpcom-ss
+ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4%3D@16.60.166.39:443#%5B%F0%9F%87%AC%F0%9F%87%AC%20GG%5D%20SS%20%7C%20src%3Agfpcom-ss
