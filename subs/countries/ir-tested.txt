@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0lyLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-25T11:14:52.103923+00:00
+# snapshot-time: 2026-12-25T18:01:41.643954+00:00
 
-vless://4b0f681b-16c7-449e-a9f3-e2fda6690633@162.208.127.102:443?security=reality&amp%3Bencryption=none&amp%3Bpbk=7yQK1JaLgbVQN0SK9RsE_nlawfYE3L3NPjGqJMTZBRQ&amp%3BheaderType=none&amp%3Bfp=firefox&amp%3Btype=tcp&amp%3Bflow=xtls-rprx-vision&amp%3Bsni=addons.mozilla.org&amp%3Bsid=f8f4b284#%5B%F0%9F%87%AE%F0%9F%87%B7%20IR%5D%20VLESS-Reality%20%7C%20src%3Asub-4dea008b8e
+vless://6cf23cdc-8797-473d-9fc6-634a76439cf9@212.16.92.54:443?security=tls&type=xhttp&path=%2Fapi%2Fv1%2FuploadFile&host=mother-earth.fyi&alpn=h2&sni=mother-earth.fyi&fp=firefox&mode=packet-up&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingKey%22%3A%22_dc%22%2C%22xPaddingPlacement%22%3A%22query%22%2C%22xPaddingMethod%22%3A%22tokenish%22%7D#%5B%F0%9F%87%AE%F0%9F%87%B7%20IR%5D%20VLESS-xhttp%20%7C%20src%3A0xradikal-all
