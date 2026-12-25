@@ -1,0 +1,9 @@
+#profile-title: base64:TmF2YVJvdXRlIE1FIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
+#profile-update-interval: 6
+# snapshot-time: 2026-12-25T13:20:37.406197+00:00
+
+trojan://humanity@31.57.190.71:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&insecure=0&type=ws&allowInsecure=0&sni=www.pleadcourt.org#%5B%F0%9F%87%B2%F0%9F%87%AA%20ME%5D%20Trojan-ws%20%7C%20src%3Asub-654534efa6
+vmess://eyJhaWQiOiAiMCIsICJob3N0IjogIm5vbWluby4xMWhpOGl0YmFmLndvcmtlcnMuZGV2IiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9ndWFud2FuZy5hd3Nuby5jb20vaGxzL2NjdHY1cGhkLm0zdTgiLCAic25pIjogIm5vbWluby4xMWhpOGl0YmFmLndvcmtlcnMuZGV2IiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJwcyI6ICJb8J+HsvCfh6ogTUVdIFZNZXNzLXdzIHwgc3JjOmNvbGxlY3Rvci11aS1jb25maWdzIiwgImFkZCI6ICIxNjIuMTU5LjIzNi43OSIsICJwb3J0IjogNDQzLCAiaWQiOiAiNmE4OWEyMTUtMjJiZi00YmQ3LTk2NDItYjk1YjJlMDk1ODNhIn0=
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.219.160:443?security=tls&fp=unsafe&sni=jp3.yohototo.top&type=ws&headerType=&host=jp3.yohototo.top&path=%2Ftyxyws#%5B%F0%9F%87%B2%F0%9F%87%AA%20ME%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjNDA2NDFjMWY4OWU3YWNi@tr.vpnsparta.pro:57456#%5B%F0%9F%87%B2%F0%9F%87%AA%20ME%5D%20SS%20%7C%20src%3Aelf2017spring-configshub
+vless://Parsashonam-289@[2a01:4f8:1c1a:dc2b::1]:8888?security=none&encryption=none&headerType=none&type=tcp#%5B%F0%9F%87%B2%F0%9F%87%AA%20ME%5D%20VLESS-tcp%20%7C%20src%3Aelf2017spring-configshub

@@ -1,12 +1,11 @@
 #profile-title: base64:TmF2YVJvdXRlIEFaIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-25T05:14:19.719030+00:00
+# snapshot-time: 2026-12-25T13:20:37.406197+00:00
 
 ss://YWVzLTI1Ni1nY206WXlDQmVEZFlYNGNhZEhwQ2trbWRKTHE4@62.212.239.45:43893#%5B%F0%9F%87%A6%F0%9F%87%BF%20AZ%5D%20SS%20%7C%20src%3Afarid-karimi-mixed-iran
 vless://11e1b258-57db-4987-b227-e746e68725cb@94.182.177.67:443?encryption=none&security=reality&sni=vnrbpnh.udu.in&fp=ios&pbk=r9xqYf3TXGXiuUiWewGsA2uMGgqC_WVZOn9WLojL10Q&sid=9d307375&spx=%2F&type=grpc&serviceName=vnrbpnh.udu.in&mode=gun#%5B%F0%9F%87%A6%F0%9F%87%BF%20AZ%5D%20VLESS-Reality%20%7C%20src%3Asub-f66beda748
 vless://6010ad7d-7152-4a2c-9534-52f7c584faa5@86.104.40.185:2083?encryption=none&security=reality&sni=hmi.yKK.ddns.net&fp=chrome&pbk=r9xqYf3TXGXiuUiWewGsA2uMGgqC_WVZOn9WLojL10Q&sid=9d307375&spx=%2F&type=grpc&serviceName=ttbrbeqn&mode=gun#%5B%F0%9F%87%A6%F0%9F%87%BF%20AZ%5D%20VLESS-Reality%20%7C%20src%3Asub-f66beda748
 vless://1383ce84-2a9c-4bfb-97a8-3ba567a53d88@185.143.234.81:8080?encryption=none&security=reality&sni=yahoo.com.leYL.site&fp=edge&pbk=r9xqYf3TXGXiuUiWewGsA2uMGgqC_WVZOn9WLojL10Q&sid=9d307375&spx=%2F&type=grpc&serviceName=yahoo.com.leYL.site&mode=gun#%5B%F0%9F%87%A6%F0%9F%87%BF%20AZ%5D%20VLESS-Reality%20%7C%20src%3Asub-f66beda748
-vless://a1c778c0-e423-44b0-9c4c-2bf890d25e79@191.44.46.38:25565?flow=xtls-rprx-vision&type=raw&security=reality&sni=kookas.fi&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&sid=43dcff53849b81e6&fp=firefox#%5B%F0%9F%87%A6%F0%9F%87%BF%20AZ%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@94.20.154.26:989#%5B%F0%9F%87%A6%F0%9F%87%BF%20AZ%5D%20SS%20%7C%20src%3Afarid-karimi-mixed-iran
 vless://0b1e5f46-fd9b-4010-9975-5d6f9dd7692e@193.8.139.199:443?encryption=none&security=tls&sni=JuDzdKTaCmX.xuywjgwd.site&alpn=h2%2Chttp%2F1.1&fp=safari&type=grpc&serviceName=JuDzdKTaCmX.xuywjgwd.site&mode=gun#%5B%F0%9F%87%A6%F0%9F%87%BF%20AZ%5D%20VLESS-grpc%20%7C%20src%3Asub-f66beda748
 ss://YWVzLTI1Ni1jZmI6MzEzNTc3MTYxOQ@94.20.154.38:50000#%5B%F0%9F%87%A6%F0%9F%87%BF%20AZ%5D%20SS%20%7C%20src%3Afarid-karimi-mixed-iran
@@ -34,7 +33,6 @@ vless://f1d429d0-5795-46bf-92ba-4274f951a261@94.182.177.67:80?encryption=none&fl
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogImdycGMiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiZWJhbmsuZ2l0aHViLmNvbSIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJlYmFuay5naXRodWIuY29tIiwgImFscG4iOiAiIiwgInBzIjogIlvwn4em8J+HvyBBWl0gVk1lc3MtZ3JwYyB8IHNyYzpzdWItZjY2YmVkYTc0OCIsICJhZGQiOiAiMTg1LjE5OS4xMDguMTUzIiwgInBvcnQiOiA0NDMsICJpZCI6ICI3OWExOTUzYi1hNTMxLTQzYmMtYmU4MC0wN2RjN2EwNGQ2OTYifQ==
 ss://YWVzLTI1Ni1jZmI6OTM0NDY2NTA3Nw@94.20.154.38:50006#%5B%F0%9F%87%A6%F0%9F%87%BF%20AZ%5D%20SS%20%7C%20src%3Afarid-karimi-mixed-iran
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2MTM0NDk0MDI3Njg5YmJi@92.223.62.214:11201#%5B%F0%9F%87%A6%F0%9F%87%BF%20AZ%5D%20SS%20%7C%20src%3Agfpcom-ss
-hysteria2://ew9_M93_6a31Qd45_hUX3984F_jNZ83x_Nz1l_f@94.20.88.13:8443?sni=azer-tea-grape.bumbleshrimp.com#%5B%F0%9F%87%A6%F0%9F%87%BF%20AZ%5D%20Hysteria2%20%7C%20src%3Avestranet-mix-b64
 vless://0567d990-d862-4bca-9cd8-982169a98055@185.192.9.1:2083?encryption=none&security=reality&sni=kyxcbemqptqj.cdmyoyykuzr.fun&fp=ios&pbk=r9xqYf3TXGXiuUiWewGsA2uMGgqC_WVZOn9WLojL10Q&sid=9d307375&spx=%2F&type=grpc&serviceName=jbpdguixvf&mode=gun#%5B%F0%9F%87%A6%F0%9F%87%BF%20AZ%5D%20VLESS-Reality%20%7C%20src%3Asub-f66beda748
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@180.149.44.120:989#%5B%F0%9F%87%A6%F0%9F%87%BF%20AZ%5D%20SS%20%7C%20src%3Agfpcom-ss
 vless://1e756c3b-3e80-4e4c-9999-b885a7fc7fdb@140.82.121.4:2053?encryption=none&security=reality&sni=firefox.yxcQTX.link&fp=firefox&pbk=r9xqYf3TXGXiuUiWewGsA2uMGgqC_WVZOn9WLojL10Q&sid=9d307375&spx=%2F&type=grpc&serviceName=firefox.yxcQTX.link&mode=gun#%5B%F0%9F%87%A6%F0%9F%87%BF%20AZ%5D%20VLESS-Reality%20%7C%20src%3Asub-f66beda748
