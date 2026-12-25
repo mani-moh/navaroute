@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0FtLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-25T18:01:41.643954+00:00
+# snapshot-time: 2026-12-25T22:29:39.233595+00:00
 
-vmess://eyJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwY3MiOiAiIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInZjbiI6ICIiLCAicHMiOiAiW/Cfh6bwn4eyIEFNXSBWTWVzcy10Y3AgfCBzcmM6YmFycnktZmFyLWFsbCIsICJhZGQiOiAiMTY5LjE5Ny4xNDIuMjIiLCAicG9ydCI6IDE4MDAwLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIn0=
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.200:443?mode=gun&amp%3Bsecurity=reality&amp%3Bencryption=none&amp%3Bauthority=TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp%3Bpbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&amp%3Bfp=chrome&amp%3Btype=grpc&amp%3BserviceName=5b79e8a94241&amp%3Bsni=15b171g.nl7.h1clayd.click&amp%3Bsid=50a749f0eccb628c#%5B%F0%9F%87%A6%F0%9F%87%B2%20AM%5D%20VLESS%20%7C%20src%3Asub-7a13c5ecd0
