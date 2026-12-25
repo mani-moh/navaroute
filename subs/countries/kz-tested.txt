@@ -1,8 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0t6LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-24T18:01:34.966271+00:00
+# snapshot-time: 2026-12-24T22:29:33.016869+00:00
 
-vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?flow=xtls-rprx-vision&security=tls&sni=kz1.yndx-game.com&alpn=h2%2Chttp%2F1.1&fp=firefox#%5B%F0%9F%87%B0%F0%9F%87%BF%20KZ%5D%20VLESS%20%7C%20src%3A0xradikal-all
 vmess://eyJhaWQiOiAiMCIsICJob3N0IjogIiIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvNzc4OC9zZWNyZXQiLCAic2N5IjogImF1dG8iLCAic25pIjogInpob25neWEuZ2xueWhsZ2MuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJwcyI6ICJb8J+HsPCfh78gS1pdIFZNZXNzLXdzIHwgc3JjOnN1Yi0xYWI0ZDBlNzRhIiwgImFkZCI6ICI4OS40NC4xOTMuNTIiLCAicG9ydCI6IDQ0MywgImlkIjogIjM0NDE3MjEwLWZkZDctNDE2OC1mOTlmLTliNjhlODg3NGE3ZCJ9
 hysteria2://1798140572%3A8b328a0c-840f-4147-9987-9ad3aed613bd%3ATMUR9QdS3rwEXFurrrJsRTRezPkwU5u_Tw9YrJeFgGU@84.38.185.57:36115?obfs=salamander&obfs-password=aef2161e904b6499eb1f8dbe880f344f293f59dcb8ca667b&sni=kz2.lumacache.com&alpn=h3#%5B%F0%9F%87%B0%F0%9F%87%BF%20KZ%5D%20Hysteria2%20%7C%20src%3Asub-1ab4d0e74a
-hysteria2://1798670539%3A4d35323b-a292-4fc3-b61d-2d9dc5b51cfe%3AWdVMOpamm8prwVC8MYnyGOWJj7LqgMCb3YXiJovkixo@84.38.185.57:36115?obfs=salamander&obfs-password=aef2161e904b6499eb1f8dbe880f344f293f59dcb8ca667b&sni=kz2.lumacache.com&alpn=h3#%5B%F0%9F%87%B0%F0%9F%87%BF%20KZ%5D%20Hysteria2%20%7C%20src%3Asub-1ab4d0e74a
