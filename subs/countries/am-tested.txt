@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0FtLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-25T22:29:39.233595+00:00
+# snapshot-time: 2026-12-26T03:36:51.771294+00:00
 
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@195.206.235.200:443?mode=gun&amp%3Bsecurity=reality&amp%3Bencryption=none&amp%3Bauthority=TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp%3Bpbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&amp%3Bfp=chrome&amp%3Btype=grpc&amp%3BserviceName=5b79e8a94241&amp%3Bsni=15b171g.nl7.h1clayd.click&amp%3Bsid=50a749f0eccb628c#%5B%F0%9F%87%A6%F0%9F%87%B2%20AM%5D%20VLESS%20%7C%20src%3Asub-7a13c5ecd0
+vless://a82ec5f3-043b-4f0b-a12e-6c81414fd0bc@194.36.37.204:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=am-ufo.maxleshax.icu&fp=chrome&pbk=Phkz6QXNlkLU9k5oHL0iixjHnuLvxERtVdFQmGL13xc&sid=02e2863821229dfc#%5B%F0%9F%87%A6%F0%9F%87%B2%20AM%5D%20VLESS-Reality%20%7C%20src%3Ashabane-merged
