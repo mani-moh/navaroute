@@ -1,8 +1,9 @@
 #profile-title: base64:TmF2YVJvdXRlIEJEIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-26T22:50:41.780410+00:00
+# snapshot-time: 2026-12-27T04:50:17.006100+00:00
 
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.82.61.124:52014?security=reality&amp%3Bencryption=none&amp%3Bpbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp%3Bhost=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp%3BheaderType=none&amp%3Bfp=random&amp%3Bspx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&amp%3Btype=tcp&amp%3Bflow=xtls-rprx-vision&amp%3Bsni=cloudflare.com&amp%3Bsid=d4b7e8c1a9f2b3e5#%5B%F0%9F%87%A7%F0%9F%87%A9%20BD%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.82.61.97:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%5B%F0%9F%87%A7%F0%9F%87%A9%20BD%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInJhdyIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAicHMiOiAiW/Cfh6fwn4epIEJEXSBWTWVzcy1yYXcgfCBzcmM6c3ViLTFjNGU4YzhiYjMiLCAiYWRkIjogIjE1NS4xMTcuMjE1LjgiLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUifQ==
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAicHMiOiAiW/Cfh6fwn4epIEJEXSBWTWVzcy10Y3AgfCBzcmM6c3ViLTFhYjRkMGU3NGEiLCAiYWRkIjogIjE1NS4xMTcuMjE1LjE3IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1In0=
 ss://YWVzLTEyOC1nY206MjAyMzA4MzEyMzU4MDAwMDAwMDAwMDIw@103.151.40.98:1020#%5B%F0%9F%87%A7%F0%9F%87%A9%20BD%5D%20SS%20%7C%20src%3Agfpcom-ss
