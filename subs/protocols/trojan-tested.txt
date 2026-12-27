@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgUHJvdG9jb2xzL1Ryb2phbi1UZXN0ZWQgKFBhdHRuIFJlYWxwaW5nKQ==
 #profile-update-interval: 2
-# snapshot-time: 2026-12-27T07:56:50.168413+00:00
+# snapshot-time: 2026-12-27T14:57:53.580149+00:00
 
 trojan://CF68213490@54.178.0.218:443?sni=easy-barnacle.rooster465.autos&fp=chrome&type=tcp&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://273e3ba1-ef63-47c1-88db-c368bf1e8736@104.16.229.45:443?security=tls&type=ws&host=musetest.pages.dev&fp=chrome&sni=musetest.pages.dev&path=%2F&encryption=none&alpn=#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Aigareck-ss-all
@@ -20,6 +20,8 @@ trojan://JA96378052@primary-mallard.rooster465.autos:443?security=tls#%5B%F0%9F%
 trojan://273e3ba1-ef63-47c1-88db-c368bf1e8736@104.17.172.150:443?security=tls&type=ws&host=musetest.pages.dev&fp=chrome&sni=musetest.pages.dev&path=%2F&encryption=none&alpn=#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Aigareck-ss-all
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?fp=chrome&security=tls&sni=107.174.218.92&type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Av2freehub-sub
 trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20051?allowInsecure=1&sni=hk.catxstar.com#%5B%F0%9F%87%B3%F0%9F%87%AC%20NG%5D%20Trojan%20%7C%20src%3Asub-cd1827dedc
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?security=tls&sni=#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Av2freehub-sub
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?security=tls&sni=107.174.218.92&type=tcp#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Trojan-tcp%20%7C%20src%3Asub-1ab4d0e74a
 trojan://auto@www.wto.org:443?security=tls&sni=trojanmz.pages.dev&fp=randomized&type=ws&host=trojanmz.pages.dev&path=%2Ftrojanmz.pages.dev%2F%3Fed%3D2560#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Acoldwater-all
 trojan://Aimer@104.16.9.43:443?sni=epcca.ambercc.filegear-sg.me&type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20066?allowInsecure=1&sni=hk.catxstar.com&type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
@@ -35,6 +37,7 @@ trojan://mitivpn@104.25.124.151:443?sni=de.mitivpn.in.net&type=ws&path=%2F#%5B%F
 trojan://3723507166611775488@195.133.93.135:443?security=tls&sni=pleased-airedale.boa152.lol&type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Acoldwater-all
 trojan://bpb-trojan@172.66.47.169:443?type=tcp&security=tls&sni=10-BPB-worKer-paNEl.PaGes.deV&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asbornik-trojan-001
 trojan://blue2024@104.24.224.209:443?type=tcp&security=tls&sni=td.promote.icu&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Acoldwater-all
+trojan://f282b878-8711-45a1-8c69-5564172123c1@172.67.181.173:443?type=tcp&security=tls&sni=vpn.stupidworld.web.id&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asbornik-trojan-001
 trojan://1vkFHbQX_gN1U8V8jVc@104.16.242.176:443?sni=mhpanel.kigaping.com&type=ws&path=%2Ftrojan-ws&host=mhpanel.kigaping.com#%5B%F0%9F%87%A9%F0%9F%87%AA%20DE%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan
 trojan://zhs000666@104.17.187.57:443?host=666-4sd.pages.dev&path=%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw&security=tls&sni=666-4sd.pages.dev&type=ws&fp=ios#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Aigareck-ss-all
 trojan://7e70223b-f331-41d5-9313-02b8d2df2885@krhtybay.catcat321.com:20010?sni=hk.catxstar.com&type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
