@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1phLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-27T14:57:53.580149+00:00
+# snapshot-time: 2026-12-27T20:17:45.045863+00:00
 
 vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform115.golnamakcert.top:80?security=none&type=ws&path=%2Fplatform115&host=platform115.halalkhor.info&sni=platform115.halalkhor.info#%5B%F0%9F%87%BF%F0%9F%87%A6%20ZA%5D%20VLESS-ws%20%7C%20src%3Awhitedns-base64
 vless://e13cf851-b4fd-413b-8d49-146e6eb8e5d4@platform117.golnamakcert.top:80?security=none&type=ws&path=%2Fplatform117&host=platform117.golnamakcert.top#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%BF%F0%9F%87%A6%20ZA%5D%20VLESS-ws%20%7C%20src%3A0xradikal-all%20%7C%20231ms

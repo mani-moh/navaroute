@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgUHJvdG9jb2xzL1Ryb2phbi1UZXN0ZWQgKFBhdHRuIFJlYWxwaW5nKQ==
 #profile-update-interval: 2
-# snapshot-time: 2026-12-27T14:57:53.580149+00:00
+# snapshot-time: 2026-12-27T20:17:45.045863+00:00
 
 trojan://CF68213490@54.178.0.218:443?sni=easy-barnacle.rooster465.autos&fp=chrome&type=tcp&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://273e3ba1-ef63-47c1-88db-c368bf1e8736@104.16.229.45:443?security=tls&type=ws&host=musetest.pages.dev&fp=chrome&sni=musetest.pages.dev&path=%2F&encryption=none&alpn=#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Aigareck-ss-all

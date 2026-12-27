@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL014LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-27T14:57:53.580149+00:00
+# snapshot-time: 2026-12-27T20:17:45.045863+00:00
 
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.20.25:52014?encryption=none&security=reality&sni=cloudflare.com&type=tcp&flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%5B%F0%9F%87%B2%F0%9F%87%BD%20MX%5D%20VLESS-Reality%20%7C%20src%3Asub-12f4940810
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIiIsICJ0bHMiOiAidGxzIiwgInBzIjogIlvwn4ey8J+HvSBNWF0gVk1lc3MtdGNwIHwgc3JjOjB4cmFkaWthbC1hbGwiLCAiYWRkIjogIjE1MS4yNDIuMjAuOCIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSJ9

@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0ZpLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-27T14:57:53.580149+00:00
+# snapshot-time: 2026-12-27T20:17:45.045863+00:00
 
 vless://2818bf9f-edde-4fe2-aeb0-dd76ab33abb5@aws52-f20e.ir-learn.com:443?type=ws&amp%3Bencryption=none&amp%3Bflow=&amp%3Bpath=%2FCpanel%2FApi%2FLogs%2Fkey%3Dia27a37ly3zhw4mimwjrbihd380fq704xnto3kdu6g4xk1d4gm5fe8e82k41me1q&amp%3Bsecurity=tls&amp%3Bsni=aws52-f20e.ir-learn.com&amp%3Balpn=http%2F1.1&amp%3Bfp=chrome#%5B%F0%9F%87%AB%F0%9F%87%AE%20FI%5D%20VLESS-ws%20%7C%20src%3Asub-4dea008b8e
 hysteria2://kjq3gpn1xom1ted9@assets.gateway-stream.com:52088?sni=assets.gateway-stream.com&obfs=salamander&obfs-password=qfsk2h15o2dm0msi#%5B%F0%9F%87%AB%F0%9F%87%AE%20FI%5D%20Hysteria2%20%7C%20src%3Avestranet-mix-b64

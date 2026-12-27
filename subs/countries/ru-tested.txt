@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1J1LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-27T14:57:53.580149+00:00
+# snapshot-time: 2026-12-27T20:17:45.045863+00:00
 
 hysteria2://904a1c0e-6884-4a63-9956-2f319c5e0afc@46.8.210.117:18241?sni=work.sywl2live.us#%5B%F0%9F%87%B7%F0%9F%87%BA%20RU%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
 vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.6.128:443?security=tls&type=xhttp&sni=bc28780a.ferrin.uk&fp=firefox#%5B%F0%9F%87%B7%F0%9F%87%BA%20RU%5D%20VLESS-xhttp%20%7C%20src%3Asub-184e6c9568
