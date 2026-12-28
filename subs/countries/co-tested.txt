@@ -1,6 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0NvLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-27T20:17:45.045863+00:00
+# snapshot-time: 2026-12-28T01:48:08.092709+00:00
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@78.105.114.7:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@78.105.114.7:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&packetEncoding=xudp#%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
+vmess://eyJhaWQiOiAiMCIsICJuZXQiOiAidGNwIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiIsICJuYW1lIjogInYyZ28gfCDwn4es8J+HpyBHQiB8IFZNRVNTIHwgNDU4IiwgInBzIjogIltzb3VyY2UtY2xhaW1lZF0gW/Cfh6jwn4e0IENPXSBWTWVzcy10Y3AgfCBzcmM6NG4wbnltb3UzLWFsbCIsICJhZGQiOiAiNzguMTA1LjExNC44IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1In0=
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@78.105.114.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%A8%F0%9F%87%B4%20CO%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all%20%7C%20113ms

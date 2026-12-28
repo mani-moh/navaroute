@@ -1,4 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0FtLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-27T20:17:45.045863+00:00
+# snapshot-time: 2026-12-28T01:48:08.092709+00:00
 
+vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@93.115.240.120:443?sni=vp4.1145678.xyz&type=ws&host=vp4.1145678.xyz&path=%2Fwenku%2Fcomicsfp%3Dfirefox&security=tls#%5B%F0%9F%87%A6%F0%9F%87%B2%20AM%5D%20VLESS-ws%20%7C%20src%3Asub-f8cf64fbe7

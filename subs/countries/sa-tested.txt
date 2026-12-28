@@ -1,4 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1NhLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-27T20:17:45.045863+00:00
+# snapshot-time: 2026-12-28T01:48:08.092709+00:00
 
+vless://a08a6704-b6c0-4893-bdf2-da13f935e58f@185.253.118.245:443?encryption=none&flow=xtls-rprx-vision&pbk=kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw&security=reality&sid=cd62f7ddf72a2dcc&sni=www.ubuntu.com&type=tcp#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all%20%7C%20151ms
+vless://418e46e0-288d-46d2-9d81-fcc8474ab52c@130.94.57.31:443?security=reality&encryption=none&pbk=c3LqBd6Y42puabvL9Q3IPxGSwhxUke-Mmn9VqlN3ZSc&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=e268aaad66c7383e#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-Reality%20%7C%20src%3Abarry-far-all
