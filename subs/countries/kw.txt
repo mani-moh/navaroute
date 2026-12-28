@@ -1,13 +1,11 @@
 #profile-title: base64:TmF2YVJvdXRlIEtXIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-27T22:01:57.411218+00:00
+# snapshot-time: 2026-12-28T05:15:36.228134+00:00
 
-vless://4510982e-27aa-42ec-b7b8-22e6b7d345ca@kwkwkwkw.captain-na.com:29083?type=tcp&security=reality&sni=www.google.com&fp=chrome&pbk=TrnSMg47FIMQKQ7AVaOVePKY6ATRIpcwilqO91Z9kmU&sid=e38d74e1#%5B%F0%9F%87%B0%F0%9F%87%BC%20KW%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4NzdjM2IwNjljMzM1ZmZj@163.171.181.49:42934#%5B%F0%9F%87%B0%F0%9F%87%BC%20KW%5D%20SS%20%7C%20src%3Agfpcom-ss
 vless://4510982e-27aa-42ec-b7b8-22e6b7d345ca@62.150.84.3:29083?security=reality&encryption=none&sni=www.google.com&fp=firefox&pbk=TrnSMg47FIMQKQ7AVaOVePKY6ATRIpcwilqO91Z9kmU&sid=e38d74e1&path=%2F&headerType=http#%5B%F0%9F%87%B0%F0%9F%87%BC%20KW%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
 vless://4510982e-27aa-42ec-b7b8-22e6b7d345ca@kwkwkwkw.captain-na.com:29083?security=reality&encryption=none&pbk=TrnSMg47FIMQKQ7AVaOVePKY6ATRIpcwilqO91Z9kmU&host=www.google.com&headerType=http&fp=chrome&spx=%2F&type=tcp&sni=www.google.com&sid=e38d74e1#%5B%F0%9F%87%B0%F0%9F%87%BC%20KW%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all
-vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiIsICJob3N0IjogInNhemdhci5zZXJ2ZWlyYy5jb20iLCAicGF0aCI6ICIvIiwgInBzIjogIlvwn4ew8J+HvCBLV10gVk1lc3Mtd3MgfCBzcmM6c3ViLTFjNGU4YzhiYjMiLCAiYWRkIjogIjk0LjEyOC4xMi4yMzgiLCAicG9ydCI6IDQ0MywgImlkIjogImVjYmE1YjMzLWY3NjgtNGQ4YS1iMDA0LWIyOWU4ZTVjNjc2ZiJ9
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiZGRkNzljNzM4NjY0NmQ2@163.171.181.29:11201#%5B%F0%9F%87%B0%F0%9F%87%BC%20KW%5D%20SS%20%7C%20src%3Agfpcom-ss
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiZGRkNzljNzM4NjY0NmQ2@163.171.181.29:11201#%5B%F0%9F%87%B0%F0%9F%87%BC%20KW%5D%20SS%20%7C%20src%3Asub-07d2577deb
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphYmM0ODRlZGNmMWJlNDNj@163.171.181.49:48852#%5B%F0%9F%87%B0%F0%9F%87%BC%20KW%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4NzdjM2IwNjljMzM1ZmZj@163.171.181.49:42936#%5B%F0%9F%87%B0%F0%9F%87%BC%20KW%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4NzdjM2IwNjljMzM1ZmZj@163.171.181.49:42935#%5B%F0%9F%87%B0%F0%9F%87%BC%20KW%5D%20SS%20%7C%20src%3Agfpcom-ss
