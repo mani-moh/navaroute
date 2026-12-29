@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JsLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-29T04:05:22.748971+00:00
+# snapshot-time: 2026-12-29T14:07:42.416876+00:00
 
 vless://54a84681-99f5-4cff-b42a-832746b0877d@www.garmin.com:443?type=ws&security=tls&sni=xx.jimobenpao.com&path=%2F&host=xx.jimobenpao.com#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-ws%20%7C%20src%3Asub-175d8dd145
 vless://54a84681-99f5-4cff-b42a-832746b0877d@172.67.67.89:443?type=ws&security=tls&sni=xx.jimobenpao.com&alpn=http%2F1.1&path=%2F&host=xx.jimobenpao.com#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-ws%20%7C%20src%3Asub-175d8dd145

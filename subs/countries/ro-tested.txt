@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1JvLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-29T04:05:22.748971+00:00
+# snapshot-time: 2026-12-29T14:07:42.416876+00:00
 
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.111.130.16:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
 vless://e9c74198-8649-48c3-af41-6b9463d2f8c9@85.90.196.146:443?security=reality&pbk=x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI&sid=01312a10bde874ca&fp=&sni=www.ubuntu.com&flow=xtls-rprx-vision#%5B%F0%9F%87%B7%F0%9F%87%B4%20RO%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a

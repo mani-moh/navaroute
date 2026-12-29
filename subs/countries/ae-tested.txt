@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0FlLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-29T04:05:22.748971+00:00
+# snapshot-time: 2026-12-29T14:07:42.416876+00:00
 
 vless://495b36e0-5743-4223-bf64-c910c5d41a45@95.174.68.18:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=xTLGeZ8bGEyKrtZayhufEZL3jnmmD6XQTkjL7A3TiGs&sid=c074ddac9d44e25d&encryption=none&type=tcp#%5B%F0%9F%87%A6%F0%9F%87%AA%20AE%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.247.88.88:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=chrome&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%5B%F0%9F%87%A6%F0%9F%87%AA%20AE%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6

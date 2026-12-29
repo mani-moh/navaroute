@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgUHJvdG9jb2xzL1Ryb2phbi1UZXN0ZWQgKFBhdHRuIFJlYWxwaW5nKQ==
 #profile-update-interval: 2
-# snapshot-time: 2026-12-29T04:05:22.748971+00:00
+# snapshot-time: 2026-12-29T14:07:42.416876+00:00
 
 trojan://CF68213490@54.178.0.218:443?sni=easy-barnacle.rooster465.autos&fp=chrome&type=tcp&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asub-654534efa6
 trojan://001a5927-bcf7-368a-8a4d-cb8c2fd6aab5@lv3oiwdaxsaowhdnjkzxw.occwaszxjjhwx.cyou:12347?sni=lv3oiwdaxsaowhdnjkzxw.occwaszxjjhwx.cyou&peer=lv3oiwdaxsaowhdnjkzxw.occwaszxjjhwx.cyou&security=tls#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Asub-ab0cef52c8
@@ -14,28 +14,40 @@ trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?allowInsecure=1&type=tcp#%5B
 trojan://OD90375861@52.212.156.233:443?sni=wired-tick.rooster465.autos&peer=wired-tick.rooster465.autos&security=tls#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Agfpcom-trojan
 trojan://blue2024@88.216.67.108:443?sni=b.promote.icu&type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3@186.241.106.5:443?allowInsecure=1&sni=186.241.106.5&type=tcp#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Trojan-tcp%20%7C%20src%3Asub-1df06b94c6
+trojan://PD07395842@optimum-bull.rooster465.autos:443?allowInsecure=0#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Asub-654534efa6
 trojan://a13820c547fa34c5c45515c12f0cd576@zz6.91js.pw:10051?allowInsecure=0#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Anodefree-37
 trojan://89ce124f-42d1-4c90-b9d2-bde2861ae615@162.159.133.36:443?type=tcp&security=tls&sni=jp2.pqjc.buzz&allowInsecure=1&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Acoldwater-all
 trojan://d07abd29-29f9-4c17-9743-b67152a30096@gcdddd0003.likeone.lol:60293?allowInsecure=1&peer=tur01.ckcloud.info&sni=tur01.ckcloud.info#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Agfpcom-trojan
+trojan://Aimer@162.159.39.181:443?sni=ngepo.ambercc.filegear-sg.me#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Asub-ab0cef52c8
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?fp=chrome&security=tls&sni=107.174.218.92&type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Av2freehub-sub
+trojan://qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3@186.241.106.5:443?security=tls#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Trojan%20%7C%20src%3Agfpcom-trojan
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?security=tls&sni=#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Av2freehub-sub
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?security=tls&sni=107.174.218.92&type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Av2freehub-sub
 trojan://auto@www.wto.org:443?security=tls&sni=trojanmz.pages.dev&fp=randomized&type=ws&host=trojanmz.pages.dev&path=%2Ftrojanmz.pages.dev%2F%3Fed%3D2560#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Acoldwater-all
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?allowInsecure=0&sni=107.174.218.92#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Asub-654534efa6
+trojan://7e70223b-f331-41d5-9313-02b8d2df2885@iepl.catcat321.com:20033?allowInsecure=1&sni=hk.catxstar.com&type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://Aimer@104.16.9.43:443?sni=epcca.ambercc.filegear-sg.me&type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://DdshthlezG@95.47.138.133:443?allowInsecure=0&sni=us1.wxgqlfx.vip&ws=1&wspath=%2FTG%40wxgqlfx#%5B%F0%9F%87%B3%F0%9F%87%B1%20NL%5D%20Trojan%20%7C%20src%3Asub-654534efa6
 trojan://d7563108-615c-4338-a7bd-77f359869a4a@sclass-b1.catcat321.com:20066?allowInsecure=1&sni=hk.catxstar.com&type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
+trojan://3d8db54b-8eaa-43f5-b8e6-94e481aeca11@6w7j3p01.mcfront.xyz:31801?allowInsecure=0#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Anodefree-37
+trojan://4effe03b-f2d6-4f1f-b371-eba1054bb249@6w7j3p01.mcfront.xyz:31801?allowInsecure=0#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Anodefree-37
+trojan://b2407f3b-555b-4fcc-9921-5851b95a94a6@6w7j3p01.mcfront.xyz:31801?allowInsecure=0#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Anodefree-37
 trojan://NUeBvQHox0BmnHpu@gquuangc27.xyz:443?security=tls&amp%3Bsni=gquuangc27.xyz&amp%3Btype=tcp&amp%3BheaderType=none#%5B%F0%9F%8C%90%20XX%5D%20Trojan%20%7C%20src%3Asub-654534efa6
 trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com#%5B%F0%9F%87%AC%F0%9F%87%A7%20GB%5D%20Trojan%20%7C%20src%3Asub-1ab4d0e74a
 trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Amahankenway-freedom
 trojan://SvCfTrojanbcdd0a945ddc@172.64.80.1:443?path=%2Ftrojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Asub-9ff576a5fb
+trojan://telegram-id-directvpn@34.236.106.232:22222?security=tls&alpn=http%2F1.1&headerType=none&type=tcp&sni=trojan.burgerip.co.uk#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Acoldwater-all
+trojan://MiTiVPN@160.153.168.3:80?ed=2560&eh=Sec-WebSocket-Protocol&host=Nl.App-Cloud.ir&path=%2FMiTiVPN%3DNL&security=none&type=ws#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Asub-ab0cef52c8
+trojan://blue2024@104.19.242.185:443?type=tcp&security=tls&sni=td.promote.icu&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Acoldwater-all
 trojan://AE62539071@47.131.229.80:443?sni=elegant-marten.rooster465.autos&fp=chrome&type=tcp&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asub-654534efa6
 trojan://d6b8011a-c725-435a-9fec-bf6d3530392c@45.131.208.178:2096?sni=vle.amclubdns.dpdns.org&type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://mitivpn@104.25.124.151:443?sni=de.mitivpn.in.net&type=ws&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan
 trojan://dd2f25b4c70689de8bc0f7fa9d6591cb@160.16.70.180:4210?allowInsecure=0&sni=www.nintendogames.net#%5B%F0%9F%87%BA%F0%9F%87%B8%20US%5D%20Trojan%20%7C%20src%3Asub-ab0cef52c8
 trojan://3723507166611775488@195.133.93.135:443?security=tls&sni=pleased-airedale.boa152.lol&type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Acoldwater-all
+trojan://98b419ef-83a2-4d1b-a23d-566b7f24477b@ooiuyt.890699.xyz:443?type=ws&security=tls&path=%2FKlh0x8wtLpTGA5AqzZ2Mj&host=oOiUyT.890699.Xyz&sni=OOIuyT.890699.xYZ&alpn=http%252F1.1&allowInsecure=1#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan
 trojan://zhs000666@5.249.255.116:443?sni=666-4sd.pages.dev&type=ws#%5B%F0%9F%8C%90%20XX%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan
 trojan://bpb-trojan@172.66.47.169:443?type=tcp&security=tls&sni=10-BPB-worKer-paNEl.PaGes.deV&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asbornik-trojan-001
+trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asub-2646b82fd4
 trojan://blue2024@104.24.224.209:443?type=tcp&security=tls&sni=td.promote.icu&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Acoldwater-all
 trojan://f282b878-8711-45a1-8c69-5564172123c1@172.67.181.173:443?type=tcp&security=tls&sni=vpn.stupidworld.web.id&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asbornik-trojan-001
 trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@3.38.185.207:443?allowInsecure=1&sni=3.38.185.207#%5B%F0%9F%87%B0%F0%9F%87%B7%20KR%5D%20Trojan%20%7C%20src%3Agfpcom-trojan

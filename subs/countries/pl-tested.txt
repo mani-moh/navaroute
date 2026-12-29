@@ -1,7 +1,8 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1BsLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-29T04:05:22.748971+00:00
+# snapshot-time: 2026-12-29T14:07:42.416876+00:00
 
+vmess://eyJnbG9iYWxfcGFkZGluZyI6ICJ0cnVlIiwgImF1dGhlbnRpY2F0ZWRfbGVuZ3RoIjogImZhbHNlIiwgImVuY3J5cHRpb24iOiAiYXV0byIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJmcCI6ICIiLCAibmV0IjogInRjcCIsICJwcyI6ICJb8J+HtfCfh7EgUExdIFZNZXNzLXRjcCB8IHNyYzpzdWItMDQxMjM1MWQ5YiIsICJhZGQiOiAiMjMuMTU0LjEzNi4xMjQiLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUifQ==
 vless://a00b6bb4-f7cd-4604-bba9-522e20943863@xray1-direct-mci1-fs-ce.freesocks.work:443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=dl.google.com&fp=chrome&security=reality&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&sid=&path=%2F#%5B%F0%9F%87%B5%F0%9F%87%B1%20PL%5D%20VLESS-Reality%20%7C%20src%3Asub-5f5a1a7bee
 vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?security=tls&sni=pl01.importmsk.org&alpn=http%2F1.1&fp=firefox&type=ws&host=pl01.importmsk.org&path=%2Fapi%2Fv2%2Fstream#%5Bsource-claimed%5D%20%5B%F0%9F%87%B5%F0%9F%87%B1%20PL%5D%20VLESS-ws%20%7C%20src%3Aluxxuria-speed-tested
 vmess://eyJhaWQiOiAiMCIsICJob3N0IjogImdvb2dsZS53aGF0c2FwcC5zbmFwcC50b3JvYi5iYXNhbGFtLmhlc2FuaWQ4LmlyLiIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvIiwgInNjeSI6ICJhdXRvIiwgInRscyI6ICJub25lIiwgInR5cGUiOiAiIiwgInYiOiAiMiIsICJuYW1lIjogIlBMIPCfh7Xwn4exIHwgQFJheWRpa2FseCB8IDBCNDZGOSIsICJwcyI6ICJbc291cmNlLWNsYWltZWRdIFvwn4e18J+HsSBQTF0gVk1lc3Mtd3MgfCBzcmM6MHhyYWRpa2FsLWFsbCIsICJhZGQiOiAiNTQuMzcuMTMxLjEyNiIsICJwb3J0IjogODAsICJpZCI6ICJkNmY4NTJhNC03ZWVlLTRkNzktYmNhNi04MjRlNTIxOTNiYTEifQ==

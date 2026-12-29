@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1J1LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-29T04:05:22.748971+00:00
+# snapshot-time: 2026-12-29T14:07:42.416876+00:00
 
 vless://eac64826-e281-49c2-88bf-cd0078675b09@8.6.112.0:443?security=tls&type=ws&path=%2FNu2VsE5wrioADb0C&host=worker3.cexewob845.workers.dev&packetEncoding=xudp&sni=worker3.cexewob845.workers.dev&fp=firefox#%5Bsource-claimed%5D%20%5B%F0%9F%87%B7%F0%9F%87%BA%20RU%5D%20VLESS-ws%20%7C%20src%3Aluxxuria-speed-tested
 hysteria2://904a1c0e-6884-4a63-9956-2f319c5e0afc@46.8.210.117:18241?sni=work.sywl2live.us#%5B%F0%9F%87%B7%F0%9F%87%BA%20RU%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
