@@ -1,10 +1,10 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0F1LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-28T20:28:17.049474+00:00
+# snapshot-time: 2026-12-29T04:05:22.748971+00:00
 
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.41.212:443?alpn=http%2F1.1&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-ws%20%7C%20src%3Asub-175d8dd145
 vless://e8a432c8-5d84-49a5-b822-67ed761a58f9@54.37.136.194:2053?type=tcp&encryption=none&flow=&sni=www.cloudflare.com&fp=firefox&security=reality&pbk=Vemd9Jjk5xKO8qSC3g8VVagwcb4J1BcTvp86CswQC0A&sid=50ba05992b05c1c3&path=%2F#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-Reality%20%7C%20src%3Asub-7e49603060
 vless://3c778768-d511-4221-8be3-3eba45640e9e@51.161.204.242:443?encryption=none&security=reality&flow=xtls-rprx-vision&type=tcp&sni=www.cloudflare.com&fp=chrome&pbk=l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24&sid=d432fe14bbdc17f6#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-Reality%20%7C%20src%3Asub-3d14def1fc
-vless://c9b3f02b-3d7f-4b69-b00f-7872c9608d5b@182.255.94.9:443?flow=xtls-rprx-vision&fp=chrome&pbk=3cVOaCX8vwQzAlIy1L8-lwc01WCx2oaWvi06zI6gIiU&security=reality&sid=19d8c94b5d362b3c&sni=gateway.icloud.com&type=tcp#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-Reality%20%7C%20src%3Asub-3d14def1fc
-vmess://eyJhaWQiOiAiMCIsICJuZXQiOiAidGNwIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiIsICJuYW1lIjogInYyZ28gfCDwn4em8J+HuiBBVSB8IFZNRVNTIHwgNjMyIiwgInBzIjogIltzb3VyY2UtY2xhaW1lZF0gW/Cfh6bwn4e6IEFVXSBWTWVzcy10Y3AgfCBzcmM6NG4wbnltb3UzLWFsbCIsICJhZGQiOiAiMTU4LjE3My4xOC44IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1In0=
+vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAicHMiOiAiW/Cfh6bwn4e6IEFVXSBWTWVzcy10Y3AgfCBzcmM6c3ViLTFhYjRkMGU3NGEiLCAiYWRkIjogIjE1OC4xNzMuMTguOCIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSJ9
+vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAicHMiOiAiW/Cfh6bwn4e6IEFVXSBWTWVzcy10Y3AgfCBzcmM6c3ViLTAxMzlhZDU5YzQiLCAiYWRkIjogIjE1OC4xNzMuMTguMjA4IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1In0=
 vless://cc6d1712-d08a-4462-b468-772f3aa772d9@203.57.51.177:8443?type=ws&headerType=none&host=203.57.51.177&path=%2F#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-ws%20%7C%20src%3Ashabane-merged
-vless://cc6d1712-d08a-4462-b468-772f3aa772d9@203.57.51.177:8443?type=ws#%5B%F0%9F%87%A6%F0%9F%87%BA%20AU%5D%20VLESS-ws%20%7C%20src%3Asub-1ab4d0e74a

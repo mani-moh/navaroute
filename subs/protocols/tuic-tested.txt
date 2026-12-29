@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgUHJvdG9jb2xzL1R1aWMtVGVzdGVkIChQYXR0biBSZWFscGluZyk=
 #profile-update-interval: 2
-# snapshot-time: 2026-12-28T20:28:17.049474+00:00
+# snapshot-time: 2026-12-29T04:05:22.748971+00:00
 
 tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.70.193:33556?sni=quick2.634570.xyz&congestion_control=cubic&udp_relay_mode=native&alpn=h3#%5B%F0%9F%8C%90%20XX%5D%20TUIC%20%7C%20src%3Alalatinahub-mineral
 tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.70.193:33556?security=tls&sni=quick2.634570.xyz&alpn=h3#%5B%F0%9F%8C%90%20XX%5D%20TUIC%20%7C%20src%3Alalatinahub-mineral

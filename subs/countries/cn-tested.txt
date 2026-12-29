@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0NuLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-28T20:28:17.049474+00:00
+# snapshot-time: 2026-12-29T04:05:22.748971+00:00
 
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.16.20.118:443?security=tls&sni=xx.jimobenpao.com&alpn=http%2F1.1&fp=chrome&type=ws&path=%2F&host=xx.jimobenpao.com&packetEncoding=xudp&encryption=none#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20VLESS-ws%20%7C%20src%3Asub-0412351d9b
