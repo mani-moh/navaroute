@@ -1,4 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1NjLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-29T14:07:42.416876+00:00
+# snapshot-time: 2026-12-29T21:59:56.906080+00:00
 
+vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.8:443?security=tls&fp=chrome&alpn=h2&sni=bc28780a.ferrin.uk&type=xhttp#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-xhttp%20%7C%20src%3Asub-b95b7cbe76
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&packetEncoding=xudp&encryption=none#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-Reality%20%7C%20src%3Asub-0412351d9b
+vless://55bd4521-3f45-4749-9855-6f37d0140984@b99f90x.es2.hopnode.icu:443?security=reality&sni=b99f90x.es2.hopnode.icu&fp=chrome&pbk=tr6X8GNw07O9IWZDjEMbpAtZADdxINCV4R_cQe2BlGQ&sid=dcbb9788acdda38b&type=xhttp&path=%2F1ea3c31d6df9&mode=auto#%5Bsource-claimed%5D%20%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-Reality%20%7C%20src%3Aluxxuria-speed-tested
