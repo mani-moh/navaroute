@@ -1,9 +1,0 @@
-#profile-title: base64:TmF2YVJvdXRlIEtHIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
-#profile-update-interval: 6
-# snapshot-time: 2026-12-30T13:54:25.537488+00:00
-
-vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@t9kxp226e.szf-7jzjeznleuxj-node.552213.xyz:27105?type=tcp&encryption=none&flow=xtls-rprx-vision&security=reality&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&sid=c6c33208&sni=makona.is&fp=chrome&allowInsecure=0#%5B%F0%9F%87%B0%F0%9F%87%AC%20KG%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
-vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@t9kxp226e.szf-7jzjeznleuxj-node.552213.xyz:27105?sni=makona.is&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#%5B%F0%9F%87%B0%F0%9F%87%AC%20KG%5D%20VLESS%20%7C%20src%3Aermaozi-get-subscribe
-vless://4122d765-ac86-43df-b5c7-8bb868b1bc92@89.19.223.198:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=kg1.maxtelemost.com&fp=firefox&pbk=yGfiZeA0ox115lTBp7caB_-EdGwFwrnwWFOdKMlvZRg&sid=ecf4a760f0063e55#%5B%F0%9F%87%B0%F0%9F%87%AC%20KG%5D%20VLESS-Reality%20%7C%20src%3Asub-660b258b53
-vless://f6b39ab2-e1d0-4692-a56a-30ce138d8bad@89.19.223.198:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=kg1.maxtelemost.com&fp=firefox&pbk=yGfiZeA0ox115lTBp7caB_-EdGwFwrnwWFOdKMlvZRg&sid=ecf4a760f0063e55#%5B%F0%9F%87%B0%F0%9F%87%AC%20KG%5D%20VLESS-Reality%20%7C%20src%3Atg-ffreecoffee
-vmess://eyJhaWQiOiAiMCIsICJob3N0IjogInZtZXNzLmxidzY2Ni5kcGRucy5vcmciLCAibmV0IjogIndzIiwgInBhdGgiOiAiL3dzIiwgInNuaSI6ICJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJwcyI6ICJb8J+HsPCfh6wgS0ddIFZNZXNzLXdzIHwgc3JjOnN1Yi0xYWI0ZDBlNzRhIiwgImFkZCI6ICIxMDQuMjcuMC4xIiwgInBvcnQiOiA0NDMsICJpZCI6ICIwY2Y2ZDk3MC0zZjFkLTRhYWUtYTk4OS05MmE4Zjc2YWUzZGIifQ==
