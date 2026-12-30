@@ -1347,10 +1347,9 @@ class TestDiscoveryAgent(OfflineDiscoveryTestCase):
 
     @patch("src.discovery.agent.time.monotonic", return_value=0)
     @patch("src.discovery.nemotron_client.fetch_bytes", create=True, return_value=(503, b"SECRET"))
-    def test_initial_expansion_real_api_failure_propagates_and_stays_counted(self, transport, _clock):
+    def test_initial_expansion_real_api_failure_degrades_and_stays_counted(self, transport, _clock):
         agent = self.agent(["proxychan"], key="synthetic")
-        with self.assertRaises(RuntimeError):
-            agent.run_cycle(max_api_requests=1)
+        agent.run_cycle(max_api_requests=1)
         self.assertEqual(agent.nemotron.api_requests_count, 1)
         self.assertEqual(transport.call_count, 1)
         self.assertEqual(agent.state_manager.state["candidate_queue"], ["proxychan"])
