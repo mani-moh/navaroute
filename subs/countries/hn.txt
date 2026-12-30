@@ -1,9 +1,0 @@
-#profile-title: base64:TmF2YVJvdXRlIEhOIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
-#profile-update-interval: 6
-# snapshot-time: 2026-12-30T05:28:38.399237+00:00
-
-vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@185.86.147.237:9445?flow=xtls-rprx-vision&security=reality&sni=ivi.ru&pbk=8UgEDCcrV0PFGoiAzDkx8R47JDtZ4TrWmZPNMJw7_Qw&sid=6f17e70fd27d20f6&fp=safari#%5B%F0%9F%87%AD%F0%9F%87%B3%20HN%5D%20VLESS-Reality%20%7C%20src%3Aewecrow78-whitelist1
-vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@185.86.147.237:9445?flow=xtls-rprx-vision&security=reality&sni=ivi.ru&pbk=8UgEDCcrV0PFGoiAzDkx8R47JDtZ4TrWmZPNMJw7_Qw&sid=6f17e70fd27d20f6&fp=chrome#%5B%F0%9F%87%AD%F0%9F%87%B3%20HN%5D%20VLESS-Reality%20%7C%20src%3Aewecrow78-whitelist1
-vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@185.86.147.237:9445?flow=xtls-rprx-vision&security=reality&sni=ivi.ru&pbk=8UgEDCcrV0PFGoiAzDkx8R47JDtZ4TrWmZPNMJw7_Qw&sid=6f17e70fd27d20f6&fp=firefox#%5B%F0%9F%87%AD%F0%9F%87%B3%20HN%5D%20VLESS-Reality%20%7C%20src%3Aewecrow78-whitelist1
-vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@185.86.147.237:9445?flow=xtls-rprx-vision&security=reality&sni=ivi.ru&pbk=8UgEDCcrV0PFGoiAzDkx8R47JDtZ4TrWmZPNMJw7_Qw&sid=6f17e70fd27d20f6&fp=qq#%5B%F0%9F%87%AD%F0%9F%87%B3%20HN%5D%20VLESS-Reality%20%7C%20src%3Aewecrow78-whitelist1
-vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@185.86.147.237:9445?flow=xtls-rprx-vision&security=reality&sni=ivi.ru&pbk=8UgEDCcrV0PFGoiAzDkx8R47JDtZ4TrWmZPNMJw7_Qw&sid=6f17e70fd27d20f6&fp=android#%5B%F0%9F%87%AD%F0%9F%87%B3%20HN%5D%20VLESS-Reality%20%7C%20src%3Aewecrow78-whitelist1
