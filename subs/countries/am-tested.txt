@@ -1,5 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0FtLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-29T21:59:56.906080+00:00
+# snapshot-time: 2026-12-30T02:23:06.153163+00:00
 
-vless://7e2f2c84-98dc-46a5-a641-83bd90625bd2@89.19.49.175:443?security=reality&amp%3Bencryption=none&amp%3Bpbk=LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE&amp%3Bhost=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp%3BheaderType=none&amp%3Bfp=chrome&amp%3Btype=tcp&amp%3Bflow=xtls-rprx-vision&amp%3Bsni=www.ubuntu.com&amp%3Bsid=f0b83ca39040cf62#%5B%F0%9F%87%A6%F0%9F%87%B2%20AM%5D%20VLESS-Reality%20%7C%20src%3Asub-7a13c5ecd0
