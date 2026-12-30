@@ -1,6 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1NjLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-30T02:23:06.153163+00:00
+# snapshot-time: 2026-12-30T11:25:17.495254+00:00
 
+vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@84.21.189.167:8443?type=xhttp&security=tls&fp=chrome&sni=de3.relaysurf.icu&path=%2Fconnect&mode=packet-up#%5Bsource-claimed%5D%20%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-xhttp%20%7C%20src%3Aluxxuria-speed-tested
 vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.8:443?security=tls&fp=chrome&alpn=h2&sni=bc28780a.ferrin.uk&type=xhttp#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-xhttp%20%7C%20src%3Asub-b95b7cbe76
 vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&packetEncoding=xudp&encryption=none#%5B%F0%9F%87%B8%F0%9F%87%A8%20SC%5D%20VLESS-Reality%20%7C%20src%3Asub-0412351d9b
