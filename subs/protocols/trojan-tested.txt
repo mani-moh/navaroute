@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgUHJvdG9jb2xzL1Ryb2phbi1UZXN0ZWQgKFBhdHRuIFJlYWxwaW5nKQ==
 #profile-update-interval: 2
-# snapshot-time: 2026-12-31T17:39:37.287557+00:00
+# snapshot-time: 2026-12-31T22:58:53.392956+00:00
 
 trojan://CF68213490@54.178.0.218:443?sni=easy-barnacle.rooster465.autos&fp=chrome&type=tcp&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asub-654534efa6
 trojan://WG39087154@superb-dory.rooster465.autos:443?sni=superb-dory.rooster465.autos&fp=chrome&type=tcp&path=%2F#%5B%F0%9F%8C%90%20XX%5D%20Trojan-tcp%20%7C%20src%3Asub-654534efa6

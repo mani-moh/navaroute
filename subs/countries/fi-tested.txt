@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0ZpLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-31T17:39:37.287557+00:00
+# snapshot-time: 2026-12-31T22:58:53.392956+00:00
 
 vless://429f67ae-ae34-4126-84c7-edfec0612cab@caretoshare.autologous.workers.dev:443?encryption=none&security=tls&sni=caretoshare.autologous.workers.dev&fp=chrome&type=ws&host=caretoshare.autologous.workers.dev&path=%2FSVNET#%5B%F0%9F%87%AB%F0%9F%87%AE%20FI%5D%20VLESS-ws%20%7C%20src%3Asub-ab0cef52c8
 trojan://521314@185.176.26.27:443?host=hhtj.hhllfly.kdns.fr&path=%2Fpyip%3DTelegram-WangCai2&security=tls&sni=hhtj.hhllfly.kdns.fr&type=ws#%5B%F0%9F%87%AB%F0%9F%87%AE%20FI%5D%20Trojan-ws%20%7C%20src%3Asub-ab0cef52c8

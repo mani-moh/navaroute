@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0pwLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-31T17:39:37.287557+00:00
+# snapshot-time: 2026-12-31T22:58:53.392956+00:00
 
 vmess://eyJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICIiLCAidHlwZSI6ICIiLCAidiI6ICIyIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAicHMiOiAiW/Cfh6/wn4e1IEpQXSBWTWVzcy10Y3AgfCBzcmM6Y29sZHdhdGVyLWFsbCIsICJhZGQiOiAiMTMuMTEyLjQ5LjE3MSIsICJwb3J0IjogNDg4OTgsICJpZCI6ICJjMTMwY2IzNi1jOTNmLTRiZTctOTIyOC1hN2E5N2Q0Mzg4NWEifQ==
 hysteria2://224KGDpajJ8B4SYqxtC-lfh2@starlink-fjp2.1card.cc:443?sni=www.cloudflare.com#%5B%F0%9F%87%AF%F0%9F%87%B5%20JP%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2

@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1B0LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2026-12-31T17:39:37.287557+00:00
+# snapshot-time: 2026-12-31T22:58:53.392956+00:00
 
 vless://9e5ca10a-8a82-4479-80de-c4f6045ff888@188.241.16.211:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=LlFiL8hk33yWWUgW_mTrTizRE4VD4TQV8sKuRXiIYB4&security=reality&sid=737ab3e088bc33c4&sni=www.ubuntu.com&type=tcp#%5B%F0%9F%87%B5%F0%9F%87%B9%20PT%5D%20VLESS-Reality%20%7C%20src%3Asub-1caff87ee5
 vmess://eyJnbG9iYWxfcGFkZGluZyI6ICJ0cnVlIiwgImF1dGhlbnRpY2F0ZWRfbGVuZ3RoIjogImZhbHNlIiwgImVuY3J5cHRpb24iOiAiYXV0byIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJmcCI6ICIiLCAibmV0IjogInRjcCIsICJwcyI6ICJb8J+HtfCfh7kgUFRdIFZNZXNzLXRjcCB8IHNyYzpzdWItMDQxMjM1MWQ5YiIsICJhZGQiOiAiMTg1LjIzMS4yMzMuMTQ2IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1In0=
