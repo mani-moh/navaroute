@@ -8096,6 +8096,48 @@
       "enabled": true,
       "description": "Auto-discovered public subscription found by the discovery run.",
       "origin": "discovered"
+    },
+    {
+      "id": "sub-1cc153c353",
+      "name": "Discovered public subscription",
+      "url": "https://raw.githubusercontent.com/Argh94/Proxy-List/main/Trojan.txt",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true,
+      "description": "Auto-discovered public subscription found by the discovery run.",
+      "origin": "discovered"
+    },
+    {
+      "id": "sub-c4d226d5cf",
+      "name": "Discovered public subscription",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/hamzawih0/zorVPN/main/ZorVPN-lite.txt",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true,
+      "description": "Auto-discovered public subscription found by the discovery run.",
+      "origin": "discovered"
+    },
+    {
+      "id": "sub-8c55f491df",
+      "name": "Discovered public subscription",
+      "url": "https://nodes.udptoos.com/subscriptions/base64.txt",
+      "verified_upstream": false,
+      "format": "auto",
+      "tags": [
+        "auto-discovered",
+        "subscription"
+      ],
+      "enabled": true,
+      "description": "Auto-discovered public subscription found by the discovery run.",
+      "origin": "discovered"
     }
   ]
 }

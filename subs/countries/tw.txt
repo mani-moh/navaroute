@@ -1,8 +1,8 @@
 #profile-title: base64:TmF2YVJvdXRlIFRXIFVwc3RyZWFtIENvdW50cnkgQ2xhaW1z
 #profile-update-interval: 6
-# snapshot-time: 2026-12-31T05:29:16.210904+00:00
+# snapshot-time: 2026-12-31T10:48:52.164189+00:00
 
-vless://1e95ba10-cae4-4ecc-b8c9-f170fb71e401@130.94.36.68:443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.ubuntu.com&fp=chrome&security=reality&pbk=G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs&sid=5d8f27f6f68c50ed#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all%20%7C%20218ms
+vless://e3c64d9b-ae65-4c95-b262-0821b77d0b69@35.236.181.93:443?security=reality&flow=xtls-rprx-vision&pbk=uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U&sid=af7c64&fp=chrome&sni=www.apple.com&type=tcp&headerType=none&host=www.apple.com&path=%2F#%5Bsource-claimed%5D%20%5Bsocket%3Apassed%5D%20%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all%20%7C%20184ms
 trojan://i99Cef@211.20.156.191:28150?sni=download.windowsupdate.com&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?sni=vk.com&path=%2F&allow_insecure=1#%5Bsource-claimed%5D%20%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3Amahdi0024-proxycollector
 hysteria2://6b5a9259-c7de-45f0-b4de-e89db7850d0c@tw11.352343.cc:8080?sni=tw11.352343.cc#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
@@ -45,7 +45,6 @@ vless://E236E279-7C1B-4A20-9AD6-DA0E067D0556@prem-n1.go-cdn.dev:34038?security=t
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2MDgxMDRjZi05ZGU2LTRmMDktOWQ4MC0wNTM4NDM0ODRhMDQ@36.234.108.171:10065#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Aelf2017spring-configshub
 trojan://6e1b9a65-884f-3aa9-9469-bf6ec0f08610@a03.taipeicitygovernment.cn.ua:3462?type=tcp&security=tls&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Alalatinahub-mineral
 vless://52faee73-e0fe-4661-992d-67259257170f@45.206.0.44:8443?type=tcp&headerType=none&security=reality&encryption=none&sni=storage.yandex.net&fp=firefox&pbk=dY9SNEllJMW63xo-JdXufhmjAxB_4uFw_QMjgufjiD8&sid=ea10cd5686751ec5&flow=xtls-rprx-vision#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0586@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS%20%7C%20src%3Aleon406-subcrawler-vless
 trojan://182228812d1e0f23@60.249.3.229:3389?security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan%20%7C%20src%3Agfpcom-trojan
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?sni=127.0.0.1&path=%2F&allow_insecure=1#%5Bsource-claimed%5D%20%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3Amahdi0024-proxycollector
 vmess://eyJhaWQiOiAiMCIsICJob3N0IjogIiIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInNjeSI6ICJhdXRvIiwgInRscyI6ICIiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJwcyI6ICJb8J+HufCfh7wgVFddIFZNZXNzLXRjcCB8IHNyYzpzdWItNzU3YzhkYzM3MCIsICJhZGQiOiAiZG9nLXR3Lmt1bmx1bjAxZG5zLmNvbSIsICJwb3J0IjogMjEwMzUsICJpZCI6ICI5NDY0Y2E0MC1kZDc1LTM3NDItYTYyOC1kOTMxYTlmNDEzYjIifQ==
@@ -62,7 +61,8 @@ ss://YWVzLTI1Ni1nY206YjA5NzEwMTUtOTJhNi00MTU0LWFhNmUtNjJlNWMwYzM2Zjk2@36.229.133
 ss://YWVzLTEyOC1nY206ZzEyc1FpI3NzIyYx@122.118.163.179:10012#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0MHNybWR4cm0zeHlqbnZxejlld2x4YjJteXE3cmp1dg@60.248.114.186:2377#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0MHNybWR4cm0zeHlqbnZxejlld2x4YjJteXE3cmp1dg@60.249.3.231:2377#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
-vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICIiLCAicHMiOiAiW/Cfh7nwn4e8IFRXXSBWTWVzcy13cyB8IHNyYzoweHJhZGlrYWwtYWxsIiwgImFkZCI6ICI2NTQxNjg0MTYzNTU0NDEub3lsZm14ei5jbiIsICJwb3J0IjogNDQzLCAiaWQiOiAiZDkwZTQwNzctYmM3ZS00MTRkLWE2NTAtNzBiZjFiYWFlNGQ2In0=
+vmess://eyJhaWQiOiAiMCIsICJob3N0IjogIiIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIiLCAic2N5IjogImF1dG8iLCAic25pIjogIiIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAicHMiOiAiW/Cfh7nwn4e8IFRXXSBWTWVzcy13cyB8IHNyYzoweHJhZGlrYWwtYWxsIiwgImFkZCI6ICI2NTQxNjg0MTYzNTU0NDEub3lsZm14ei5jbiIsICJwb3J0IjogNDQzLCAiaWQiOiAiZDkwZTQwNzctYmM3ZS00MTRkLWE2NTAtNzBiZjFiYWFlNGQ2In0=
+vless://1e95ba10-cae4-4ecc-b8c9-f170fb71e401@130.94.36.68:443?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.ubuntu.com&fp=chrome&security=reality&pbk=G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs&sid=5d8f27f6f68c50ed#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-Reality%20%7C%20src%3Asub-07d2577deb
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiZDQwZGFlZTQ0M2E@103.177.32.214:443#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://i99Cef@211.20.156.191:28133?sni=ctldl.windowsupdate.com&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 vmess://eyJ2IjogIjIiLCAidHlwZSI6ICJub25lIiwgImFpZCI6ICIwIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi8iLCAiaG9zdCI6ICJ0ZXJ1dHJyai5naG1rZHR5LnRvcCIsICJ0bHMiOiAidGxzIiwgInBzIjogIlvwn4e58J+HvCBUV10gVk1lc3Mtd3MgfCBzcmM6c3ViLWU1YWM3Y2E4MGMiLCAiYWRkIjogInRlcnV0cnJqLmdobWtkdHkudG9wIiwgInBvcnQiOiA0NDMsICJpZCI6ICI0MmE3Y2IyMC1lNzcxLTQ0MmMtYjA0ZS03MGJiMDc5ZDc4MGUifQ==
@@ -90,7 +90,6 @@ ss://YWVzLTEyOC1nY206b2l3eW00b3ZJNFli@104.16.88.23:443?plugin=v2ray-plugin%3Bhos
 trojan://LFOLCRIwWCTzVodSzOrtmBGYHvpzXghC@1.161.35.173:889?security=tls&sni=o-two.bond&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@211.20.245.139:8443?type=tcp&security=tls&sni=official.taipeicitygovernment.com.ua&allowInsecure=1&fp=chrome&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0MHNybWR4cm0zeHlqbnZxejlld2x4YjJteXE3cmp1dg@211.72.35.152:2377#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
-vless://e3c64d9b-ae65-4c95-b262-0821b77d0b69@35.236.181.93:443?security=reality&flow=xtls-rprx-vision&pbk=uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U&sid=af7c64&fp=chrome&sni=www.apple.com&type=tcp&headerType=none&host=www.apple.com&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-Reality%20%7C%20src%3Asub-1caff87ee5
 trojan://b09d2aaa443af97a@211.72.35.155:3389?security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan%20%7C%20src%3Aalirewa-config
 trojan://7ac49a893e0bd10c@60.249.3.227:3389?security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan%20%7C%20src%3Aalirewa-config
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTczMWVjMy1mOGUxLTQzZjYtOTJjZi0zOTc4ZDE0NzA1YzQ@r3mrcg001269pz2.cybervena.com:50099#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
@@ -111,7 +110,6 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0MHNybWR4cm0zeHlqbnZxejlld2x4YjJteXE3cmp1dg@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiZjRjMmQyYy01MDQ4LTRkYTAtODA1My02ZmIxOWFkZmYzNTA@36.232.84.245:10124#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Aelf2017spring-configshub
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#%5Bsource-claimed%5D%20%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3A4n0nymou3-all
 hysteria2://992af1b9-8494-4d6e-8d41-4cf1a20ea618@seednet-2.388898.xyz:13006?sni=www.bing.com#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3Avestranet-mix-b64
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0391@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS%20%7C%20src%3Aleon406-subcrawler-vless
 trojan://6e1b9a65-884f-3aa9-9469-bf6ec0f08610@220.128.128.151:3462?security=tls&sni=a03.taipeicitygovernment.cn.ua&allowInsecure=1#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan%20%7C%20src%3Agfpcom-trojan
 ss://YWVzLTI1Ni1nY206YjA5NzEwMTUtOTJhNi00MTU0LWFhNmUtNjJlNWMwYzM2Zjk2@36.229.133.105:44603#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyOTU2MTJmMC0wNzJhLTQyY2QtYmUwMi03MjJmNGY5Mzg5Y2Y@free.2apzhfa.xyz:31241#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
@@ -157,7 +155,6 @@ vless://459b4a80-bd61-4ecd-a26b-e9c1809d9e45@gysz0000.dynu.net:12477?sni=www.nvi
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YzY5OGZmMS1hYjk2LTRjZTMtOGMzYS1lMjNjZWQ4N2I0NDE@118.167.76.130:7773#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://736cd94d-7b94-3e44-8106-3419f64eaf09@a12.taipeicitygovernment.org.ua:3462?security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan%20%7C%20src%3Aalirewa-config
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphODc5YzYyMi0zN2JmLTRmM2UtYThiZi1hN2Y0YTBkYWY0NjU@1.164.151.79:9443#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0491@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS%20%7C%20src%3Aleon406-subcrawler-vless
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?sni=vpn-tw-002.fastervpn.world%5Cu0026insecure%3D1%5Cu0026allowinsecure%3D1&path=%2F&allow_insecure=1#%5Bsource-claimed%5D%20%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3Amahdi0024-proxycollector
 ss://YWVzLTI1Ni1nY206YjA5NzEwMTUtOTJhNi00MTU0LWFhNmUtNjJlNWMwYzM2Zjk2@36.229.133.105:44604#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0MHNybWR4cm0zeHlqbnZxejlld2x4YjJteXE3cmp1dg@60.249.35.2:2377#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Acoldwater-all
@@ -173,7 +170,6 @@ trojan://7be1cf8f-c48f-4fbd-a98b-6cf54e16919b@36.227.222.152:47192?security=tls&
 ss://YWVzLTI1Ni1nY206YjA5NzEwMTUtOTJhNi00MTU0LWFhNmUtNjJlNWMwYzM2Zjk2@36.230.34.233:44604#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 hysteria2://efdf452e-0f4e-4f14-ae07-0da3b8cb623b@1.161.50.107:37550?sni=edge-di.yuetong.online#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3Avestranet-mix-b64
 trojan://6e1b9a65-884f-3aa9-9469-bf6ec0f08610@taifo04a.kbservice.club:443?sni=45.32.28.232&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0633@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS%20%7C%20src%3Asub-1df06b94c6
 ss://YWVzLTEyOC1nY206YWExMTIyMzM@61.227.213.45:50005#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@160.187.100.109:443?sni=https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3Avestranet-mix-b64
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplNDUzMjc5Nzg0ZTg@103.123.133.62:443#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
@@ -204,6 +200,7 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0MHNybWR4cm0zeHlqbnZxejlld2x4YjJteXE3cmp1dg@
 trojan://6e1b9a65-884f-3aa9-9469-bf6ec0f08610@a07.taipeicitygovernment.if.ua:3462?sni=45.32.28.232&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTczMWVjMy1mOGUxLTQzZjYtOTJjZi0zOTc4ZDE0NzA1YzQ@r3mrcg001286ek2.cybervena.com:50099#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0MHNybWR4cm0zeHlqbnZxejlld2x4YjJteXE3cmp1dg@60.249.3.230:2377#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=vpn-tw-002.fastervpn.world#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3Aau1rxx-v2ray-b64
 trojan://V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk@iikk.j7qe.47mb.a.rros.cc:9444?allowInsecure=1&sni=iikk.j7qe.47mb.a.rros.cc&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiNmNkMWU2NC00ODRhLTQzMWEtOTBjMi00MWJiMGQ1NzllZTY@36.233.223.116:3234#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0MHNybWR4cm0zeHlqbnZxejlld2x4YjJteXE3cmp1dg@211.72.35.155:2377#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
@@ -224,7 +221,6 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0MHNybWR4cm0zeHlqbnZxejlld2x4YjJteXE3cmp1dg@
 trojan://7b06d22a8a7c764f@211.72.35.156:3389?security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan%20%7C%20src%3Amatinghanbari-all
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyODg5YmMwZGFiZmI@103.177.33.190:443#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://7ac49a893e0bd10c@60.249.3.228:3389?security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan%20%7C%20src%3Ashabane-merged
-vless://027a77be-3507-48c5-bf61-ff4c38cdb5e0@35.229.169.241:443?flow=xtls-rprx-vision&fp=chrome&pbk=x0wk_mbiSjWea0E9WVxjIsr7N6EJeC08GQx7mL29JEE&security=reality&sid=4f7bc5f8990f34c1&sni=www.intel.com#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-Reality%20%7C%20src%3Asub-42245810b7
 trojan://26e219f2-5c2a-356c-9767-9fd681cc0134@165.154.227.242:24567?security=none&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://YWVzLTI1Ni1nY206OWMzYTU2NTktZmUyYS00YTFiLTkyNjEtYmY1OTJiMzk1YWUw@114.37.174.33:36881#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://7b06d22a8a7c764f@211.72.35.154:3389?type=tcp&security=tls&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Alalatinahub-mineral
@@ -234,7 +230,6 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiNmNkMWU2NC00ODRhLTQzMWEtOTBjMi00MWJiMGQ1Nzl
 trojan://981db44e-9f07-49eb-9ba0-6ab4939919a2@twnode11.oportal.cc:443?security=tls&sni=twnode11.oportal.cc&type=tcp&headerType=none#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyODg5YmMwZGFiZmI@103.177.33.188:443#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://i99Cef@211.20.156.191:28125?sni=ctldl.windowsupdate.com&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-trojan://2c366360-0333-4738-9423-6d5b378e3594@zephyr-tw2.bpca2026.top:443?sni=zephyr-tw2.bpca2026.top&type=ws&path=%2Fimages#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-ws%20%7C%20src%3Asub-1c4e8c8bb3
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyNTlkMGZlNC0zN2I4LTRkZjAtOTBhMS1iN2Y3Y2ZiZWM0Zjc@108.165.144.234:10020#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1&sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3A0xradikal-all
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAicHMiOiAiW/Cfh7nwn4e8IFRXXSBWTWVzcy10Y3AgfCBzcmM6c3ViLTFhYjRkMGU3NGEiLCAiYWRkIjogIjEzNi4xNzYuMjAwLjE3IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1In0=
@@ -255,20 +250,16 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozOGI4YzljOS1iODM5LTRkYWMtYjc3NC05NzAyOGIxMjF
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.biz.ua:8443?security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan%20%7C%20src%3Amahankenway-freedom
 trojan://464d3eff-ddd0-4622-991b-9cf42ba6c9c9@118.167.11.28:703?security=tls&sni=tw60.233235.xyz&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 hysteria2://7e2b98ee-5a4c-4630-b389-4afb2087621b@tw07.352343.cc:8080?sni=tw07.352343.cc#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3Avestranet-mix-b64
-trojan://9efd3f19-c7cb-4fa9-8d66-0598043597dc@zhilegelian444.bpca2026.top:443?security=tls&sni=zhilegelian444.bpca2026.top#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan%20%7C%20src%3Asub-1df06b94c6
 trojan://3febb05ea76a940f@60.249.3.125:3389?type=tcp&security=tls&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Ahidashimora-20
 ss://YWVzLTI1Ni1nY206YjA5NzEwMTUtOTJhNi00MTU0LWFhNmUtNjJlNWMwYzM2Zjk2@36.229.133.105:44605#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ODEyYzBlNGUyYjA@103.137.23.195:443#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
-vmess://eyJhaWQiOiAiMCIsICJuZXQiOiAidGNwIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiIsICJuYW1lIjogIlRXIPCfh7nwn4e8IHwgQFJheWRpa2FseCB8IDA2MDY1MSIsICJwcyI6ICJb8J+HufCfh7wgVFddIFZNZXNzLXRjcCB8IHNyYzpzdWItMDM0ZTk0ZTE2OCIsICJhZGQiOiAiMTM2LjE3Ni4yMDAuMTUiLCAicG9ydCI6IDExMzcxLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1In0=
 trojan://c1046af2-d179-3cd9-bff4-667195ef15d3@111.243.84.232:33113?security=tls&sni=cdn-debian.org&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://29086912-33e4-4e06-ba2b-60f1a195864f@tjtw.m2k699.com:24999?sni=tjtw.m2k699.com&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://4d3e7a56-7129-49c9-a1bc-068efde4728a@220.135.245.12:19489?security=tls&sni=b22.ntbq.dynu.net&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://223c2f69-6b95-4555-9f68-14b14d72b7ea@220.130.58.136:35501?type=tcp&security=tls&sni=green2.cdntencentmusic.com&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0592@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS%20%7C%20src%3Aleon406-subcrawler-vless
 trojan://6d9d7c53-3dcd-43bf-b60c-cac077817077@165.154.246.133:443?security=tls&sni=419tw.ljydw.top&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://i99Cef@211.20.156.191:28145?sni=ctldl.windowsupdate.com&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://4d3e7a56-7129-49c9-a1bc-068efde4728a@220.135.245.12:9489?security=tls&sni=b13.ntbq.dynu.net&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@136.176.200.7:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-Reality%20%7C%20src%3Aau1rxx-v2ray-b64
 ss://YWVzLTI1Ni1nY206YjA5NzEwMTUtOTJhNi00MTU0LWFhNmUtNjJlNWMwYzM2Zjk2@36.230.34.233:44602#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@1.165.9.27:443?security=tls&sni=zephyr-tw2.bpca2026.top&type=ws&host=zephyr-tw2.bpca2026.top&path=%2Fimages#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-ws%20%7C%20src%3Asub-654534efa6
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0MHNybWR4cm0zeHlqbnZxejlld2x4YjJteXE3cmp1dg@125.227.83.21:2377#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
@@ -277,6 +268,7 @@ trojan://LFOLCRIwWCTzVodSzOrtmBGYHvpzXghC@36.227.248.84:889?security=tls&sni=o-t
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTczMWVjMy1mOGUxLTQzZjYtOTJjZi0zOTc4ZDE0NzA1YzQ@61.231.49.125:50099#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://i99Cef@211.20.156.191:28147?sni=download.windowsupdate.com&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ODAwMGRhMC05MTM4LTQ1ZTYtYWViYS1iM2FlZTg0ZTM4MDk@free.2weradf.xyz:36241#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
+trojan://a8a9664f-4d98-49bd-8c61-be1d2af257e1@zephyr-tw1.bpca2026.top:443?type=ws&path=%2Fimages&host=zephyr-tw1.bpca2026.top&allowInsecure=1#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-ws%20%7C%20src%3Alorenzazy7kenyon-v2ray-base64
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YzY5OGZmMS1hYjk2LTRjZTMtOGMzYS1lMjNjZWQ4N2I0NDE@114.45.76.10:4303#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 vless://431fe973-a43a-4fac-bf83-2a772e0d0625@60.249.101.17:10000?security=&encryption=none&headerType=none&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-tcp%20%7C%20src%3Afree1zona-keyfreetee
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBUmd2R1p5d0ErZ2FjZ0dWMjZCdm11MDUrd1ptUlcvaitBZFUrWjhCdDQ0PQ@38.54.107.101:990#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
@@ -284,7 +276,6 @@ trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.cn.u
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?sni=off&path=%2F&allow_insecure=1#%5Bsource-claimed%5D%20%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3Amahdi0024-proxycollector
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0MHNybWR4cm0zeHlqbnZxejlld2x4YjJteXE3cmp1dg@60.249.28.136:2377#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Acoldwater-all
 vmess://eyJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJob3N0IjogInd3dy5iaW5nLmNvbSIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvZTg0ZTZmNTItZTg1ZS00ZmNhLTliNjEtNDUyZDMwMWU1MTEzLXZtIiwgInNjeSI6ICJhdXRvIiwgInRscyI6ICIiLCAidHlwZSI6ICIiLCAidiI6ICIyIiwgInBzIjogIlvwn4e58J+HvCBUV10gVk1lc3Mtd3MgfCBzcmM6MHhyYWRpa2FsLWFsbCIsICJhZGQiOiAiMzUuMjA2LjIwNi42IiwgInBvcnQiOiAyMDk1LCAiaWQiOiAiZTg0ZTZmNTItZTg1ZS00ZmNhLTliNjEtNDUyZDMwMWU1MTEzIn0=
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0223@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS%20%7C%20src%3Aleon406-subcrawler-vless
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0MHNybWR4cm0zeHlqbnZxejlld2x4YjJteXE3cmp1dg@60.249.35.95:2377#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://1194cb2a-af73-465b-bf0c-c66a28e58200@111.251.169.62:13761?security=tls&sni=ty11t.twty.dynu.net&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.net.ua:8443?type=tcp&security=tls&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
@@ -297,10 +288,9 @@ ss://YWVzLTEyOC1nY206b2l3eW00b3ZJNFli@61.224.79.46:81#%5B%F0%9F%87%B9%F0%9F%87%B
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2OTlmM2JiMzc5ZTc@103.177.32.148:443#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33030?allowInsecure=1&sni=bing.com&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBSHlEeVI@fzx.6pzfwf.com:56026#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
-vless://adac6223-170c-4f1c-8f52-88e5b4020673@156.245.236.104:59317?encryption=none&security=none&type=ws&path=%2Fadac6223#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-ws%20%7C%20src%3Asub-0139ad59c4
+vless://adac6223-170c-4f1c-8f52-88e5b4020673@156.245.236.104:59317?encryption=none&security=none&type=ws&path=%2Fadac6223#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-ws%20%7C%20src%3Asub-f8cf64fbe7
 trojan://8d169139-c646-4731-be13-3e9c308479aa@36.228.247.15:24798?security=tls&sni=sgmax03.170203.xyz&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://3ac6a6ca99f74941b1eaf892818e2ddb@85.237.206.249:443?security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan%20%7C%20src%3Asbornik-trojan-001
-vless://adac6223-170c-4f1c-8f52-88e5b4020673@156.245.236.104:59317?type=ws&headerType=none&path=%2Fadac6223#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-ws%20%7C%20src%3Asub-1df06b94c6
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyODg5YmMwZGFiZmI@103.177.33.189:443#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0MHNybWR4cm0zeHlqbnZxejlld2x4YjJteXE3cmp1dg@61.216.165.234:2377#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://5505f6ba-cd37-30ce-8f92-be4120c83d7f@60.250.152.234:8443?sni=66.42.40.132&fp=chrome&alpn=http%2F1.1&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
@@ -352,7 +342,6 @@ trojan://i99Cef@211.20.156.191:28159?sni=download.windowsupdate.com&type=tcp#%5B
 trojan://26635779-8ce6-4c07-ae5d-f3769ec95ddd@green2.cdntencentmusic.com:31101?type=tcp&security=tls&sni=green2.cdntencentmusic.com&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Alalatinahub-mineral
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.biz.ua:8443?type=tcp&security=tls&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Alalatinahub-mineral
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.net.ua:8443?security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan%20%7C%20src%3Amahankenway-freedom
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0082@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS%20%7C%20src%3Asub-1df06b94c6
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4YmE4YTJkMjI1MGM@103.177.33.171:443#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://2FlAxyOy3ScaC5xNOSFeRqZgASj73CpIlCYTE8p4DaBD3Rn3zXe9Y80uaZwD6K@levuior.taiwanesefood.link:443#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTczMWVjMy1mOGUxLTQzZjYtOTJjZi0zOTc4ZDE0NzA1YzQ@36.224.147.203:50099#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
@@ -406,7 +395,6 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowZGU2ZGJiNi1kYWY3LTQ4NjktYWNhNS1mNDcwZjFmYTY
 trojan://182228812d1e0f23@60.249.3.229:3389?type=tcp&security=tls&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Ahidashimora-20
 trojan://265f092f-418b-30c9-a479-4800fd44dd19mielink@1.162.163.123:443?security=tls&sni=paydiu.com&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTczMWVjMy1mOGUxLTQzZjYtOTJjZi0zOTc4ZDE0NzA1YzQ@61.231.24.154:50099#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Asub-e3db3bf16c
-vmess://eyJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJuYW1lIjogIlRXIPCfh7nwn4e8IHwgQFJheWRpa2FseCB8IDY0M0M3MCIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAicHMiOiAiW/Cfh7nwn4e8IFRXXSBWTWVzcy10Y3AgfCBzcmM6MHhyYWRpa2FsLWFsbCIsICJhZGQiOiAiMTM2LjE3Ni4yMDAuMTciLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUifQ==
 trojan://i99Cef@211.20.156.191:28160?sni=download.windowsupdate.com&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTczMWVjMy1mOGUxLTQzZjYtOTJjZi0zOTc4ZDE0NzA1YzQ@r3mrcg00129437x.cybervena.com:50099#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Alalatinahub-mineral
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTczMWVjMy1mOGUxLTQzZjYtOTJjZi0zOTc4ZDE0NzA1YzQ@114.25.8.186:50099#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Asub-e3db3bf16c
@@ -414,7 +402,7 @@ trojan://7b06d22a8a7c764f@211.72.35.153:3389?security=tls#%5B%F0%9F%87%B9%F0%9F%
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@60.248.240.223:8443?type=tcp&security=tls&sni=official.taipeicitygovernment.cn.ua&allowInsecure=1&fp=chrome&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?sni=t.me&path=%2F&allow_insecure=1#%5Bsource-claimed%5D%20%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3A4n0nymou3-all
 trojan://3febb05ea76a940f@60.249.3.125:3389?security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan%20%7C%20src%3Aalirewa-config
-trojan://a8a9664f-4d98-49bd-8c61-be1d2af257e1@zephyr-tw1.bpca2026.top:443?allowInsecure=1&sni=zephyr-tw1.bpca2026.top&type=ws&host=zephyr-tw1.bpca2026.top&path=%2Fimages#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-ws%20%7C%20src%3Apeasoft-nomorewalls
+trojan://a8a9664f-4d98-49bd-8c61-be1d2af257e1@zephyr-tw1.bpca2026.top:443?allowInsecure=1&sni=zephyr-tw1.bpca2026.top&type=ws&host=zephyr-tw1.bpca2026.top&path=%2Fimages#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-ws%20%7C%20src%3Aautomergepublicnodes-list
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3YjAzOWFiZC1hZDMwLTRjZTQtYTg3Ni0wYTk3YTNjY2FmNzQ@111.251.148.217:4303#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.chernovtsy.ua:8443?type=tcp&security=tls&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Alalatinahub-mineral
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpGNTg1RkNEQi02MzUxLTQ4RDQtODJDMS01OTlCNTQ0N0E1ODk3@103.115.108.83:40020#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Acoldwater-all
@@ -438,12 +426,10 @@ trojan://c1046af2-d179-3cd9-bff4-667195ef15d3@111.243.75.27:33114?security=tls&s
 trojan://i99Cef@211.20.156.191:28154?sni=ctldl.windowsupdate.com&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 hysteria2://YlijfGmWucFyK7CWFSvhzNw9@103.246.219.152:443?sni=sky1.tw.fastline0927.com#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.taipeicitygovernment.if.ua:8443?type=tcp&security=tls&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Alalatinahub-mineral
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0122@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS%20%7C%20src%3Asub-1df06b94c6
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0MHNybWR4cm0zeHlqbnZxejlld2x4YjJteXE3cmp1dg@60.248.114.182:2377#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://b09d2aaa443af97a@211.72.35.155:3389?type=tcp&security=tls&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Alalatinahub-mineral
 ss://YWVzLTEyOC1nY206SUd6QndzYlMxVQ@118.170.93.150:33003#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://6e1b9a65-884f-3aa9-9469-bf6ec0f08610@a08.taipeicitygovernment.ivano-frankivsk.ua:3462?sni=45.32.28.232&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@zhilegelian444.bpca2026.top:443?security=tls&sni=zhilegelian444.bpca2026.top#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan%20%7C%20src%3Asub-1df06b94c6
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3MTMyNGNjMTQyMzY@211.21.112.117:443#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgImhvc3QiOiAiaGluZXQubmJzZC53aW4iLCAicGF0aCI6ICIvdmlkZW9zL3N0cmVhbSIsICJwcyI6ICJb8J+HufCfh7wgVFddIFZNZXNzLXdzIHwgc3JjOnN1Yi1lNWFjN2NhODBjIiwgImFkZCI6ICJoaW5ldC5uYnNkLndpbiIsICJwb3J0IjogNDQzLCAiaWQiOiAiNzg0ZWRlMDEtOGIxMC0zZjY5LTk1YTMtYWEwODMyNTU3MzMwIn0=
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkY2JjOTk1MS1mMDg3LTQ4ZDktYTA0Yy04NzUwMGJiMGVmNGI@1.170.45.2:10109#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Aelf2017spring-configshub
@@ -475,9 +461,7 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTczMWVjMy1mOGUxLTQzZjYtOTJjZi0zOTc4ZDE0NzA
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0MHNybWR4cm0zeHlqbnZxejlld2x4YjJteXE3cmp1dg@60.249.3.227:2377#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://7b06d22a8a7c764f@211.72.35.158:3389?type=tcp&security=tls&path=%2F#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Alalatinahub-mineral
 trojan://moist@59.124.90.154:32495?security=tls&sni=trojan.freenods.sbs&type=ws&host=trojan.freenods.sbs&path=%2F%3Fed%3D2560#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan
-vless://E236E279-7C1B-4A20-9AD6-DA0E067D0495@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS%20%7C%20src%3Asub-1df06b94c6
 trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@gzcmtj.alibabaapi6.com:33011?sni=bing.com&allowInsecure=1&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
-vless://e3c64d9b-ae65-4c95-b262-0821b77d0b69@35.236.181.93:443?sni=www.apple.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS%20%7C%20src%3Aleon406-subcrawler-vless
 trojan://c1046af2-d179-3cd9-bff4-667195ef15d3@1.162.177.160:33114?security=tls&sni=cdn-debian.org&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3YjAzOWFiZC1hZDMwLTRjZTQtYTg3Ni0wYTk3YTNjY2FmNzQ@220.141.144.68:2203#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://YWVzLTEyOC1nY206b2l3eW00b3ZJNFli@111.243.65.86:443#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
@@ -486,10 +470,11 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmOGY3YUN6Y1BLYnNGOHAz@223.165.4.173:990#%5B%
 trojan://cfa36789-94aa-4c4c-ad06-ab35a8eb9312@tw2.233235.xyz:725?headerType=none&security=tls&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 trojan://f78b6dfe-d15c-42bf-a9d6-a6b2db2fff5b@211.72.156.9:10023?security=tls&sni=tls.yihaobao.xyz&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://YWVzLTEyOC1nY206YS13eW00b3ZZNFl3@122.118.149.196:10005#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=whatsapp.com#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3A0xradikal-all
+vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAicHMiOiAiW/Cfh7nwn4e8IFRXXSBWTWVzcy10Y3AgfCBzcmM6c3ViLTFhYjRkMGU3NGEiLCAiYWRkIjogIjEzNi4xNzYuMjAwLjE1IiwgInBvcnQiOiAxMTM3MSwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSJ9
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=whatsapp.com#%5Bsource-claimed%5D%20%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3A0xradikal-all
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=127.0.0.1#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Hysteria2%20%7C%20src%3A0xradikal-all
 ss://YWVzLTI1Ni1nY206YjA5NzEwMTUtOTJhNi00MTU0LWFhNmUtNjJlNWMwYzM2Zjk2@36.229.133.105:44602#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
-vmess://eyJhaWQiOiAiMCIsICJuZXQiOiAicmF3IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiIsICJuYW1lIjogIlRXIPCfh7nwn4e8IHwgQFJheWRpa2FseCB8IDU5NTQxNCIsICJwcyI6ICJbc291cmNlLWNsYWltZWRdIFvwn4e58J+HvCBUV10gVk1lc3MtcmF3IHwgc3JjOjB4cmFkaWthbC1hbGwiLCAiYWRkIjogIjEzNi4xNzYuMjAwLjE3IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1In0=
+vmess://eyJhaWQiOiAiMCIsICJuZXQiOiAicmF3IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiIiwgInYiOiAiMiIsICJuYW1lIjogIlRXIPCfh7nwn4e8IHwgQFJheWRpa2FseCB8IDU5NTQxNCIsICJwcyI6ICJb8J+HufCfh7wgVFddIFZNZXNzLXJhdyB8IHNyYzpzb2xpc3Bpcml0LWFsbCIsICJhZGQiOiAiMTM2LjE3Ni4yMDAuMTciLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUifQ==
 trojan://c1b2f451-b488-40c7-8487-62b927f9c43d@118.160.5.82:27539?security=tls&sni=gzdx0.156786.xyz&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0ZDJmMTc4OS1iNzllLTQ5NzYtOTkyNy05NzY2ODRmZDBjMmU@118.170.206.50:10005#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Aelf2017spring-configshub
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogIm5vbmUiLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAicHMiOiAiW/Cfh7nwn4e8IFRXXSBWTWVzcy10Y3AgfCBzcmM6c3ViLWU1YWM3Y2E4MGMiLCAiYWRkIjogIjEzNi4xNzYuMjAwLjE3IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1In0=
@@ -497,6 +482,7 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpiZDQwZGFlZTQ0M2E@103.177.32.212:443#%5B%F0%9
 trojan://67eb147db1c0f8c5@60.249.28.59:443?security=tls&sni=007.com&type=grpc#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-grpc%20%7C%20src%3Agfpcom-trojan
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIi8iLCAidGxzIjogIiIsICJwcyI6ICJb8J+HufCfh7wgVFddIFZNZXNzLXdzIHwgc3JjOnN1Yi1lNWFjN2NhODBjIiwgImFkZCI6ICJ1MTFvdS54aWFveWFuLmlvIiwgInBvcnQiOiAxNjYxNiwgImlkIjogImNkOWZjYThiLTdiYzktNDE5NC04YWEzLWJkYzkzNjZjOTMyOSJ9
 trojan://265f092f-418b-30c9-a479-4800fd44dd19mielink@1.162.147.253:443?security=tls&sni=paydiu.com&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
+vmess://eyJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL3dzP2VkPTIwNDgiLCAicGNzIjogIiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAidm1lc3MubGJ3NjY2LmRwZG5zLm9yZyIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiLS0tIiwgInYiOiAiMiIsICJ2Y24iOiAiIiwgInBzIjogIlvwn4e58J+HvCBUV10gVk1lc3Mtd3MgfCBzcmM6c3ViLTFhYjRkMGU3NGEiLCAiYWRkIjogIjE3Mi42NC4yMjkuMjEiLCAicG9ydCI6IDQ0MywgImlkIjogIjBjZjZkOTcwLTNmMWQtNGFhZS1hOTg5LTkyYThmNzZhZTNkYiJ9
 vless://d05378e4-61d1-4aa2-9fa1-32628900f911@212.115.55.109:9421?security=reality&encryption=none&pbk=6pZWjiFTUUuL3tjB8ls0cnyXTMbRbSdQ9Y31xi5NhEI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=exton.xanka.best&sid=5be9fe01#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
 trojan://i99Cef@211.20.156.191:28152?sni=download.windowsupdate.com&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogIm5vbmUiLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAicHMiOiAiW/Cfh7nwn4e8IFRXXSBWTWVzcy10Y3AgfCBzcmM6c3ViLWU1YWM3Y2E4MGMiLCAiYWRkIjogIjEzNi4xNzYuMjAwLjE1IiwgInBvcnQiOiAxMTM3MSwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSJ9
@@ -529,6 +515,7 @@ hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@151.242.189.247:2443?sni=tw2.fr
 trojan://464d3eff-ddd0-4622-991b-9cf42ba6c9c9@111.250.100.69:6678?security=tls&sni=tw1.170203.xyz&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2NGZlN2MwYzZhYTk@202.153.5.203:443#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@220.128.135.193:8443?sni=official.taipeicitygovernment.net.ua&allowInsecure=1&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
+trojan://531d9e93-53be-4f05-a9c1-33490d4da2f3@zhilegelian3.bpca2026.top:443?sni=zhilegelian3.bpca2026.top&fp=chrome&allowInsecure=1&type=ws&path=%2Fimages#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-ws%20%7C%20src%3Agfpcom-trojan
 trojan://182228812d1e0f23@60.249.3.230:3389?security=tls#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan%20%7C%20src%3Aalirewa-config
 trojan://6e1b9a65-884f-3aa9-9469-bf6ec0f08610@taifo01a.kbservice.club:443?sni=45.32.28.232&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTczMWVjMy1mOGUxLTQzZjYtOTJjZi0zOTc4ZDE0NzA1YzQ@36.224.178.15:50099#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Asub-e3db3bf16c
@@ -545,7 +532,7 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyOTU2MTJmMC0wNzJhLTQyY2QtYmUwMi03MjJmNGY5Mzg
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplZDU4YjMyMC1hOWM1LTRjYTUtYjA4Ni0xOTIzYTM0N2ZjMTc@1.170.31.68:10117#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Aelf2017spring-configshub
 trojan://518a6ff8-7233-4f28-8a40-d3fa82a5875d@220.141.69.177:703?security=tls&sni=sg1111.156786.xyz&allowInsecure=1&fp=chrome&type=tcp#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-tcp%20%7C%20src%3Agfpcom-trojan
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ODEyYzBlNGUyYjA@103.137.23.194:443#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
-trojan://a8a9664f-4d98-49bd-8c61-be1d2af257e1@zephyr-tw1.bpca2026.top:443?sni=zephyr-tw1.bpca2026.top&allowInsecure=1&type=ws&path=%2Fimages&fp=chrome#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-ws%20%7C%20src%3A0xradikal-all
+trojan://a8a9664f-4d98-49bd-8c61-be1d2af257e1@zephyr-tw1.bpca2026.top:443?sni=zephyr-tw1.bpca2026.top&allowInsecure=1&type=ws&path=%2Fimages&fp=chrome#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20Trojan-ws%20%7C%20src%3Asub-1df06b94c6
 ss://YWVzLTI1Ni1nY206YjA5NzEwMTUtOTJhNi00MTU0LWFhNmUtNjJlNWMwYzM2Zjk2@36.230.34.233:44603#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://YWVzLTI1Ni1nY206NjYwOWYzYzgtYjRmZi00ODViLWJkNDQtODM3N2U5NWIyOTM0@36.232.31.135:37070#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3YjAzOWFiZC1hZDMwLTRjZTQtYTg3Ni0wYTk3YTNjY2FmNzQ@111.251.169.62:2203#%5B%F0%9F%87%B9%F0%9F%87%BC%20TW%5D%20SS%20%7C%20src%3Agfpcom-ss

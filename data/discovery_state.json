@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": 1796646953,
+  "last_updated": 1798714044,
   "queries_executed": [
     "site:t.me \"vless://\" reality",
     "site:t.me \"vmess://\" OR \"trojan://\" iran",
@@ -225,7 +225,15 @@
     "gh:\"trojan://\" \"subscription\" \"list\"",
     "gh:gh:gh:\"vmess://\" \"subscription\" \"language:JSON\"",
     "gh:gh:gh:\"vless://\" \"subscription\" \"language:JSON\"",
-    "gh:gh:gh:\"trojan://\" \"subscription\" \"language:JSON\""
+    "gh:gh:gh:\"trojan://\" \"subscription\" \"language:JSON\"",
+    "\"trojan\" \"subscription link\" \"daily\" \"free\"",
+    "\"shadowsocks\" \"subscription link\" \"daily\" \"free\"",
+    "\"v2ray\" \"subscription\" \"telegram\" \"group\" \"free\"",
+    "\"clash\" \"subscription\" \"telegram\" \"channel\" \"free\"",
+    "\"sing-box\" \"subscription\" \"telegram\" \"channel\"",
+    "\"proxy\" \"subscription\" \"telegram\" \"channel\" \"v2ray\"",
+    "vmess subscription raw.githubusercontent.com",
+    "vless subscription github.io config"
   ],
   "candidate_queue": [
     "mtproxy22_v2ray",
@@ -6842,7 +6850,13 @@
     "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/main/sub/tuicbase64",
     "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/main/sub/hysteriabase64",
     "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/main/sub/mixbase64",
-    "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/main/README.md"
+    "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/main/README.md",
+    "https://raw.githubusercontent.com/Argh94/Proxy-List/main/Trojan.txt",
+    "https://ghproxy.net/https://raw.githubusercontent.com/hamzawih0/zorVPN/main/ZorVPN-lite.txt",
+    "https://ghproxy.net/https://raw.githubusercontent.com/hamzawih0/zorVPN/main/ZorVPN-singbox.json",
+    "https://raw.githubusercontent.com/hamzawih0/zorVPN/main/README.md",
+    "https://nodes.udptoos.com/subscriptions/base64.txt",
+    "https://nodes.udptoos.com/subscriptions/clash.yaml"
   ],
   "sources_metadata": {
     "gh-731be4b5c4": {
@@ -25828,23 +25842,45 @@
       "is_active": true,
       "sub_url": "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/main/sub/mixbase64",
       "is_telegram": false
+    },
+    "sub-1cc153c353": {
+      "handle": "sub-1cc153c353",
+      "last_checked": 1798712613,
+      "last_nodes_yield": 817,
+      "total_nodes_yield": 817,
+      "checks_count": 1,
+      "is_active": true,
+      "sub_url": "https://raw.githubusercontent.com/Argh94/Proxy-List/main/Trojan.txt",
+      "is_telegram": false
+    },
+    "sub-c4d226d5cf": {
+      "handle": "sub-c4d226d5cf",
+      "last_checked": 1798712613,
+      "last_nodes_yield": 30,
+      "total_nodes_yield": 30,
+      "checks_count": 1,
+      "is_active": true,
+      "sub_url": "https://ghproxy.net/https://raw.githubusercontent.com/hamzawih0/zorVPN/main/ZorVPN-lite.txt",
+      "is_telegram": false
+    },
+    "sub-8c55f491df": {
+      "handle": "sub-8c55f491df",
+      "last_checked": 1798713531,
+      "last_nodes_yield": 1,
+      "total_nodes_yield": 1,
+      "checks_count": 1,
+      "is_active": true,
+      "sub_url": "https://nodes.udptoos.com/subscriptions/base64.txt",
+      "is_telegram": false
     }
   },
-  "last_run_api_requests": 258,
-  "total_api_requests": 2259,
+  "last_run_api_requests": 10,
+  "total_api_requests": 2269,
   "pending_queries": [
     "gh:topic:v2ray-configs",
     "gh:free proxy nodes v2ray hysteria2",
     "gh:vmess vless trojan hysteria2 configs",
-    "gh:\"clash\" \"subscription\" \"yaml\" \"free\"",
-    "\"trojan\" \"subscription link\" \"daily\" \"free\"",
-    "\"shadowsocks\" \"subscription link\" \"daily\" \"free\"",
-    "\"v2ray\" \"subscription\" \"telegram\" \"group\" \"free\"",
-    "\"clash\" \"subscription\" \"telegram\" \"channel\" \"free\"",
-    "\"sing-box\" \"subscription\" \"telegram\" \"channel\"",
-    "\"proxy\" \"subscription\" \"telegram\" \"channel\" \"v2ray\"",
-    "vmess subscription raw.githubusercontent.com",
-    "vless subscription github.io config"
+    "gh:\"clash\" \"subscription\" \"yaml\" \"free\""
   ],
   "pending_children": {
     "https://t.me/s/cheshmehoghabapp": [
@@ -25965,10 +26001,6 @@
       {
         "kind": "subscription",
         "url": "https://raw.githubusercontent.com/Argh94/Proxy-List/main/All_Config.txt"
-      },
-      {
-        "kind": "subscription",
-        "url": "https://raw.githubusercontent.com/Argh94/Proxy-List/main/Trojan.txt"
       }
     ],
     "https://raw.githubusercontent.com/bubu629/awesome-free-vpn-proxy-list/main/README.md": [
@@ -25986,10 +26018,6 @@
     "gh:\"clash\" \"subscription\" \"yaml\" \"free\"": [
       {
         "kind": "page",
-        "url": "https://raw.githubusercontent.com/hamzawih0/zorVPN/main/README.md"
-      },
-      {
-        "kind": "page",
         "url": "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/README.md"
       },
       {
@@ -26001,26 +26029,7 @@
         "url": "https://raw.githubusercontent.com/xaioaoao/hidexx/master/README.md"
       }
     ],
-    "https://raw.githubusercontent.com/hamzawih0/zorVPN/main/README.md": [
-      {
-        "kind": "subscription",
-        "url": "https://ghproxy.net/https://raw.githubusercontent.com/hamzawih0/zorVPN/main/ZorVPN-singbox.json"
-      },
-      {
-        "kind": "subscription",
-        "url": "https://ghproxy.net/https://raw.githubusercontent.com/hamzawih0/zorVPN/main/ZorVPN-lite.txt"
-      }
-    ],
-    "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/README.md": [
-      {
-        "kind": "subscription",
-        "url": "https://nodes.udptoos.com/subscriptions/base64.txt"
-      },
-      {
-        "kind": "subscription",
-        "url": "https://nodes.udptoos.com/subscriptions/clash.yaml"
-      }
-    ],
+    "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/README.md": [],
     "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/README.md": [
       {
         "kind": "subscription",
@@ -28432,7 +28441,6 @@
     "https://raw.githubusercontent.com/liMilCo/v2r/main/README.md",
     "https://raw.githubusercontent.com/bubu629/awesome-free-vpn-proxy-list/main/README.md",
     "https://t.me/s/caa_v2ray",
-    "https://raw.githubusercontent.com/hamzawih0/zorVPN/main/README.md",
     "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/README.md",
     "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/README.md",
     "https://raw.githubusercontent.com/xaioaoao/hidexx/master/README.md",
