@@ -2736,48 +2736,6 @@
       "origin": "discovered"
     },
     {
-      "id": "sub-c951fa49f5",
-      "name": "Discovered public subscription",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/sakazxc1400-creator/free-vpn-sub/data/output/sub.txt",
-      "verified_upstream": false,
-      "format": "auto",
-      "tags": [
-        "auto-discovered",
-        "subscription"
-      ],
-      "enabled": true,
-      "description": "Auto-discovered public subscription found by the discovery run.",
-      "origin": "discovered"
-    },
-    {
-      "id": "sub-b6a7f0a318",
-      "name": "Discovered public subscription",
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/sakazxc1400-creator/free-vpn-sub/data/output/sub.txt",
-      "verified_upstream": false,
-      "format": "auto",
-      "tags": [
-        "auto-discovered",
-        "subscription"
-      ],
-      "enabled": true,
-      "description": "Auto-discovered public subscription found by the discovery run.",
-      "origin": "discovered"
-    },
-    {
-      "id": "sub-44501fb22e",
-      "name": "Discovered public subscription",
-      "url": "https://raw.githack.com/sakazxc1400-creator/free-vpn-sub/data/output/sub.txt",
-      "verified_upstream": false,
-      "format": "auto",
-      "tags": [
-        "auto-discovered",
-        "subscription"
-      ],
-      "enabled": true,
-      "description": "Auto-discovered public subscription found by the discovery run.",
-      "origin": "discovered"
-    },
-    {
       "id": "tg-beshkan",
       "name": "Telegram @beshkan (public configs retained)",
       "url": "https://t.me/s/beshkan",

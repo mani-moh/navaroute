@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": 1798714044,
+  "last_updated": 1798797892,
   "queries_executed": [
     "site:t.me \"vless://\" reality",
     "site:t.me \"vmess://\" OR \"trojan://\" iran",
@@ -233,10 +233,21 @@
     "\"sing-box\" \"subscription\" \"telegram\" \"channel\"",
     "\"proxy\" \"subscription\" \"telegram\" \"channel\" \"v2ray\"",
     "vmess subscription raw.githubusercontent.com",
-    "vless subscription github.io config"
+    "vless subscription github.io config",
+    "\"vmess://\" \"subscription\" site:github.com",
+    "\"vless://\" \"free config\" site:github.io",
+    "\"trojan://\" \"subscription link\" site:pastebin.com",
+    "\"sing-box\" \"config\" \"subscription\" site:github.io",
+    "\"v2ray\" \"config\" \"daily update\" site:blogger.com",
+    "\"xray\" \"config\" \"subscription\" site:github.com",
+    "\"vmess\" \"link\" \"daily\" \"free\" site:t.me",
+    "\"vless\" \"config\" \"github.io\" \"free\"",
+    "gh:gh:\"vmess://\" \"subscription\" \"free\"",
+    "gh:gh:\"vless://\" \"config\" \"free\"",
+    "gh:gh:\"trojan://\" \"subscription\" \"list\"",
+    "gh:gh:\"vmess://\" \"daily\" \"config\""
   ],
   "candidate_queue": [
-    "mtproxy22_v2ray",
     "vlessconfig",
     "v2ray_collector",
     "flyv2ray",
@@ -253,7 +264,8 @@
     "wolf_vpn00",
     "mamad1vpn",
     "caa_v2ray",
-    "eliv2ray"
+    "eliv2ray",
+    "mtproxy22_v2ray"
   ],
   "candidate_scores": {
     "configshub": 1,
@@ -6856,7 +6868,13 @@
     "https://ghproxy.net/https://raw.githubusercontent.com/hamzawih0/zorVPN/main/ZorVPN-singbox.json",
     "https://raw.githubusercontent.com/hamzawih0/zorVPN/main/README.md",
     "https://nodes.udptoos.com/subscriptions/base64.txt",
-    "https://nodes.udptoos.com/subscriptions/clash.yaml"
+    "https://nodes.udptoos.com/subscriptions/clash.yaml",
+    "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/README.md",
+    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/V2Hub3/merged_base64.yaml)|[1575]|",
+    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/anaer.yaml)|[1320]|",
+    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/anaer.yaml)|[1250]|",
+    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/MahanKenway/Freedom-V2Ray/main/configs/mix_sub.txt.yaml)|[1675]|",
+    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/robin.victoriacross.ir.yaml)|[1540]|"
   ],
   "sources_metadata": {
     "gh-731be4b5c4": {
@@ -8878,17 +8896,14 @@
     "mtproxy22_v2ray": {
       "handle": "mtproxy22_v2ray",
       "last_checked": 1795947092,
-      "last_nodes_yield": 2,
+      "last_nodes_yield": 0,
       "total_nodes_yield": 1057,
       "checks_count": 15,
-      "is_active": true,
+      "is_active": false,
       "sub_url": "https://t.me/s/mtproxy22_v2ray",
       "is_telegram": true,
       "oldest_post_id": 2995,
-      "retained_fingerprints": [
-        "8b89258b403cde42a23db597401374e2add8c8cb4382d659de5799a85417e216",
-        "cdb0afd30b1915dfedaffec1cf987ab646710605018e2c67cddd233293e58899"
-      ]
+      "retained_fingerprints": []
     },
     "free1_vpn": {
       "handle": "free1_vpn",
@@ -8965,7 +8980,7 @@
     "farazv2ray": {
       "handle": "farazv2ray",
       "last_checked": 1795947146,
-      "last_nodes_yield": 10,
+      "last_nodes_yield": 3,
       "total_nodes_yield": 1212,
       "checks_count": 14,
       "is_active": true,
@@ -8973,15 +8988,8 @@
       "is_telegram": true,
       "oldest_post_id": 3416,
       "retained_fingerprints": [
-        "62a5fd0122dade623b7bfe147dff5b9da8919a05afe2f7485e4937461f85d178",
         "6644b902c4200bd7d322e4d2ff159175a4837c19438022ac45a21dba77760bb1",
-        "78175ae75d1f09a58d13ef71c1b67dc0aa299c832a878087cad3d70887816edb",
-        "7e934fe7f622ffb077c497a92e352852024e8a1bf6b2e9c875f4a53c85b455fc",
-        "8f1929901fbb12ace0780d76397311301f196814a77d334d60d5c2a370338213",
-        "a992f6a08e96161909c188aae3882c9229eae00fa6ec7c63874064b44cda7b9b",
         "abbd051bc5bf7bdaf62762ad6cba8788ffbc1e6da20e33795e5ac8dd55e440b3",
-        "abe43cfb93b9d7d238ca5341158ea3b5e8340598cd6d675291865c4518ad332e",
-        "ceab560e4a42cb25147ddcc50f38522a262813c80ce6499ead13b9b9a5558fd9",
         "febccfce69c63b55e2432f3e8277502450ecb481d54325db5c55044d30ff0e51"
       ]
     },
@@ -9021,18 +9029,14 @@
     "sparrk_vpn": {
       "handle": "sparrk_vpn",
       "last_checked": 1795947162,
-      "last_nodes_yield": 3,
+      "last_nodes_yield": 0,
       "total_nodes_yield": 269,
       "checks_count": 14,
-      "is_active": true,
+      "is_active": false,
       "sub_url": "https://t.me/s/sparrk_vpn",
       "is_telegram": true,
       "oldest_post_id": 4606,
-      "retained_fingerprints": [
-        "174adc5e67ea044d2715c5945008bd7aebd6c7ef6827b9b43dbe2af59eb4165a",
-        "2f45b1de09f12944aad1c93391b3f7707317a55e1cd86dce91b2aa848e0d90c8",
-        "9e004ea4284bc613855cf414a0a1a9f59c19047154de10aca8c6cfa698d6af7c"
-      ]
+      "retained_fingerprints": []
     },
     "slipnet_chat": {
       "handle": "slipnet_chat",
@@ -9523,40 +9527,19 @@
     "proxymtprotoir": {
       "handle": "proxymtprotoir",
       "last_checked": 1795947172,
-      "last_nodes_yield": 20,
+      "last_nodes_yield": 0,
       "total_nodes_yield": 263,
       "checks_count": 14,
-      "is_active": true,
+      "is_active": false,
       "sub_url": "https://t.me/s/proxymtprotoir",
       "is_telegram": true,
       "oldest_post_id": 51093,
-      "retained_fingerprints": [
-        "04f2adde3cb300373e72e4ad154dfce5063cf391e84c3d9ed29883973587ea73",
-        "10c42da985937b4ec05a8ba785b98a9879415861b0f4056d23899b1f130d6d0e",
-        "1ce57366540829bbb69ed18b3aeda0a2d87771bdb8ffc5ae252efc932c855d8d",
-        "2ab54427dcff03a1feb7fcc6e98a8ed0da0459d0fe6dd09cfb22ea70aad62ff9",
-        "4178e37deb4110fd2f849a5f2087f518e974036c7124f66e0e72f50f351efd3d",
-        "4c1e76743739bc3b269141a7d18e28a49a97827492d6da03f70f4aeefcc40de2",
-        "4d1220abd1bf05bb80443a0129dfbc7afe754d3495a628ea848a2d5d8a19198b",
-        "50a50b5ad37c5854f47f2334e0a80f7003524f1dc4750f66d96fb3e703bf90d7",
-        "667b309e60937aa4c3cb8184d4e0ab9314e0e08c72b61529534edd0a976a1bac",
-        "6ce7ab576febf272dd1a6e04fe76c4a9392f6c4e393401fcb1018c1655b95ec6",
-        "88b9fac92bc5aea5a79c08b1871db7feb7ad6219dc30f01a4f4ea160c1d957eb",
-        "94f8c39537dffb7982c9e44db3ea78eba1c6b67e4613db87db6e14cdee6cd4e6",
-        "99acaf8d96d3a40d09b09826e325f492b568c0f8de461ea74353d4a8ebcb823b",
-        "a49dc0312c039a189a72297d4031daf2d1d83199942d053e94db97671782fe08",
-        "b266cac5de028342530ca35d3dd281e6ad9e02b9aac27b5630d939a5a44b19d7",
-        "be0ac65991f1b62275199c1ecc90a08436d01015328c611ee32ee4fd28d4c198",
-        "bfb5f89d1e9a6c3b085e2a2b94488890541736cc91d5375738c2596719655367",
-        "ed15fc1b44e9f225baabaa88902a37e0225bd0590e6f96746e8198e008a94af6",
-        "edeba210c995329493012465cc7fc5e0f10298503b177e6a555363e377697698",
-        "f23083e1c8d9be71f1608450f0171f44eb414866edcaff1e0f80e5347a4139bc"
-      ]
+      "retained_fingerprints": []
     },
     "givevpn": {
       "handle": "givevpn",
       "last_checked": 1795947187,
-      "last_nodes_yield": 48,
+      "last_nodes_yield": 1,
       "total_nodes_yield": 872,
       "checks_count": 15,
       "is_active": true,
@@ -9564,60 +9547,13 @@
       "is_telegram": true,
       "oldest_post_id": 25213,
       "retained_fingerprints": [
-        "099e11478785c15237f8311860d8c86d66bb298979074489d93a307a60e61301",
-        "1a443fd52cad00211fae8faca9fa4f4b1d562f05f61dd5f59ffd4b4668f79c5a",
-        "2148e2a74e0b27bb7ef95bf718657119dc8ee477866d1382d12b3bfcbab45324",
-        "216ba39125b17afbb71f59d3e247a61889d9c130c44d464c9c1789fb4594be49",
-        "22f8f268fc5c37f68da32ab5cfa169d1afd4c87795bcd5f7aef5d92f345d8c11",
-        "2c0d95a6ff76498d851cdbf882d2754defc1296dffaa9a738c4af5f0fd0161d5",
-        "2f9912ccc957d4f44ff2eb13df365d07dc2354a1fee2dcca374df6207250b934",
-        "319a1f1fc857ad1c2882ed81a3cfeda716423fbd28f323ffd3a738c59191d304",
-        "3610eff8e35040f788b8d8cce2eba25a55eb4fc2e9545216ceaf08f12880d8b5",
-        "3999b29f12c8ff9b58a6ec52e0beb761048bf3d28a637532c334e44a0ee46f1c",
-        "3bb7fb21b89655bbc70813f4f48a7c4d25ec0c8f810d248a57a35a3245b8693e",
-        "3f31ba0d411a7f9ecb29cc0d04b3990c5c972256377d19cffb6d09bfac32fd71",
-        "5e4c403686aea4a77287a16d6714d57bbdd5cd767fc13b1c97e36c441d85ed02",
-        "5ea6a5bccadf26ade97706e4c30a665280da71d426ec01e3bd300c61a6cb9c70",
-        "62fdf1de0903c2816e5f7b91dc07807df2ad2fe5c0b598a51e5048426e7e2d7f",
-        "656aa2a836673077ae70f9954af7004a7b2dca9215344c97c7d705d7c132cf4d",
-        "66fa22150157d23dc0c173d5aa5febd0df73274f4170cd9a3b6f5daf8ef1f3a5",
-        "68307a6d3fc06fdf68d7912ff0018008e9d5f253234e98b48f73c8095d4a1d58",
-        "6be21e256ae63366bf05da811fb90ccff90387ea30da0820da94f8feefc48fdf",
-        "71eb7edfe43add66be18f2c1a8d907e40e78eb596799f64d7847c2362ae96f80",
-        "7d104553e41a80823f1d831e3d526ae278cb5f10ad4dc6db2db203ef25f9ae98",
-        "85ed3bedd6e51607ff260ed6ad96ed90b00d95ce35840fdc7ae2f038bd0c6117",
-        "8b89258b403cde42a23db597401374e2add8c8cb4382d659de5799a85417e216",
-        "95c6541f368e5c500942f511bb2a504b0bf432be9ccb19a83c6c992d1c95feb0",
-        "a17d7e00d2fcc490eb88522bb888da4cda156abe7066d0534546dd5e7a0d9964",
-        "a67693bc3d1c8a28b1fd2072833d24cf8c8c573dc53b30834ea6afe03210f3c2",
-        "a8442a4fd60b3c1237d2e0416a2f2895724cca6b91a0939d9f82ac9ea76f45bf",
-        "b79eeb1493da4b4d72899f91c0a905f8fbfaf5d14edd8d985e49ae3ba4c14f6a",
-        "c6468e982a580250001af3320e3e826fea8e41e544fed6b8fb2870919be327a8",
-        "ca9ef02b388081407db54c45ddd7fa8ec6c65b09477d986119545b4df5851858",
-        "caf37810d0dc0c4a19b19f3d27bb76be093c6444160cecc04b93426cfa393986",
-        "cdb0afd30b1915dfedaffec1cf987ab646710605018e2c67cddd233293e58899",
-        "cf84debd03a2b8a7ac94ff6243b0f6d3c3f71bccc9bbd932241a3535490fc362",
-        "d16222083b0b31f57d0067deac9c616c1e91db09ece67dfd19ada3a0133ef980",
-        "d72c03bd069fb2f585b5335385b6be32f3202a999d51bffc320391b471faa22c",
-        "d85d2c4d8516ee443fb1951a6aa6520bd70ff29a1574c74f4cd2a5b3438d2cf9",
-        "dca1639ae3447cb97df3a43390dd56f7d4b236c0847e059a159b0fa577e2ad24",
-        "e39e5963eeed03a98422b4f0c33bc18c9f3b8ffde706e29dd825fcebc5a7e978",
-        "e86853dc2edc727998bfde7ca0bd3cebc57224804e146c3c3ef1cd57cf9e8e5d",
-        "e935f9c84ec36b34f39882a683489706af2d42e5f413c270904774822237c4df",
-        "ea3ece05dd033bd486cc2ed466457029676da700a234060adc72335dcf3f7c84",
-        "ec6594d0217ba1a0cfb94d4374bc6c5b0c4388754ebac7fb9169c80268ba62da",
-        "ef4e7ac6ddac4cf6b88627f157351811ba40f67ab0207a1014de003ca091dc98",
-        "f16b5f915edbabc7ad1a544b559e5f5ea40e919facc48dd8d99f07833700e060",
-        "f31a43874c9cd9df351d8e4dcf8f7c027021b08a10bb65ec10aa6034b92e29c2",
-        "f83be7191817b3f01947ae113fd58726d7ecf9044d62842f73e697ee827d3a3d",
-        "f89f2771f476ed78384e74a0a8dbc847431e12e9d3c1cd256870f296811d791d",
-        "fb58ceb0dd4068cd3136d4098cc1a8f6c15b1b17d36cfb2271c45f19492734c8"
+        "216ba39125b17afbb71f59d3e247a61889d9c130c44d464c9c1789fb4594be49"
       ]
     },
     "vpn_click": {
       "handle": "vpn_click",
       "last_checked": 1795947190,
-      "last_nodes_yield": 48,
+      "last_nodes_yield": 1,
       "total_nodes_yield": 880,
       "checks_count": 15,
       "is_active": true,
@@ -9625,54 +9561,7 @@
       "is_telegram": true,
       "oldest_post_id": 17995,
       "retained_fingerprints": [
-        "099e11478785c15237f8311860d8c86d66bb298979074489d93a307a60e61301",
-        "1a443fd52cad00211fae8faca9fa4f4b1d562f05f61dd5f59ffd4b4668f79c5a",
-        "2148e2a74e0b27bb7ef95bf718657119dc8ee477866d1382d12b3bfcbab45324",
-        "216ba39125b17afbb71f59d3e247a61889d9c130c44d464c9c1789fb4594be49",
-        "22f8f268fc5c37f68da32ab5cfa169d1afd4c87795bcd5f7aef5d92f345d8c11",
-        "2c0d95a6ff76498d851cdbf882d2754defc1296dffaa9a738c4af5f0fd0161d5",
-        "2f9912ccc957d4f44ff2eb13df365d07dc2354a1fee2dcca374df6207250b934",
-        "319a1f1fc857ad1c2882ed81a3cfeda716423fbd28f323ffd3a738c59191d304",
-        "3610eff8e35040f788b8d8cce2eba25a55eb4fc2e9545216ceaf08f12880d8b5",
-        "3999b29f12c8ff9b58a6ec52e0beb761048bf3d28a637532c334e44a0ee46f1c",
-        "3bb7fb21b89655bbc70813f4f48a7c4d25ec0c8f810d248a57a35a3245b8693e",
-        "3f31ba0d411a7f9ecb29cc0d04b3990c5c972256377d19cffb6d09bfac32fd71",
-        "5e4c403686aea4a77287a16d6714d57bbdd5cd767fc13b1c97e36c441d85ed02",
-        "5ea6a5bccadf26ade97706e4c30a665280da71d426ec01e3bd300c61a6cb9c70",
-        "62fdf1de0903c2816e5f7b91dc07807df2ad2fe5c0b598a51e5048426e7e2d7f",
-        "656aa2a836673077ae70f9954af7004a7b2dca9215344c97c7d705d7c132cf4d",
-        "66fa22150157d23dc0c173d5aa5febd0df73274f4170cd9a3b6f5daf8ef1f3a5",
-        "68307a6d3fc06fdf68d7912ff0018008e9d5f253234e98b48f73c8095d4a1d58",
-        "6be21e256ae63366bf05da811fb90ccff90387ea30da0820da94f8feefc48fdf",
-        "71eb7edfe43add66be18f2c1a8d907e40e78eb596799f64d7847c2362ae96f80",
-        "7d104553e41a80823f1d831e3d526ae278cb5f10ad4dc6db2db203ef25f9ae98",
-        "85ed3bedd6e51607ff260ed6ad96ed90b00d95ce35840fdc7ae2f038bd0c6117",
-        "8b89258b403cde42a23db597401374e2add8c8cb4382d659de5799a85417e216",
-        "95c6541f368e5c500942f511bb2a504b0bf432be9ccb19a83c6c992d1c95feb0",
-        "a17d7e00d2fcc490eb88522bb888da4cda156abe7066d0534546dd5e7a0d9964",
-        "a67693bc3d1c8a28b1fd2072833d24cf8c8c573dc53b30834ea6afe03210f3c2",
-        "a8442a4fd60b3c1237d2e0416a2f2895724cca6b91a0939d9f82ac9ea76f45bf",
-        "b79eeb1493da4b4d72899f91c0a905f8fbfaf5d14edd8d985e49ae3ba4c14f6a",
-        "c6468e982a580250001af3320e3e826fea8e41e544fed6b8fb2870919be327a8",
-        "ca9ef02b388081407db54c45ddd7fa8ec6c65b09477d986119545b4df5851858",
-        "caf37810d0dc0c4a19b19f3d27bb76be093c6444160cecc04b93426cfa393986",
-        "cdb0afd30b1915dfedaffec1cf987ab646710605018e2c67cddd233293e58899",
-        "cf84debd03a2b8a7ac94ff6243b0f6d3c3f71bccc9bbd932241a3535490fc362",
-        "d16222083b0b31f57d0067deac9c616c1e91db09ece67dfd19ada3a0133ef980",
-        "d72c03bd069fb2f585b5335385b6be32f3202a999d51bffc320391b471faa22c",
-        "d85d2c4d8516ee443fb1951a6aa6520bd70ff29a1574c74f4cd2a5b3438d2cf9",
-        "dca1639ae3447cb97df3a43390dd56f7d4b236c0847e059a159b0fa577e2ad24",
-        "e39e5963eeed03a98422b4f0c33bc18c9f3b8ffde706e29dd825fcebc5a7e978",
-        "e86853dc2edc727998bfde7ca0bd3cebc57224804e146c3c3ef1cd57cf9e8e5d",
-        "e935f9c84ec36b34f39882a683489706af2d42e5f413c270904774822237c4df",
-        "ea3ece05dd033bd486cc2ed466457029676da700a234060adc72335dcf3f7c84",
-        "ec6594d0217ba1a0cfb94d4374bc6c5b0c4388754ebac7fb9169c80268ba62da",
-        "ef4e7ac6ddac4cf6b88627f157351811ba40f67ab0207a1014de003ca091dc98",
-        "f16b5f915edbabc7ad1a544b559e5f5ea40e919facc48dd8d99f07833700e060",
-        "f31a43874c9cd9df351d8e4dcf8f7c027021b08a10bb65ec10aa6034b92e29c2",
-        "f83be7191817b3f01947ae113fd58726d7ecf9044d62842f73e697ee827d3a3d",
-        "f89f2771f476ed78384e74a0a8dbc847431e12e9d3c1cd256870f296811d791d",
-        "fb58ceb0dd4068cd3136d4098cc1a8f6c15b1b17d36cfb2271c45f19492734c8"
+        "216ba39125b17afbb71f59d3e247a61889d9c130c44d464c9c1789fb4594be49"
       ]
     },
     "sabznetvpn": {
@@ -10269,20 +10158,20 @@
     },
     "sub-df72bf9aec": {
       "handle": "sub-df72bf9aec",
-      "last_checked": 1794611510,
+      "last_checked": 1798797353,
       "last_nodes_yield": 498,
-      "total_nodes_yield": 498,
-      "checks_count": 1,
+      "total_nodes_yield": 996,
+      "checks_count": 2,
       "is_active": true,
       "sub_url": "https://raw.githubusercontent.com/vpnmarket/sub/refs/heads/main/hiddify.txt",
       "is_telegram": false
     },
     "sub-98da3ccf9a": {
       "handle": "sub-98da3ccf9a",
-      "last_checked": 1794611511,
+      "last_checked": 1798797353,
       "last_nodes_yield": 431,
-      "total_nodes_yield": 431,
-      "checks_count": 1,
+      "total_nodes_yield": 862,
+      "checks_count": 2,
       "is_active": true,
       "sub_url": "https://raw.githubusercontent.com/vpnmarket/sub/refs/heads/main/hiddify1.txt",
       "is_telegram": false
@@ -10541,31 +10430,31 @@
     },
     "sub-c951fa49f5": {
       "handle": "sub-c951fa49f5",
-      "last_checked": 1794638090,
-      "last_nodes_yield": 197,
+      "last_checked": 1798797353,
+      "last_nodes_yield": 0,
       "total_nodes_yield": 197,
-      "checks_count": 1,
-      "is_active": true,
+      "checks_count": 2,
+      "is_active": false,
       "sub_url": "https://gh-proxy.com/https://raw.githubusercontent.com/sakazxc1400-creator/free-vpn-sub/data/output/sub.txt",
       "is_telegram": false
     },
     "sub-b6a7f0a318": {
       "handle": "sub-b6a7f0a318",
-      "last_checked": 1794638091,
-      "last_nodes_yield": 197,
+      "last_checked": 1798797354,
+      "last_nodes_yield": 0,
       "total_nodes_yield": 197,
-      "checks_count": 1,
-      "is_active": true,
+      "checks_count": 2,
+      "is_active": false,
       "sub_url": "https://ghproxy.net/https://raw.githubusercontent.com/sakazxc1400-creator/free-vpn-sub/data/output/sub.txt",
       "is_telegram": false
     },
     "sub-44501fb22e": {
       "handle": "sub-44501fb22e",
-      "last_checked": 1794638092,
-      "last_nodes_yield": 197,
+      "last_checked": 1798797354,
+      "last_nodes_yield": 0,
       "total_nodes_yield": 197,
-      "checks_count": 1,
-      "is_active": true,
+      "checks_count": 2,
+      "is_active": false,
       "sub_url": "https://raw.githack.com/sakazxc1400-creator/free-vpn-sub/data/output/sub.txt",
       "is_telegram": false
     },
@@ -23654,38 +23543,14 @@
     "v2ray_free_config": {
       "handle": "v2ray_free_config",
       "last_checked": 1796644812,
-      "last_nodes_yield": 23,
+      "last_nodes_yield": 0,
       "total_nodes_yield": 23,
       "checks_count": 1,
-      "is_active": true,
+      "is_active": false,
       "sub_url": "https://t.me/s/v2ray_free_config",
       "is_telegram": true,
       "oldest_post_id": 449,
-      "retained_fingerprints": [
-        "083e670e17fbf588fdb51703aa0b9d52af5b61f44899bcd7b6efaceab6470c4b",
-        "0fd87d10d508ae2b756d150bc86e68a0133278542b7273b002cb6169b0b44df9",
-        "120df1b3b587c08cb6f3119f3051446c12157e83c1c21345ef3f4b430c951418",
-        "1a0a189f31a1ad81be6886704956dded669d7a065dc607682057dd6782a0f105",
-        "1f11bff39a88234ff152282c4d328761fa00a2a0f4e6b82a9470214880aaa34a",
-        "23ebce9d54f1a65b44669420186fb70cd959111abc57c05b53b6d0a49326e136",
-        "2410c9312d7806249e0a8a589f5cbf24ef603cbf89d192a58d443209ba1df84c",
-        "24f6e59731eab885559fbe360f30d48af852c268e191342175af8e1177c9fbab",
-        "25226b8b12ff9338cb6c55ef4d6f378d13d717f30180ab03c51906060c15ca25",
-        "34b2e0262d0b05726f7aa155b10309393e92fad2bd81ec78ec456e10b28e4579",
-        "494017d1249e574cb95642e07d49bc0d24901a1cd3e21fa38a52375b9c703ab3",
-        "49997bb1e90de4457d37182fb6cc549b40e19d642a668a87a02db2a033c4d91c",
-        "6b400b27377fb12f127669f8e8a39f7a9c2f457b171d872d8cca58dfa9f3da53",
-        "a17b98cde87d52270d464158b5ead96ba8855b538ba63154603582491af1b26c",
-        "abaf966fbda366da7cb6813f034a621cd6e938008b78ce8bf7999521169af451",
-        "afdeefe179d932a3b05adea7ac90c81b6504362a2b640c7b95f62ba31eccae79",
-        "b5291075de4f730951cf36dc7e1d4a7a8b479fb3c3c93702a2222d0379864805",
-        "d0b9a457a74490d4923a2e4bd43978e07479973021cf933e4d6d9617d1c8ab9c",
-        "d8dfe78f8c11ce65d231a88621f5643f332d24bb1d50f9aa28e854f241d246fb",
-        "da9fdfb82d49c87f9df20856c25739f2596d7b238246d1f8217b16e035ee3953",
-        "e931ba0fb7a6ff62bd50cee4f9f3e3ee753ab3c82395c4e2a2ab20200cb6c380",
-        "e935fa22bb33d776b18cd311d17ea765bd370302038314f6c76e7ba83102bc0b",
-        "f20b1652c0a329bf10801ea160e0d6682c48a0e81742da8970f01c6b0be17a7d"
-      ]
+      "retained_fingerprints": []
     },
     "vmess_subscription": {
       "handle": "vmess_subscription",
@@ -23762,7 +23627,7 @@
     "sylphnet": {
       "handle": "sylphnet",
       "last_checked": 1796644901,
-      "last_nodes_yield": 19,
+      "last_nodes_yield": 11,
       "total_nodes_yield": 20,
       "checks_count": 1,
       "is_active": true,
@@ -23772,23 +23637,15 @@
       "retained_fingerprints": [
         "04a5a1782100c73e56272d4e501c3c6514503a48e6470b64e43d257572630635",
         "1091ee488174146ed402a690409ac77fce4bfafc352d803afa0d75560ed0e18c",
-        "3f31ba0d411a7f9ecb29cc0d04b3990c5c972256377d19cffb6d09bfac32fd71",
         "421e82e2eabd0cec77c669c5a16e613f23c563c489435fd16f448fa8dacc6f95",
         "445bdb3ab3b76d971c13561acace2982433378020ae767dcd1bb6c259baf316c",
-        "448d0f4df0eeaba71d33753da4d9c47ff4bbb37e6d66439dfbf8a761af2f815b",
         "4edd66a30ad601191f9c6fa1dabe9de9d1c4535c10442d5c8bfa359b3d49c29c",
-        "66d67a96916284c79c7b8f6394a7af8fbe032b4856f2582a738a49de54581591",
         "7c5f6d0747ade84e70f985347a32804a9b4246f2bce5f0a55b155e726320b7a6",
-        "8d48e8f12e3d193c2529b8033895c60117e0784694fc71b08af077526a9b79fb",
         "93503f554de469114130736f8f08302eed0edb4bf64263ffc1db7ba6bfa68832",
         "a0373adff63aca5dfbca6e0b6bb13c7e66310d4c9af03795ba913cd4541c4093",
-        "b4243da01c3dd386417b3b69340b4c5a5784ab0f0631767819929fb73a02a291",
         "b646b44f7dabb7bf593b00314482115d3ec0789c20de24f253e74e3f57cba4ef",
         "b7fc182e7be21f49d3122bb5d34f881666a77c1ffe4073f1ecfd28e485b5ba2e",
-        "dc51bba7cd8326698bd7a40a0732c9cafe1b8b97032d177ed4fa55abdffc13b7",
-        "e326743550683266a05650b7fded7de7423599d05fcab245aee9c6467379bb8a",
-        "ebcaffa8ed540a4a0cfa38daa017277498054b6b6879fc27fc70c8650b856e9d",
-        "fdf25081078c8e8d955528203ee41daa4116cca55333596a6e501a0e5886f5e4"
+        "e326743550683266a05650b7fded7de7423599d05fcab245aee9c6467379bb8a"
       ]
     },
     "caa_v2raybot": {
@@ -23922,7 +23779,7 @@
     "migmigvpnshop": {
       "handle": "migmigvpnshop",
       "last_checked": 1796645030,
-      "last_nodes_yield": 97,
+      "last_nodes_yield": 96,
       "total_nodes_yield": 97,
       "checks_count": 1,
       "is_active": true,
@@ -23944,7 +23801,6 @@
         "1e28f851d7678a61ee8827e9b51e286fa6ec252df286b8e769d6d3d60b1aa210",
         "1e38462cf5143729f79006caffd2de2c8f96d42137f3fde75532c6b85caa3b79",
         "22986a008ddcdf020b7232e01c25fc409b526091e3a118556a3f70a59dfb1673",
-        "22f8f268fc5c37f68da32ab5cfa169d1afd4c87795bcd5f7aef5d92f345d8c11",
         "2355dd937531a94cc82b29baee38789c7e69e57ebe4a39c613905962538e539a",
         "270a0897cb42196ae623a2b0e1b4f37cb22ec731927e2ff21a72337adec18985",
         "27ba662e72748b6045d3cab0da456bbd1b8d8f9601a2ab7f2a9a2cf01a87af30",
@@ -25166,7 +25022,7 @@
     "freakconfig": {
       "handle": "freakconfig",
       "last_checked": 1796646070,
-      "last_nodes_yield": 41,
+      "last_nodes_yield": 40,
       "total_nodes_yield": 41,
       "checks_count": 1,
       "is_active": true,
@@ -25213,7 +25069,6 @@
         "df358fa8ac0f88043bda8550e5ca219bec5ca2ec1531a2eeea9a2230f9fa36f1",
         "e0693d12d1e2cdcb021751de28b3c5bb017512c41b7e11e9e78c5f680b48e07e",
         "e5b78234b0200d466f9f91d71f1e76f50c4f26d3b275337f47d3d4c9bb1eda6a",
-        "e86853dc2edc727998bfde7ca0bd3cebc57224804e146c3c3ef1cd57cf9e8e5d",
         "f1056847d5b06f6afe94ef394bbecc64867d4fd31d6c28af0bc3d46ac5927ce2"
       ]
     },
@@ -25875,7 +25730,7 @@
     }
   },
   "last_run_api_requests": 10,
-  "total_api_requests": 2269,
+  "total_api_requests": 2279,
   "pending_queries": [
     "gh:topic:v2ray-configs",
     "gh:free proxy nodes v2ray hysteria2",
@@ -26018,10 +25873,6 @@
     "gh:\"clash\" \"subscription\" \"yaml\" \"free\"": [
       {
         "kind": "page",
-        "url": "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/README.md"
-      },
-      {
-        "kind": "page",
         "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/README.md"
       },
       {
@@ -26029,28 +25880,7 @@
         "url": "https://raw.githubusercontent.com/xaioaoao/hidexx/master/README.md"
       }
     ],
-    "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/README.md": [],
     "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/README.md": [
-      {
-        "kind": "subscription",
-        "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/MahanKenway/Freedom-V2Ray/main/configs/mix_sub.txt.yaml)|[1675]|"
-      },
-      {
-        "kind": "subscription",
-        "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/V2Hub3/merged_base64.yaml)|[1575]|"
-      },
-      {
-        "kind": "subscription",
-        "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/robin.victoriacross.ir.yaml)|[1540]|"
-      },
-      {
-        "kind": "subscription",
-        "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/anaer.yaml)|[1320]|"
-      },
-      {
-        "kind": "subscription",
-        "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/anaer.yaml)|[1250]|"
-      },
       {
         "kind": "subscription",
         "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/base64-encoder/ndsphonemy/_default.yaml)|[1219]|"
@@ -28441,7 +28271,6 @@
     "https://raw.githubusercontent.com/liMilCo/v2r/main/README.md",
     "https://raw.githubusercontent.com/bubu629/awesome-free-vpn-proxy-list/main/README.md",
     "https://t.me/s/caa_v2ray",
-    "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/README.md",
     "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/README.md",
     "https://raw.githubusercontent.com/xaioaoao/hidexx/master/README.md",
     "https://t.me/s/eliv2ray"
@@ -28538,7 +28367,12 @@
     "sub-df7d38ecf1": 91,
     "sub-f4dfaba9eb": 92,
     "sub-876a3f766a": 93,
-    "sub-d5229dbce7": 94
+    "sub-d5229dbce7": 94,
+    "sub-df72bf9aec": 95,
+    "sub-98da3ccf9a": 96,
+    "sub-c951fa49f5": 97,
+    "sub-b6a7f0a318": 98,
+    "sub-44501fb22e": 99
   },
   "image_results": {
     "a6114af4fcb6d6797b489cca752d771d1ca02664869f3f714c72f7c76799135c": "",
