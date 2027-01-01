@@ -2,35 +2,35 @@
   "feeds": {
     "all": {
       "github_blocked": 0,
-      "passed": 12488,
+      "passed": 12958,
       "tested": 8000
     },
     "balanced-500": {
       "github_blocked": 0,
-      "passed": 90,
-      "tested": 2
+      "passed": 83,
+      "tested": 8
     },
     "fastest-100": {
       "github_blocked": 0,
-      "passed": 29,
-      "tested": 0
+      "passed": 27,
+      "tested": 1
     },
     "online": {
       "github_blocked": 0,
-      "passed": 326,
-      "tested": 49
+      "passed": 297,
+      "tested": 17
     },
     "online-week": {
       "github_blocked": 0,
-      "passed": 904,
-      "tested": 97
+      "passed": 918,
+      "tested": 46
     }
   },
-  "generated": "2027-01-01T14:04:41.133134+00:00",
+  "generated": "2027-01-01T21:54:39.825390+00:00",
   "totals": {
     "github_blocked": 0,
-    "passed": 13837,
-    "tested": 8148
+    "passed": 14283,
+    "tested": 8072
   },
   "version": 1
 }
