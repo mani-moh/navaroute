@@ -1,6 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgUHJvdG9jb2xzL1R1aWMtVGVzdGVkIChQYXR0biBSZWFscGluZyk=
 #profile-update-interval: 2
-# snapshot-time: 2027-01-01T04:16:48.610076+00:00
+# snapshot-time: 2027-01-01T14:04:41.133134+00:00
 
 tuic://2c01eae6-0b6a-11ee-a058-f23c91369f2d:2c01eae6-0b6a-11ee-a058-f23c91369f2d@104bf23a-tpneo0-tzkd63-1jr1u.sj.gotochinatown.net:443?alpn=h3&congestion_control=bbr&sni=104bf23a-tpneo0-tzkd63-1jr1u.sj.gotochinatown.net&sub_tag=M003-260806&udp=true&udp_relay_mode=native#%5B%F0%9F%8C%90%20XX%5D%20TUIC%20%7C%20src%3Asub-88b8ecacfa
 tuic://c11ff50c-f582-11ee-94df-f23c9164ca5d:c11ff50c-f582-11ee-94df-f23c9164ca5d@142.0.138.58:443?congestion_control=bbr&udp_relay_mode=native&alpn=h3&sni=04877f03-tpneo0-u3xqxa-1q91p.sj.gotochinatown.net#%5B%F0%9F%8C%90%20XX%5D%20TUIC%20%7C%20src%3Asub-88b8ecacfa

@@ -1,5 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JoLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2027-01-01T04:16:48.610076+00:00
+# snapshot-time: 2027-01-01T14:04:41.133134+00:00
 
 vless://0c2f6be2-2152-412f-8919-fb6d5ebecb33@38.54.2.249:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=AZtOSag0TsRi6PqB5a8neLmsMZf2i9yRT-CsbTBI0HI&sid=77c67b671efb02c2&encryption=none&type=tcp#%5B%F0%9F%87%A7%F0%9F%87%AD%20BH%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a

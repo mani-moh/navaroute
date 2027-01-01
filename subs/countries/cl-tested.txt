@@ -1,7 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0NsLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2027-01-01T04:16:48.610076+00:00
+# snapshot-time: 2027-01-01T14:04:41.133134+00:00
 
-vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?flow=xtls-rprx-vision&fp=chrome&headerType=none&host=www.ubuntu.com&path=%2F&pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&security=reality&sid=fc3c7dcee5b06c3b&sni=www.ubuntu.com&type=tcp#%5Bsource-claimed%5D%20%5B%F0%9F%87%A8%F0%9F%87%B1%20CL%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all
-vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAicHMiOiAiW/Cfh6jwn4exIENMXSBWTWVzcy10Y3AgfCBzcmM6c3ViLTFhYjRkMGU3NGEiLCAiYWRkIjogIjIwNy4yMTAuMTAzLjYiLCAicG9ydCI6IDExMzcxLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1In0=
+vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?security=reality&encryption=none&pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&host=www.ubuntu.com&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=fc3c7dcee5b06c3b#%5B%F0%9F%87%A8%F0%9F%87%B1%20CL%5D%20VLESS-Reality%20%7C%20src%3Asub-50c4c93280
 vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?security=reality&pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&sid=fc3c7dcee5b06c3b&fp=chrome&sni=www.ubuntu.com&flow=xtls-rprx-vision#%5B%F0%9F%87%A8%F0%9F%87%B1%20CL%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a

@@ -1,7 +1,9 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1NhLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2027-01-01T04:16:48.610076+00:00
+# snapshot-time: 2027-01-01T14:04:41.133134+00:00
 
-vless://a08a6704-b6c0-4893-bdf2-da13f935e58f@185.253.118.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&sid=cd62f7ddf72a2dcc&pbk=kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw&encryption=none#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
-vless://02889acc-ec94-4529-bb57-1ea9c0c82d92@130.94.120.81:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w&sid=bab903504066c4ca#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a
+vless://a08a6704-b6c0-4893-bdf2-da13f935e58f@185.253.118.245:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw&security=reality&sid=cd62f7ddf72a2dcc&sni=www.ubuntu.com&type=tcp#%5Bsource-claimed%5D%20%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-Reality%20%7C%20src%3A0xradikal-all
 vless://418e46e0-288d-46d2-9d81-fcc8474ab52c@130.94.57.31:443?security=reality&encryption=none&pbk=c3LqBd6Y42puabvL9Q3IPxGSwhxUke-Mmn9VqlN3ZSc&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=e268aaad66c7383e#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-Reality%20%7C%20src%3Alalatinahub-mineral
+vless://02889acc-ec94-4529-bb57-1ea9c0c82d92@130.94.120.81:443?security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w&sid=bab903504066c4ca&sni=www.ubuntu.com&type=tcp#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-Reality%20%7C%20src%3Alorenzazy7kenyon-v2ray-base64
+vless://02889acc-ec94-4529-bb57-1ea9c0c82d92@130.94.120.81:443?security=reality&flow=xtls-rprx-vision&pbk=H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w&sid=bab903504066c4ca&fp=chrome&sni=www.ubuntu.com&type=tcp&headerType=none&host=www.ubuntu.com&path=%2F#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS-Reality%20%7C%20src%3Aermaozi-get-subscribe
+vless://02889acc-ec94-4529-bb57-1ea9c0c82d92@130.94.120.81:443?sni=www.ubuntu.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%5B%F0%9F%87%B8%F0%9F%87%A6%20SA%5D%20VLESS%20%7C%20src%3Aautomergepublicnodes-list

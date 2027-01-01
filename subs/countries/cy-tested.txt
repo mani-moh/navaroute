@@ -1,6 +1,4 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0N5LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2027-01-01T04:16:48.610076+00:00
+# snapshot-time: 2027-01-01T14:04:41.133134+00:00
 
-vless://c3b671ab-3673-4ec9-9a98-e027401c8e08@45.86.67.8:8444?security=reality&encryption=none&pbk=00OTJZ6FoqHVoluWjZHLDrD_BOcV-RVJd_KWfW98lmo&fp=chrome&type=grpc&serviceName=grpcsvc&sni=ger.crovani.com&sid=d49c146bda2b5eb1#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&sid=7f1e29593aa94ad1&fp=qq&sni=www.bing.com&flow=xtls-rprx-vision#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Asub-1ab4d0e74a

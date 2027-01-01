@@ -1,4 +1,5 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1V6LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2027-01-01T04:16:48.610076+00:00
+# snapshot-time: 2027-01-01T14:04:41.133134+00:00
 
+vless://feb4afeb-c30f-42b9-a857-38a7a88aacf5@172.64.83.14:2087?path=%2F92c3e0e4f7f3&security=tls&encryption=none&insecure=0&host=breezy-dawn-d413.pages.dev&fp=chrome&type=ws&allowInsecure=0&sni=breezy-dawn-d413.pages.dev#%5B%F0%9F%87%BA%F0%9F%87%BF%20UZ%5D%20VLESS-ws%20%7C%20src%3Acollector-ui-configs
