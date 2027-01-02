@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": 1798797892,
+  "last_updated": 1798882364,
   "queries_executed": [
     "site:t.me \"vless://\" reality",
     "site:t.me \"vmess://\" OR \"trojan://\" iran",
@@ -245,10 +245,21 @@
     "gh:gh:\"vmess://\" \"subscription\" \"free\"",
     "gh:gh:\"vless://\" \"config\" \"free\"",
     "gh:gh:\"trojan://\" \"subscription\" \"list\"",
-    "gh:gh:\"vmess://\" \"daily\" \"config\""
+    "gh:gh:\"vmess://\" \"daily\" \"config\"",
+    "\"vmess://\" \"pastebin.com\" \"daily\"",
+    "\"vless://\" \"pastebin.com\" \"free\"",
+    "\"trojan\" \"subscription\" \"pastebin.com\"",
+    "\"v2ray config\" \"raw.githubusercontent.com\" \"daily\"",
+    "\"sing-box subscription\" \"github.io\" \"free\"",
+    "\"clash meta\" \"subscription\" \"free\" \"github pages\"",
+    "\"v2rayng\" \"config link\" \"telegram\"",
+    "\"xray config\" \"subscription\" \"pastebin\"",
+    "gh:\"vmess://\" \"sub\" \"free\" \"language:JSON\"",
+    "gh:\"vless://\" \"config\" \"daily\" \"language:JSON\"",
+    "gh:\"trojan://\" \"list\" \"subscription\" \"language:JSON\"",
+    "gh:\"shadowsocks\" \"subscription\" \"link\" \"language:JSON\""
   ],
   "candidate_queue": [
-    "vlessconfig",
     "v2ray_collector",
     "flyv2ray",
     "farazv2ray",
@@ -265,7 +276,8 @@
     "mamad1vpn",
     "caa_v2ray",
     "eliv2ray",
-    "mtproxy22_v2ray"
+    "mtproxy22_v2ray",
+    "vlessconfig"
   ],
   "candidate_scores": {
     "configshub": 1,
@@ -6874,7 +6886,12 @@
     "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/anaer.yaml)|[1320]|",
     "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/surfboard/anaer.yaml)|[1250]|",
     "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/MahanKenway/Freedom-V2Ray/main/configs/mix_sub.txt.yaml)|[1675]|",
-    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/robin.victoriacross.ir.yaml)|[1540]|"
+    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/robin.victoriacross.ir.yaml)|[1540]|",
+    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/vpnclashfa-backup/SubConfigShuffler/10ium_V2ray_Config_All_cloudflare.txt.yaml)|[1119]|",
+    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/AzadNet/-t.me.yaml)|[1181]|",
+    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/robin.victoriacross.ir.yaml)|[1206]|",
+    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/base64-encoder/ndsphonemy/_default.yaml)|[1219]|",
+    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/AzadNetCH/Clash/AzadNet.txt.yaml)|[1181]|"
   ],
   "sources_metadata": {
     "gh-731be4b5c4": {
@@ -11340,50 +11357,50 @@
     },
     "sub-4afe05d07a": {
       "handle": "sub-4afe05d07a",
-      "last_checked": 1794819942,
+      "last_checked": 1798880900,
       "last_nodes_yield": 330,
-      "total_nodes_yield": 330,
-      "checks_count": 1,
+      "total_nodes_yield": 660,
+      "checks_count": 2,
       "is_active": true,
       "sub_url": "https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/main/mix/sub.html",
       "is_telegram": false
     },
     "sub-1393bfcd5a": {
       "handle": "sub-1393bfcd5a",
-      "last_checked": 1794819942,
+      "last_checked": 1798880900,
       "last_nodes_yield": 177,
-      "total_nodes_yield": 177,
-      "checks_count": 1,
+      "total_nodes_yield": 354,
+      "checks_count": 2,
       "is_active": true,
       "sub_url": "https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/main/vless.html",
       "is_telegram": false
     },
     "sub-178543dc36": {
       "handle": "sub-178543dc36",
-      "last_checked": 1794819942,
+      "last_checked": 1798880900,
       "last_nodes_yield": 11,
-      "total_nodes_yield": 11,
-      "checks_count": 1,
+      "total_nodes_yield": 22,
+      "checks_count": 2,
       "is_active": true,
       "sub_url": "https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/main/vmess.html",
       "is_telegram": false
     },
     "sub-3d9f4dd5d5": {
       "handle": "sub-3d9f4dd5d5",
-      "last_checked": 1794819942,
+      "last_checked": 1798880900,
       "last_nodes_yield": 64,
-      "total_nodes_yield": 64,
-      "checks_count": 1,
+      "total_nodes_yield": 128,
+      "checks_count": 2,
       "is_active": true,
       "sub_url": "https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/main/ss.html",
       "is_telegram": false
     },
     "sub-f612f877e3": {
       "handle": "sub-f612f877e3",
-      "last_checked": 1794819942,
+      "last_checked": 1798880900,
       "last_nodes_yield": 5,
-      "total_nodes_yield": 5,
-      "checks_count": 1,
+      "total_nodes_yield": 10,
+      "checks_count": 2,
       "is_active": true,
       "sub_url": "https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/main/trojan.html",
       "is_telegram": false
@@ -23627,26 +23644,14 @@
     "sylphnet": {
       "handle": "sylphnet",
       "last_checked": 1796644901,
-      "last_nodes_yield": 11,
+      "last_nodes_yield": 0,
       "total_nodes_yield": 20,
       "checks_count": 1,
-      "is_active": true,
+      "is_active": false,
       "sub_url": "https://t.me/s/sylphnet",
       "is_telegram": true,
       "oldest_post_id": 1264,
-      "retained_fingerprints": [
-        "04a5a1782100c73e56272d4e501c3c6514503a48e6470b64e43d257572630635",
-        "1091ee488174146ed402a690409ac77fce4bfafc352d803afa0d75560ed0e18c",
-        "421e82e2eabd0cec77c669c5a16e613f23c563c489435fd16f448fa8dacc6f95",
-        "445bdb3ab3b76d971c13561acace2982433378020ae767dcd1bb6c259baf316c",
-        "4edd66a30ad601191f9c6fa1dabe9de9d1c4535c10442d5c8bfa359b3d49c29c",
-        "7c5f6d0747ade84e70f985347a32804a9b4246f2bce5f0a55b155e726320b7a6",
-        "93503f554de469114130736f8f08302eed0edb4bf64263ffc1db7ba6bfa68832",
-        "a0373adff63aca5dfbca6e0b6bb13c7e66310d4c9af03795ba913cd4541c4093",
-        "b646b44f7dabb7bf593b00314482115d3ec0789c20de24f253e74e3f57cba4ef",
-        "b7fc182e7be21f49d3122bb5d34f881666a77c1ffe4073f1ecfd28e485b5ba2e",
-        "e326743550683266a05650b7fded7de7423599d05fcab245aee9c6467379bb8a"
-      ]
+      "retained_fingerprints": []
     },
     "caa_v2raybot": {
       "handle": "caa_v2raybot",
@@ -23779,7 +23784,7 @@
     "migmigvpnshop": {
       "handle": "migmigvpnshop",
       "last_checked": 1796645030,
-      "last_nodes_yield": 96,
+      "last_nodes_yield": 95,
       "total_nodes_yield": 97,
       "checks_count": 1,
       "is_active": true,
@@ -23795,7 +23800,6 @@
         "13c50ce3250f867088bc27dfc144813bfcd32a9e401672acfcf6218bcf4ff5da",
         "156d5fef4a98b3a8779ea026ce5b17349cbe8027744a80a7e3966fd97f1d7100",
         "174b25818fc2f2ab54fefe954c0f1d7eef61727a9b7efdf426e879d068aca6e9",
-        "1a0f5f2300625abbe1deb242e17c2ac425448f0fadf7e6a8ecf975cff84f951e",
         "1b6cb3d149506bda8bae2509d3e6804c5e1189b1324c5a38af457050f3314358",
         "1d9eb1421714b629de9a8db55e6f26700a0065e7754a28b8295aefd739e1f0d9",
         "1e28f851d7678a61ee8827e9b51e286fa6ec252df286b8e769d6d3d60b1aa210",
@@ -24023,7 +24027,7 @@
     "caa_proxy": {
       "handle": "caa_proxy",
       "last_checked": 1796645162,
-      "last_nodes_yield": 2,
+      "last_nodes_yield": 1,
       "total_nodes_yield": 2,
       "checks_count": 1,
       "is_active": true,
@@ -24031,7 +24035,6 @@
       "is_telegram": true,
       "oldest_post_id": 1546,
       "retained_fingerprints": [
-        "1a0f5f2300625abbe1deb242e17c2ac425448f0fadf7e6a8ecf975cff84f951e",
         "436b5da23b37b7f0d118e3f027f5047cca4ca9e47f498737df9c7a2d758e85f3"
       ]
     },
@@ -25730,7 +25733,7 @@
     }
   },
   "last_run_api_requests": 10,
-  "total_api_requests": 2279,
+  "total_api_requests": 2289,
   "pending_queries": [
     "gh:topic:v2ray-configs",
     "gh:free proxy nodes v2ray hysteria2",
@@ -25881,26 +25884,6 @@
       }
     ],
     "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/README.md": [
-      {
-        "kind": "subscription",
-        "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/base64-encoder/ndsphonemy/_default.yaml)|[1219]|"
-      },
-      {
-        "kind": "subscription",
-        "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/robin.victoriacross.ir.yaml)|[1206]|"
-      },
-      {
-        "kind": "subscription",
-        "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/AzadNetCH/Clash/AzadNet.txt.yaml)|[1181]|"
-      },
-      {
-        "kind": "subscription",
-        "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/AzadNet/-t.me.yaml)|[1181]|"
-      },
-      {
-        "kind": "subscription",
-        "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/vpnclashfa-backup/SubConfigShuffler/10ium_V2ray_Config_All_cloudflare.txt.yaml)|[1119]|"
-      },
       {
         "kind": "subscription",
         "url": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/10ium/base64-encoder/miladtahanian_config.yaml)|[1087]|"
@@ -28370,9 +28353,11 @@
     "sub-d5229dbce7": 94,
     "sub-df72bf9aec": 95,
     "sub-98da3ccf9a": 96,
-    "sub-c951fa49f5": 97,
-    "sub-b6a7f0a318": 98,
-    "sub-44501fb22e": 99
+    "sub-4afe05d07a": 97,
+    "sub-1393bfcd5a": 98,
+    "sub-178543dc36": 99,
+    "sub-3d9f4dd5d5": 100,
+    "sub-f612f877e3": 101
   },
   "image_results": {
     "a6114af4fcb6d6797b489cca752d771d1ca02664869f3f714c72f7c76799135c": "",

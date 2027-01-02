@@ -3,8 +3,8 @@
 > Real-time ranking of auto-discovered proxy feeds, Telegram channels, and aggregators
 > *Updated automatically by NavaRoute Daily Extended Discovery (NVIDIA-direct, `nvidia/nemotron-3.5-super-vl-120b-a12b`; OpenRouter fallback)*
 
-**Last Sync:** `2027-01-01 10:04:53 UTC`  
-**Total Channels Scanned:** `1251` | **Pending Queue:** `18` | **Active Discovered Feeds:** `436` | **Current Node Yield:** `734359`
+**Last Sync:** `2027-01-02 09:32:45 UTC`  
+**Total Channels Scanned:** `1251` | **Pending Queue:** `18` | **Active Discovered Feeds:** `435` | **Current Node Yield:** `734346`
 
 ## 🏆 Top Discovered Channels & Subscription Feeds
 
@@ -44,8 +44,8 @@
 ## 🧭 Discovery Queue & Exploration Horizon
 
 - Channels waiting for deep-inspection in next cycle: **18**
-- Unique query patterns synthesized: **244**
-- Discovery API calls (last run / cumulative): **10** / **2279**
+- Unique query patterns synthesized: **256**
+- Discovery API calls (last run / cumulative): **10** / **2289**
 
 ---
 *Automated intelligence powered by NavaRoute Pipeline*
