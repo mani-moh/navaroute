@@ -1,4 +1,6 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0N5LVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2027-01-01T21:54:39.825390+00:00
+# snapshot-time: 2027-01-02T02:20:16.568327+00:00
 
+vless://68e18236-7c1d-4649-b7a1-34a530e50b16@45.15.163.61:443?flow=xtls-rprx-vision&security=reality&sni=fi-499-p90l.tunel-to-russia.site&fp=firefox&pbk=GftykSFVme9XPxtSOv5dScnlHkYnXn1tx58y-SYTLlw&sid=d89141f1cdaa100b#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-Reality%20%7C%20src%3Asub-1df06b94c6
+vless://68e18236-7c1d-4649-b7a1-34a530e50b16@45.15.163.61:8444?mode=auto&path=%2Fxh&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=fi-499-p90l.tunel-to-russia.site&fp=firefox&type=xhttp&allowInsecure=0&sni=fi-499-p90l.tunel-to-russia.site#%5B%F0%9F%87%A8%F0%9F%87%BE%20CY%5D%20VLESS-xhttp%20%7C%20src%3Asub-1df06b94c6
