@@ -1,5 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0NuLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2027-01-02T02:20:16.568327+00:00
+# snapshot-time: 2027-01-02T11:03:46.174458+00:00
 
+vmess://eyJ2IjogIjIiLCAidHlwZSI6ICJub25lIiwgImFpZCI6ICIwIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi8iLCAiaG9zdCI6ICJjdS5tai1jbi5jeW91IiwgInRscyI6ICIiLCAicHMiOiAiW/Cfh6jwn4ezIENOXSBWTWVzcy13cyB8IHNyYzpzdWItZTVhYzdjYTgwYyIsICJhZGQiOiAiY3UubWotY24uY3lvdSIsICJwb3J0IjogMTY2MTksICJpZCI6ICI2MGZiNGI2Yy03Yzg3LTQ2OTMtYjVjNC1iMzkzMDM3ZWNiMWYifQ==
+vless://bb0e22f6-a0b2-4ae7-84fe-99ae256e5dbe@34.92.24.42:20000?security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=OSb-jo5x2NiSi019B2Y5ciM8hvQSTfeWkJeycC9E8XI&sid=0ed91ee678e60f8b&sni=www.intel.com#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran
 vless://938463b7-7a71-4d2a-872b-9db71009f440@39.109.101.59:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=gHy2BRFzbZlrW8568goKqlCQ-YpsG64iJuGMP_wtVTg&sid=b23efa60&sni=www.microsoft.com#%5B%F0%9F%87%A8%F0%9F%87%B3%20CN%5D%20VLESS-Reality%20%7C%20src%3Amorpheus-iran

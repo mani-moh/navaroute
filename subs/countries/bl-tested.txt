@@ -1,5 +1,7 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL0JsLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2027-01-02T02:20:16.568327+00:00
+# snapshot-time: 2027-01-02T11:03:46.174458+00:00
 
-vless://06285b43-b428-4512-9e49-715154406d4a@plcdn-a1.msemse.ru:443?Telegram=%40GozargahAzad%2C%40GozargahAzad%2C%40GozargahAzad%2C%40GozargahAzad%2C%40GozargahAzad%2C%40GozargahAzad%2C%40GozargahAzad&security=reality&encryption=none&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=plcdn-a1.msemse.ru&sid=58b281371fb21d07#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-Reality%20%7C%20src%3Asub-184e6c9568
+vmess://eyJhaWQiOiAiMCIsICJob3N0IjogInd3dy5iaW5nLmNvbSIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvZTY4MTJjMzAtMzlkMS00ODZjLTlmNDMtOTNhMTgxNDFjMTIwLXZtIiwgInNjeSI6ICJhdXRvIiwgInRscyI6ICIiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJzbmkiOiAiIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJwcyI6ICJb8J+Hp/Cfh7EgQkxdIFZNZXNzLXdzIHwgc3JjOnN1Yi1lNWFjN2NhODBjIiwgImFkZCI6ICIxMjkuMjI1LjIxMy4xNDAiLCAicG9ydCI6IDIwOTUsICJpZCI6ICJlNjgxMmMzMC0zOWQxLTQ4NmMtOWY0My05M2ExODE0MWMxMjAifQ==
+hysteria2://adbd0a82-3336-11ed-bd7c-f23c913c8d2b@ab6440be-tmm5c0-truoje-1uni.hk3.hyhuawei.com:443?insecure=1&sni=ab6440be-tmm5c0-truoje-1uni.hk3.hyhuawei.com#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20Hysteria2%20%7C%20src%3Aigareck-ss-all
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.70.21:443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#%5B%F0%9F%87%A7%F0%9F%87%B1%20BL%5D%20VLESS-ws%20%7C%20src%3Aigareck-vless-full

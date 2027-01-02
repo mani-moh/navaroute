@@ -1,6 +1,11 @@
 #profile-title: base64:TmF2YVJvdXRlIFRpZXIgMSDigJQgQ291bnRyaWVzL1ZuLVRlc3RlZCAoUGF0dG4gUmVhbHBpbmcp
 #profile-update-interval: 2
-# snapshot-time: 2027-01-02T02:20:16.568327+00:00
+# snapshot-time: 2027-01-02T11:03:46.174458+00:00
 
 vmess://eyJhaWQiOiAiMCIsICJob3N0IjogIiIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvdm0iLCAic2N5IjogImF1dG8iLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInBzIjogIlvwn4e78J+HsyBWTl0gVk1lc3Mtd3MgfCBzcmM6c3ViLTFhYjRkMGU3NGEiLCAiYWRkIjogIjY0LjE3Ny40MS42NiIsICJwb3J0IjogMTAwMDEsICJpZCI6ICI5ZDJlMWI0Zi1iMThiLTQ1MzItYmY5MS02MDAxZGEwMmNjMDcifQ==
+vless://1f0815cc-b9e7-4511-ad27-c01c73fcbf91@146.196.67.231:443?security=reality&sni=www.ubuntu.com&fp=chrome&pbk=xzoeT1M64Upr5hikGDMBSLOUDUYVt-GZjkMGb9_yNj0&sid=602f784758e1b5c1&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%5B%F0%9F%87%BB%F0%9F%87%B3%20VN%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
+vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?security=none&type=tcp&sni=150.95.109.109#%5B%F0%9F%87%BB%F0%9F%87%B3%20VN%5D%20VLESS-tcp%20%7C%20src%3Aheliataromi-confighub-mixed
+vless://b83faafc-cbb7-4655-99d4-2c4c39a49d1b@150.95.109.109:2086?type=tcp#%5B%F0%9F%87%BB%F0%9F%87%B3%20VN%5D%20VLESS-tcp%20%7C%20src%3Asub-3d14def1fc
+vmess://eyJ2IjogIjIiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiY2hyb21lIiwgInBhY2tldEVuY29kaW5nIjogInh1ZHAiLCAicHMiOiAiW/Cfh7vwn4ezIFZOXSBWTWVzcy10Y3AgfCBzcmM6c3ViLWU1YWM3Y2E4MGMiLCAiYWRkIjogIjE3MS4yNDQuMy4xMjEiLCAicG9ydCI6IDEyNzAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUifQ==
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@171.244.3.2:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%5B%F0%9F%87%BB%F0%9F%87%B3%20VN%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
+vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@kir3.crackerbinam.org:56026?fp=chrome&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&security=reality&sid=99676967e6867063&sni=www.cloudflare.com#%5B%F0%9F%87%BB%F0%9F%87%B3%20VN%5D%20VLESS-Reality%20%7C%20src%3Asub-6f4986b236
